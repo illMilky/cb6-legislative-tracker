@@ -1,0 +1,29 @@
+name: CB6 Sponsor Diagnostic
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check CB6 sponsor matches
+        env:
+          NYC_LEGISTAR_TOKEN: ${{ secrets.NYC_LEGISTAR_TOKEN }}
+        run: python sponsor_diagnostic.py
+      - name: Upload diagnostic report
+        uses: actions/upload-artifact@v4
+        with:
+          name: cb6-sponsor-diagnostic
+          path: output/sponsor_diagnostic.json
+          retention-days: 30
