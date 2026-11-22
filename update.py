@@ -45,14 +45,14 @@ def main():
     refresh=[m for m in matters if str(m["MatterId"]) not in cache or cache[str(m["MatterId"])].get("last_modified")!=m.get("MatterLastModifiedUtc")]
     def sponsors(m):
         rows=api(f"Matters/{m['MatterId']}/Sponsors",token); found=[]; seen=set()
+        first_all=min([s.get("MatterSponsorSequence") for s in rows if isinstance(s.get("MatterSponsorSequence"),(int,float))],default=None)
         for s in rows:
             member=aliases.get(norm(s.get("MatterSponsorName")))
             if not member: continue
             key=(member["district"],s.get("MatterSponsorNameId"),s.get("MatterSponsorSequence"))
             if key in seen: continue
             seen.add(key); found.append({"member":member["name"],"district":member["district"],"neighborhoods":member.get("neighborhoods",[]),"api_name":s.get("MatterSponsorName"),"sponsor_id":s.get("MatterSponsorNameId"),"sequence":s.get("MatterSponsorSequence")})
-        first=min([x["sequence"] for x in found if isinstance(x.get("sequence"),(int,float))],default=None)
-        for x in found: x["role"]="Prime sponsor" if first is not None and x["sequence"]==first else "Co-sponsor"
+        for x in found: x["role"]="Prime sponsor" if first_all is not None and x["sequence"]==first_all else "Co-sponsor"
         return str(m["MatterId"]),{"last_modified":m.get("MatterLastModifiedUtc"),"sponsors":found}
     if refresh:
         with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
@@ -79,7 +79,8 @@ def main():
     previous=json.loads(SNAP.read_text()).get("records",{}) if SNAP.exists() else {}
     new_ids=set(current)-set(previous); changed={k for k in set(current)&set(previous) if current[k]!=previous[k]}
     week=(today-dt.timedelta(days=7)).isoformat()
-    new=[r for mid,r in current.items() if str(r.get("introduced") or "")[:10]>=week or mid in new_ids]
+    sponsor_changed={mid for mid in set(current)&set(previous) if current[mid].get("sponsors")!=previous[mid].get("sponsors")}
+    new=[r for mid,r in current.items() if str(r.get("introduced") or "")[:10]>=week or mid in sponsor_changed]
     active_rows=[r for r in current.values() if r["active"]]
     active_rows.sort(key=lambda r:(r["next_action"] is None,(r["next_action"] or {}).get("date") or "9999",r.get("introduced") or ""))
     new.sort(key=lambda r:r.get("introduced") or "",reverse=True)
