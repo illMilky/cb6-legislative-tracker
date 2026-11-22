@@ -1,0 +1,36 @@
+{
+  "scope": "NYC Council members listed by Queens Community Board 6",
+  "source_url": "https://www.nyc.gov/site/queenscb6/resources/elected-officials.page",
+  "verification": "Official CB6 directory; pending independent geographic boundary verification and API sponsor-name matching",
+  "members": [
+    {
+      "district": 24,
+      "name": "James F. Gennaro",
+      "aliases": [
+        "James Gennaro",
+        "James F. Gennaro"
+      ]
+    },
+    {
+      "district": 29,
+      "name": "Lynn Schulman",
+      "aliases": [
+        "Lynn Schulman"
+      ]
+    },
+    {
+      "district": 30,
+      "name": "Phil Wong",
+      "aliases": [
+        "Phil Wong"
+      ]
+    },
+    {
+      "district": 32,
+      "name": "Joann Ariola",
+      "aliases": [
+        "Joann Ariola"
+      ]
+    }
+  ]
+}
