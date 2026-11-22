@@ -11,28 +11,73 @@
 ## Upcoming agenda actions
 
 - **Nov 24, 2026 · Committee on Disabilities** — [Int 1177-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22829&GUID=851C4160-798B-46F6-96B2-6CFF6CFFDBBD) — Requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Prime sponsor)
+
 - **Nov 24, 2026 · Committee on Parks and Recreation** — [Int 1177-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22830&GUID=8A18C867-F3D9-4159-BF9C-3888AE216116) — Requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Prime sponsor)
+
 - **Dec 01, 2026 · Committee on Small Business** — [Int 0942-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22831&GUID=3B0D4F0A-CB0A-468D-A25A-7C88DD4D0BAA) — Establishing a program to provide small businesses with technology literacy training.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor)
+
 - **Dec 02, 2026 · Committee on Contracts** — [Int 0944-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22815&GUID=0DBF9F3E-3D9B-490F-B076-8DFD4382675E) — Discounted bike share rate for CUNY students.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor)
+
 - **Dec 02, 2026 · Committee on Transportation and Infrastructure** — [Int 0944-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22816&GUID=B1266872-28EA-4CF4-904D-7419B2BE85EB) — Discounted bike share rate for CUNY students.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor)
+
 - **Dec 02, 2026 · Committee on Contracts** — [Int 0656-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22815&GUID=0DBF9F3E-3D9B-490F-B076-8DFD4382675E) — Setting maximum amounts for certain member usage fees charged by a bike share operator.
+  - **Local elected official(s):** Shanel Thomas-Henry (District 21, Co-sponsor)
+
 - **Dec 02, 2026 · Committee on Transportation and Infrastructure** — [Int 0656-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22816&GUID=B1266872-28EA-4CF4-904D-7419B2BE85EB) — Setting maximum amounts for certain member usage fees charged by a bike share operator.
+  - **Local elected official(s):** Shanel Thomas-Henry (District 21, Co-sponsor)
+
 - **Dec 02, 2026 · Committee on Contracts** — [Int 0309-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22815&GUID=0DBF9F3E-3D9B-490F-B076-8DFD4382675E) — Discounted bike share rate for seniors.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor)
+
 - **Dec 02, 2026 · Committee on Transportation and Infrastructure** — [Int 0309-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22816&GUID=B1266872-28EA-4CF4-904D-7419B2BE85EB) — Discounted bike share rate for seniors.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor)
+
 - **Dec 09, 2026 · Committee on Veterans** — [Int 0916-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22899&GUID=2B827F62-184D-4D5B-977D-95E1653AADC7) — Waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor)
+
 - **Dec 09, 2026 · Committee on Small Business** — [Int 0916-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22900&GUID=57782570-40D9-42FF-8C1D-11D8455B5407) — Waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor)
+
 - **Dec 09, 2026 · Committee on Mental Health and Substance Use** — [Res 0444-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22893&GUID=864D8BB9-CDE4-46E5-8D55-556C2D44C4E5) — Requiring State University of New York and City University of New York institutions which offer a master of social work degree program to offer a maternal mental health elective course to students. (S.10462/A.11315)
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor)
+
 - **Dec 10, 2026 · Committee on Consumer and Worker Protection** — [Int 1186-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22827&GUID=0693D73F-A6B9-4F9E-97A5-3A0E00467A7E) — Human staffing at health clubs and certain non-food retail stores.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor)
+
 - **Dec 10, 2026 · Committee on Children and Youth** — [Int 1121-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22865&GUID=4414B013-783D-480F-AE98-30500AE31DC5) — A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.
+  - **Local elected official(s):** Shanel Thomas-Henry (District 21, Co-sponsor)
+
 - **Dec 10, 2026 · Committee on Civil Service and Labor** — [Int 1121-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22866&GUID=69AC5037-0F3E-498A-8F36-0550F1076135) — A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.
+  - **Local elected official(s):** Shanel Thomas-Henry (District 21, Co-sponsor)
+
 - **Dec 10, 2026 · Committee on Workforce Development** — [Int 1121-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22867&GUID=30665DDD-255D-4EFC-AF09-BD93C2439707) — A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.
+  - **Local elected official(s):** Shanel Thomas-Henry (District 21, Co-sponsor)
+
 - **Dec 10, 2026 · Committee on Consumer and Worker Protection** — [Int 1098-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22827&GUID=0693D73F-A6B9-4F9E-97A5-3A0E00467A7E) — Price disclosures by veterinary care facilities and publication of veterinary care facility price information.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
+
 - **Dec 10, 2026 · Committee on Consumer and Worker Protection** — [Int 1009-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22827&GUID=0693D73F-A6B9-4F9E-97A5-3A0E00467A7E) — Licensing of businesses that engage individuals to sell tickets in public spaces.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor)
+
 - **Dec 10, 2026 · Committee on Consumer and Worker Protection** — [Int 0729-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22827&GUID=0693D73F-A6B9-4F9E-97A5-3A0E00467A7E) — Requiring pharmacies and food retail stores to staff self-service checkout areas and impose a 15-item maximum for self-service checkout purchases to help combat retail theft.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor); James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
+
 - **Dec 10, 2026 · Committee on Consumer and Worker Protection** — [Int 0524-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22827&GUID=0693D73F-A6B9-4F9E-97A5-3A0E00467A7E) — Records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities.
+  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor)
+
 - **Dec 16, 2026 · Committee on Contracts** — [Int 1047-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22896&GUID=33EB9700-FBFB-4149-AEC4-72D08B85D654) — Establishing budget-readiness and invoiceability standards for human services contracts.
+  - **Local elected official(s):** Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
+
 - **Dec 16, 2026 · Committee on Contracts** — [Int 0900-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22896&GUID=33EB9700-FBFB-4149-AEC4-72D08B85D654) — Requiring payment of undisputed invoice amounts under city contracts.
+  - **Local elected official(s):** Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); James F. Gennaro (District 24, Co-sponsor)
+
 - **Dec 16, 2026 · Committee on Contracts** — [Int 0901-2026](https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=22896&GUID=33EB9700-FBFB-4149-AEC4-72D08B85D654) — Payment of invoices during pending contract modifications on human services contracts.
+  - **Local elected official(s):** Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); James F. Gennaro (District 24, Co-sponsor)
 
 ## New or newly sponsored this week
 
