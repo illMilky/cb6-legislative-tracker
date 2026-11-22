@@ -13,8 +13,10 @@ if not token:
 
 base_url = 'https://webapi.legistar.com/v1/nyc/Matters'
 params = urllib.parse.urlencode({
-    'token': token,
-    '$top': 5
+    "token": token,
+    "$top": 5,
+    "$orderby": "MatterIntroDate desc"
+})
 })
 url = f'{base_url}?{params}'
 
