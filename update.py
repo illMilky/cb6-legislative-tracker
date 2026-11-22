@@ -62,7 +62,7 @@ def main():
         mid=str(m["MatterId"]); matched=cache.get(mid,{}).get("sponsors",[])
         if not matched: continue
         current[mid]={"id":m["MatterId"],"number":m.get("MatterFile"),"title":m.get("MatterName"),"status":m.get("MatterStatusName"),"introduced":m.get("MatterIntroDate"),"last_modified":m.get("MatterLastModifiedUtc"),"sponsors":matched,"url":bill_url(m),"active":active(m.get("MatterStatusName"))}
-    # Link confirmed future Council events to their agenda matter IDs.
+    if not current:\n        raise RuntimeError("No local sponsored matters matched the configured roster; preserving prior report")\n    # Link confirmed future Council events to their agenda matter IDs.
     end_date=today+dt.timedelta(days=60)
     events=paged("Events",token,{"$filter":f"EventDate ge datetime'{today.isoformat()}' and EventDate lt datetime'{end_date.isoformat()}'","$orderby":"EventDate asc"},200)
     def event_items(e): return e,api(f"Events/{e['EventId']}/EventItems",token)
