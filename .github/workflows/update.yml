@@ -3,7 +3,7 @@ name: Legislative Tracker
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 14 * * *' # Daily 14:00 UTC (9 AM EST / 10 AM EDT)
+    - cron: '0 14 * * *' # Daily 9 AM EST / 10 AM EDT
 
 permissions:
   contents: write
@@ -15,34 +15,30 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Refresh NYC Council snapshot
+      - name: Refresh Forest Hills / Rego Park NYC Council monitor
         env:
           NYC_LEGISTAR_TOKEN: ${{ secrets.NYC_LEGISTAR_TOKEN }}
         run: python update.py
-
-      - name: Save verified snapshot
+      - name: Save verified dashboard data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add output/daily_report.json output/previous_snapshot.json
+          git add output/daily_report.json output/live_previous_snapshot.json output/live_sponsor_cache.json
           if ! git diff --cached --quiet; then
-            git commit -m "Update NYC Council discovery snapshot"
+            git commit -m "Refresh local NYC Council legislative monitor"
             git push
           fi
-
       - name: Upload report for review
         uses: actions/upload-artifact@v4
         with:
-          name: legislative-daily-report
+          name: forest-hills-rego-park-legislative-report
           path: output/daily_report.json
           retention-days: 30
