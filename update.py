@@ -1,80 +1,125 @@
+"""NYC Council data-health and recent-activity snapshot.
+
+This is a discovery-stage report, NOT a CB6-filtered legislative inventory.
+It samples the most recently introduced matters and does not infer votes,
+scheduled hearings, or district relevance.
+"""
+import datetime as dt
 import json
 import os
+import sys
+import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
 
-print('CB6 LEGISLATIVE TRACKER')
-print('Testing authenticated NYC Council API...')
+BASE = "https://webapi.legistar.com/v1/nyc/Matters"
+HEADERS = {"User-Agent": "CB6-Legislative-Tracker/0.2"}
+OUT = Path("output")
+OUT.mkdir(exist_ok=True)
 
-token = os.environ.get('NYC_LEGISTAR_TOKEN')
 
-if not token:
-    raise RuntimeError('NYC_LEGISTAR_TOKEN is missing')
+def get_json(url, params):
+    query = urllib.parse.urlencode(params)
+    request = urllib.request.Request(f"{url}?{query}", headers=HEADERS)
+    with urllib.request.urlopen(request, timeout=45) as response:
+        return json.load(response)
 
-base_url = 'https://webapi.legistar.com/v1/nyc/Matters'
-params = urllib.parse.urlencode({
-    "token": token,
-    "$top": 5,
-    "$orderby": "MatterIntroDate desc"
-})
 
-url = f'{base_url}?{params}'
+def main():
+    token = os.environ.get("NYC_LEGISTAR_TOKEN")
+    if not token:
+        raise RuntimeError("NYC_LEGISTAR_TOKEN secret is missing")
 
-request = urllib.request.Request(
-    url,
-    headers={'User-Agent': 'CB6-Legislative-Tracker/0.1'}
-)
+    now = dt.datetime.now(dt.timezone.utc)
+    # Keep the API call small while the CB6 representative roster is unverified.
+    matters = get_json(BASE, {
+        "token": token, "$top": 100, "$orderby": "MatterIntroDate desc"
+    })
+    if not isinstance(matters, list):
+        raise RuntimeError("Unexpected API response: expected a list")
+    if not matters:
+        raise RuntimeError("No matters returned; refusing to publish empty snapshot")
 
-try:
-    with urllib.request.urlopen(request, timeout=30) as response:
-        matters = json.load(response)
+    candidates = [
+        m for m in matters
+        if str(m.get("MatterFile") or "").startswith(("Int ", "Res "))
+    ]
+    current = {}
+    for matter in candidates:
+        matter_id = matter.get("MatterId")
+        if matter_id is None:
+            continue
+        current[str(matter_id)] = {
+            "id": matter_id,
+            "number": matter.get("MatterFile"),
+            "title": matter.get("MatterName"),
+            "status": matter.get("MatterStatusName"),
+            "introduced": matter.get("MatterIntroDate"),
+            "last_modified": matter.get("MatterLastModifiedUtc"),
+        }
 
-    print(f'SUCCESS: Retrieved {len(matters)} NYC Council records')
+    previous_path = OUT / "previous_snapshot.json"
+    previous = {}
+    if previous_path.exists():
+        try:
+            loaded = json.loads(previous_path.read_text())
+            previous = loaded.get("records", {})
+        except (ValueError, OSError):
+            print("WARNING: Previous snapshot unreadable; change counts unavailable")
 
-    for matter in matters:
-        print('---')
-        print('Bill:', matter.get('MatterFile', 'Unknown'))
-        print('Title:', matter.get('MatterName', 'Unknown'))
-        print('Status:', matter.get('MatterStatusName', 'Unknown'))
+    added = sorted(set(current) - set(previous))
+    modified = sorted(
+        key for key in set(current) & set(previous)
+        if current[key] != previous[key]
+    )
+    removed_from_sample = len(set(previous) - set(current))
+    # Sample membership changes are NOT legislative removals.
+    first_run = not previous_path.exists()
+    activity = [
+        {"kind": "NEW_TO_SAMPLE", **current[key]} for key in added
+    ] + [
+        {"kind": "CHANGED", **current[key]} for key in modified
+    ]
 
-except urllib.error.HTTPError as error:
-    print(f'API request failed with HTTP {error.code}')
-    raise
+    report = {
+        "generated_at_utc": now.isoformat(),
+        "source": "NYC Council Legistar API",
+        "scope": "Latest 100 introduced matters; Int/Res only; NOT CB6 filtered",
+        "sampled_matters": len(matters),
+        "sampled_bills_resolutions": len(current),
+        "baseline_available": not first_run,
+        "new_to_sample": len(added) if not first_run else None,
+        "changed_in_sample": len(modified) if not first_run else None,
+        "left_sample": removed_from_sample if not first_run else None,
+        "activity": activity if not first_run else [],
+    }
+    (OUT / "daily_report.json").write_text(json.dumps(report, indent=2) + "\n")
+    previous_path.write_text(json.dumps({
+        "generated_at_utc": now.isoformat(), "records": current
+    }, indent=2) + "\n")
 
-print("\nTESTING BILL SPONSORS")
+    print("\nCB6 LEGISLATIVE TRACKER // DISCOVERY")
+    print("=" * 44)
+    print("Source              : NYC Council Legistar")
+    print("Scope               : Latest 100 matters (NOT CB6-filtered)")
+    print(f"Records sampled     : {len(matters)}")
+    print(f"Bills/resolutions   : {len(current)}")
+    if first_run:
+        print("Changes             : Baseline established; none inferred")
+    else:
+        print(f"New to sample       : {len(added)}")
+        print(f"Changed in sample   : {len(modified)}")
+        print(f"Left sample         : {removed_from_sample} (not withdrawn)")
+    print(f"Checked UTC         : {now.strftime('%Y-%m-%d %H:%M')}")
+    print("Votes/upcoming      : Not collected yet")
+    print("CB6 representative filter: Not implemented yet")
+    print("=" * 44)
 
-params = urllib.parse.urlencode({
-    "token": token,
-    "$top": 100,
-    "$orderby": "MatterIntroDate desc"
-})
 
-request = urllib.request.Request(
-    f"{base_url}?{params}",
-    headers={"User-Agent": "CB6-Legislative-Tracker/0.1"}
-)
-
-with urllib.request.urlopen(request, timeout=30) as response:
-    recent_matters = json.load(response)
-
-candidates = [
-    m for m in recent_matters
-    if str(m.get("MatterFile", "")).startswith(("Int ", "Res "))
-]
-
-print("Introductions/resolutions found:", len(candidates))
-
-for matter in candidates[:10]:
-    matter_id = matter["MatterId"]
-    sponsor_url = f"{base_url}/{matter_id}/Sponsors?" + urllib.parse.urlencode({"token": token})
-    sponsor_request = urllib.request.Request(sponsor_url, headers={"User-Agent": "CB6-Legislative-Tracker/0.1"})
-    with urllib.request.urlopen(sponsor_request, timeout=30) as response:
-        sponsors = json.load(response)
-    print("---")
-    print("Bill:", matter.get("MatterFile"))
-    print("Title:", matter.get("MatterName"))
-    print("Sponsors found:", len(sponsors))
-    for sponsor in sponsors:
-        print("Sponsor:", sponsor.get("MatterSponsorName"))
-print("Sponsor ID:", sponsor.get("MatterSponsorNameId"))
-print("Sequence:", sponsor.get("MatterSponsorSequence"))
+if __name__ == "__main__":
+    try:
+        main()
+    except (urllib.error.URLError, ValueError, RuntimeError) as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        sys.exit(1)
