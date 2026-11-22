@@ -129,7 +129,7 @@ def render(report):
         "",
         "**[View full machine-readable report](output/daily_report.json)**",
         "",
-        "**[Manually run an update](../../actions/workflows/update.yml)**",
+        "**[Manually run an update](https://github.com/illMilky/cb6-legislative-tracker/actions/workflows/update.yml)**",
         "",
         "Data: NYC Council Legistar API. Information is matched to a neighborhood-level current Council roster; the historical roster is separate. Only confirmed source-linked agenda dates appear.",
         "",
