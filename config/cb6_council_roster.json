@@ -1,36 +1,65 @@
 {
-  "scope": "NYC Council members listed by Queens Community Board 6",
-  "source_url": "https://www.nyc.gov/site/queenscb6/resources/elected-officials.page",
-  "verification": "Official CB6 directory; pending independent geographic boundary verification and API sponsor-name matching",
+  "scope": "Current NYC Council districts whose official Council member directory lists Forest Hills and/or Rego Park among their represented neighborhoods. This is a neighborhood-level discovery roster, not a parcel-level boundary overlay.",
+  "source_url": "https://council.nyc.gov/districts/",
+  "as_of": "2026-11-22",
+  "verification": "Current member and neighborhood associations checked against the official NYC Council directory. Exact address-to-district assignment should use the Council's address lookup or current district boundary GIS.",
   "members": [
+    {
+      "district": 21,
+      "name": "Shanel Thomas-Henry",
+      "neighborhoods": [
+        "Rego Park"
+      ],
+      "aliases": [
+        "Shanel Thomas-Henry",
+        "Shanel Thomas Henry"
+      ],
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31"
+    },
     {
       "district": 24,
       "name": "James F. Gennaro",
+      "neighborhoods": [
+        "Forest Hills",
+        "Rego Park"
+      ],
       "aliases": [
         "James Gennaro",
         "James F. Gennaro"
-      ]
+      ],
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31"
     },
     {
       "district": 29,
-      "name": "Lynn Schulman",
+      "name": "Lynn C. Schulman",
+      "neighborhoods": [
+        "Forest Hills",
+        "Rego Park"
+      ],
       "aliases": [
-        "Lynn Schulman"
-      ]
+        "Lynn Schulman",
+        "Lynn C. Schulman"
+      ],
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31"
     },
     {
       "district": 30,
       "name": "Phil Wong",
+      "neighborhoods": [
+        "Rego Park"
+      ],
       "aliases": [
         "Phil Wong"
-      ]
-    },
-    {
-      "district": 32,
-      "name": "Joann Ariola",
-      "aliases": [
-        "Joann Ariola"
-      ]
+      ],
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31"
     }
-  ]
+  ],
+  "historical_rosters": {
+    "2024-2025": "Not yet configured. Do not apply the current roster retroactively to this session.",
+    "2026-2027": "Current roster above."
+  }
 }
