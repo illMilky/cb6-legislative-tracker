@@ -75,6 +75,6 @@ for matter in candidates[:10]:
     print("Title:", matter.get("MatterName"))
     print("Sponsors found:", len(sponsors))
     for sponsor in sponsors:
-        print("Sponsor record:", sponsor)
-    if sponsors:
-        break
+        print("Sponsor:", sponsor.get("MatterSponsorName"))
+print("Sponsor ID:", sponsor.get("MatterSponsorNameId"))
+print("Sequence:", sponsor.get("MatterSponsorSequence"))
