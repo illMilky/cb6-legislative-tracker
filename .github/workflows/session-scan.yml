@@ -2,8 +2,6 @@ name: CB6 Full Session Scan
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '30 14 * * *'
 
 permissions:
   contents: write
