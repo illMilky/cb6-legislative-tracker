@@ -62,6 +62,7 @@ def render(report):
     if report.get("active_count") != len(active) or report.get("new_this_week_count") != len(recent):
         raise ValueError("Report count mismatch; refusing to publish dashboard")
 
+    active_by_number = {x.get("number"): x for x in active}
     scheduled = [x for x in active if x.get("next_action")]
     scheduled.sort(key=lambda x: x["next_action"].get("date") or "")
     unscheduled = [x for x in active if not x.get("next_action")]
@@ -87,6 +88,17 @@ def render(report):
         link = a.get("event_url") or a.get("bill_url")
         label = f"{day(a.get('date'))} · {clean(a.get('event') or 'Council event')}"
         lines.append(f"- **{label}** — [{number}]({link}) — {title}" if isinstance(link, str) and link.startswith("https://") else f"- **{label}** — {number} — {title}")
+        matched = active_by_number.get(a.get("bill"))
+        people = matched.get("sponsors") if matched else []
+        if people:
+            names = "; ".join(
+                clean(s.get("member")) + " (District " + clean(s.get("district")) + ", " + clean(s.get("role") or "sponsor") + ")"
+                for s in people
+            )
+            lines.append(f"  - **Local elected official(s):** {names}")
+        else:
+            lines.append("  - **Local elected official(s):** See official bill record; local sponsor not found in active list")
+        lines.append("")
     if not upcoming:
         lines.append("_No future bill-linked agenda actions are recorded in the latest scan._")
     if len(upcoming) > 25:
