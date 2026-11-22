@@ -24,6 +24,7 @@ jobs:
       - name: Scan current-session sponsors
         env:
           NYC_LEGISTAR_TOKEN: ${{ secrets.NYC_LEGISTAR_TOKEN }}
+          CB6_SCAN_BATCH: '500'
         run: python session_scan.py
       - name: Commit verified scan state
         run: |
