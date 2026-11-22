@@ -2,15 +2,20 @@ name: Legislative Tracker
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 14 * * *' # Daily 14:00 UTC (9 AM EST / 10 AM EDT)
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: legislative-tracker
+  cancel-in-progress: false
 
 jobs:
-  test:
+  update:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
-
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -20,7 +25,24 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Test legislative data connection
+      - name: Refresh NYC Council snapshot
         env:
           NYC_LEGISTAR_TOKEN: ${{ secrets.NYC_LEGISTAR_TOKEN }}
         run: python update.py
+
+      - name: Save verified snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/daily_report.json output/previous_snapshot.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update NYC Council discovery snapshot"
+            git push
+          fi
+
+      - name: Upload report for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: legislative-daily-report
+          path: output/daily_report.json
+          retention-days: 30
