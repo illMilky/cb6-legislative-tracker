@@ -1,63 +1,50 @@
-# CB6 // LOCAL LEGISLATION TRACKER
+# Forest Hills / Rego Park Legislative Monitor
 
-A small, private, terminal-style tracker for legislation introduced by elected officials representing **Forest Hills and Rego Park**.
+A private, minimal daily monitor of NYC Council legislation sponsored or co-sponsored by Council Members whose districts include Forest Hills and/or Rego Park.
 
-## Product goal
+## The daily view
 
-At a glance, answer three questions:
+1. **Active legislation** — bill/resolution number, official title, current status, local sponsors and roles, next confirmed Council action.
+2. **New this week** — newly introduced matters and matters with a newly detected local sponsorship.
+3. **Upcoming actions** — confirmed future Council events where a tracked matter appears on the agenda.
+4. **Last updated** — timestamp of the last successful refresh.
 
-1. **What is active?** Bills and resolutions sponsored or co-sponsored by the area's elected representatives that have not reached a terminal outcome.
-2. **What's new?** Newly introduced legislation, with the representative's role clearly identified as prime sponsor or co-sponsor.
-3. **What's next?** The next scheduled hearing, committee meeting, stated meeting, vote, or other dated legislative action. Show "No date scheduled" when the official record has no confirmed date.
+No AI summaries, subject taxonomy, elaborate statistics, or per-bill alerts in this version.
 
-Keep the interface minimal. No policy essays, AI summaries, complex charts, or elaborate profiles are required.
+## Current scope
 
-## Initial scope: New York City Council
+- NYC Council only.
+- Current-year Int and Res matters, with the configured current representative roster.
+- The current roster is maintained in `config/cb6_council_roster.json`.
+- The roster is a neighborhood-level discovery list, not an exact address-to-district geocoder.
+- Historical 2024–2025 results are not included in current-term totals until historical representatives are verified.
 
-Track only Council districts whose official NYC Council directory lists Forest Hills and/or Rego Park. Current neighborhood-level discovery roster:
+## Data collection
 
-- District 21 — Shanel Thomas-Henry (Rego Park)
-- District 24 — James F. Gennaro (Forest Hills and Rego Park)
-- District 29 — Lynn C. Schulman (Forest Hills and Rego Park)
-- District 30 — Phil Wong (Rego Park)
+The daily GitHub Action runs `update.py` against the official NYC Council Legistar API. It retrieves matters, their sponsor relationships, upcoming events, and event agenda items. A persistent sponsor cache avoids refetching sponsor records when the matter's last-modified timestamp has not changed.
 
-Official source: https://council.nyc.gov/districts/
+- API documentation: https://council.nyc.gov/legislation/api/
+- Legistar portal: https://legistar.council.nyc.gov/
+- API base: https://webapi.legistar.com/v1/nyc
 
-This is a neighborhood-level discovery roster, not a parcel-level boundary overlay. Use the Council's address lookup/current district GIS for exact address assignment. The roster is date-effective and must not be applied retroactively to prior terms.
+The API token must be stored as the GitHub Actions repository secret `NYC_LEGISTAR_TOKEN`. Never commit the token.
 
-### Historical coverage
+## Important interpretation rules
 
-The requested archive window is 2024–2026. NYC Legistar identifies separate sessions: 2024–2025 and 2026–2029. Historical 2024–2025 representatives must be independently verified before those records are labeled as local-representative matches. Do not apply the current 2026–2029 roster to earlier bills.
+- The role of prime sponsor is determined from the first sponsor sequence across **all** sponsors on the matter; tracked local sponsors are not automatically treated as prime sponsors.
+- A matter appears once, even if multiple tracked representatives sponsor it.
+- A matter is active unless its official status indicates a terminal outcome (e.g. enacted, adopted, withdrawn, vetoed, or filed at end of session).
+- The next action is shown only when an upcoming official Council event agenda item links to the matter. Otherwise show “No date scheduled.”
+- “New this week” includes current-year introductions in the last seven days and newly detected local sponsorship changes.
+- A refresh failure preserves the previous report rather than publishing an empty or partial result.
+- Historical scans remain separate and are not the source of current-term local totals.
 
-## Minimal daily dashboard
+## Run it
 
-- **Active bills:** one row per bill, with bill number, short official title, current status, prime sponsor/co-sponsors, and next confirmed key date.
-- **New this week:** newly introduced bills, clearly marking sponsor versus co-sponsor.
-- **Upcoming actions:** next dated hearings, committee agendas, stated meetings, and votes, linked to official records.
-- **Last updated:** timestamp of the last successful source refresh.
+Open **Actions → Legislative Tracker → Run workflow** for a manual data refresh. It also runs daily on the configured schedule.
 
-Default sort: next key date first for active items; newest introduction first for new items. Keep a bill visible only once even when multiple tracked representatives sponsor it.
-
-## Data rules
-
-- NYC Council Legistar is the authoritative source for Council matters, sponsors, histories, events, and roll-call votes: https://council.nyc.gov/legislation/api/
-- Use official records and preserve direct links to each bill and event.
-- Distinguish prime sponsor from co-sponsor.
-- An upcoming date is shown only when confirmed by an official event/agenda or matter-history record. Never infer a date.
-- Separate bill status from next scheduled action.
-- Preserve records and source timestamps; do not treat a bill disappearing from a limited query as withdrawn.
-- Daily refresh, with manual refresh available.
-- Weekly email is a concise Friday digest; no per-bill alerts.
-- Keep this repository private and keep API credentials in GitHub Actions secrets.
+The separate **CB6 Full Session Scan** is now manual-only historical research infrastructure; it is not required for the daily dashboard.
 
 ## Expansion path
 
-After the NYC Council tracker is stable, add the New York State Assembly and Senate, then the U.S. House and Senate. Use the same minimal fields and date-effective district-representative rosters at each level.
-
-## Important current implementation caveat
-
-The existing 2024–2026 sponsor scan was built using an earlier provisional roster. It must be corrected before its 997-record result is treated as a valid Forest Hills/Rego Park inventory. The current roster above adds District 21 and removes District 32, and historical 2024–2025 coverage requires a separate roster. The 997 count is not a verified local total.
-
-## Running the current workflows
-
-Open the repository's **Actions** tab to run the existing workflows manually. The daily snapshot and session scan are collection/testing infrastructure; the minimal user-facing dashboard described above is the target product.
+After the NYC Council monitor is stable, add New York State Assembly/Senate and then U.S. House/Senate, each with its own date-effective district roster and official data source.
