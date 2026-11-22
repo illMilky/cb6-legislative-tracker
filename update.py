@@ -1,125 +1,97 @@
-"""NYC Council data-health and recent-activity snapshot.
-
-This is a discovery-stage report, NOT a CB6-filtered legislative inventory.
-It samples the most recently introduced matters and does not infer votes,
-scheduled hearings, or district relevance.
-"""
-import datetime as dt
-import json
-import os
-import sys
-import urllib.error
-import urllib.parse
-import urllib.request
+"""Daily Forest Hills / Rego Park NYC Council legislative monitor."""
+import concurrent.futures, datetime as dt, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
-
-BASE = "https://webapi.legistar.com/v1/nyc/Matters"
-HEADERS = {"User-Agent": "CB6-Legislative-Tracker/0.2"}
-OUT = Path("output")
-OUT.mkdir(exist_ok=True)
-
-
-def get_json(url, params):
-    query = urllib.parse.urlencode(params)
-    request = urllib.request.Request(f"{url}?{query}", headers=HEADERS)
-    with urllib.request.urlopen(request, timeout=45) as response:
-        return json.load(response)
-
-
-def main():
-    token = os.environ.get("NYC_LEGISTAR_TOKEN")
-    if not token:
-        raise RuntimeError("NYC_LEGISTAR_TOKEN secret is missing")
-
-    now = dt.datetime.now(dt.timezone.utc)
-    # Keep the API call small while the CB6 representative roster is unverified.
-    matters = get_json(BASE, {
-        "token": token, "$top": 100, "$orderby": "MatterIntroDate desc"
-    })
-    if not isinstance(matters, list):
-        raise RuntimeError("Unexpected API response: expected a list")
-    if not matters:
-        raise RuntimeError("No matters returned; refusing to publish empty snapshot")
-
-    candidates = [
-        m for m in matters
-        if str(m.get("MatterFile") or "").startswith(("Int ", "Res "))
-    ]
-    current = {}
-    for matter in candidates:
-        matter_id = matter.get("MatterId")
-        if matter_id is None:
-            continue
-        current[str(matter_id)] = {
-            "id": matter_id,
-            "number": matter.get("MatterFile"),
-            "title": matter.get("MatterName"),
-            "status": matter.get("MatterStatusName"),
-            "introduced": matter.get("MatterIntroDate"),
-            "last_modified": matter.get("MatterLastModifiedUtc"),
-        }
-
-    previous_path = OUT / "previous_snapshot.json"
-    previous = {}
-    if previous_path.exists():
+ROOT="https://webapi.legistar.com/v1/nyc"; OUT=Path("output"); OUT.mkdir(exist_ok=True)
+CACHE=OUT/"live_sponsor_cache.json"; SNAP=OUT/"live_previous_snapshot.json"; REPORT=OUT/"daily_report.json"
+ROSTER=json.loads(Path("config/cb6_council_roster.json").read_text())
+HEADERS={"User-Agent":"ForestHills-RegoPark-Legislative-Monitor/1.0"}
+TERMINAL=("enacted","adopted","filed (end of session)","withdrawn","vetoed","failed","rejected","law")
+def norm(x): return re.sub(r"[^a-z0-9]","",str(x or "").casefold())
+def api(path,token,params=None):
+    q=urllib.parse.urlencode({"token":token,**(params or {})}); req=urllib.request.Request(f"{ROOT}/{path}?{q}",headers=HEADERS)
+    for n in range(5):
         try:
-            loaded = json.loads(previous_path.read_text())
-            previous = loaded.get("records", {})
-        except (ValueError, OSError):
-            print("WARNING: Previous snapshot unreadable; change counts unavailable")
-
-    added = sorted(set(current) - set(previous))
-    modified = sorted(
-        key for key in set(current) & set(previous)
-        if current[key] != previous[key]
-    )
-    removed_from_sample = len(set(previous) - set(current))
-    # Sample membership changes are NOT legislative removals.
-    first_run = not previous_path.exists()
-    activity = [
-        {"kind": "NEW_TO_SAMPLE", **current[key]} for key in added
-    ] + [
-        {"kind": "CHANGED", **current[key]} for key in modified
-    ]
-
-    report = {
-        "generated_at_utc": now.isoformat(),
-        "source": "NYC Council Legistar API",
-        "scope": "Latest 100 introduced matters; Int/Res only; NOT CB6 filtered",
-        "sampled_matters": len(matters),
-        "sampled_bills_resolutions": len(current),
-        "baseline_available": not first_run,
-        "new_to_sample": len(added) if not first_run else None,
-        "changed_in_sample": len(modified) if not first_run else None,
-        "left_sample": removed_from_sample if not first_run else None,
-        "activity": activity if not first_run else [],
-    }
-    (OUT / "daily_report.json").write_text(json.dumps(report, indent=2) + "\n")
-    previous_path.write_text(json.dumps({
-        "generated_at_utc": now.isoformat(), "records": current
-    }, indent=2) + "\n")
-
-    print("\nCB6 LEGISLATIVE TRACKER // DISCOVERY")
-    print("=" * 44)
-    print("Source              : NYC Council Legistar")
-    print("Scope               : Latest 100 matters (NOT CB6-filtered)")
-    print(f"Records sampled     : {len(matters)}")
-    print(f"Bills/resolutions   : {len(current)}")
-    if first_run:
-        print("Changes             : Baseline established; none inferred")
-    else:
-        print(f"New to sample       : {len(added)}")
-        print(f"Changed in sample   : {len(modified)}")
-        print(f"Left sample         : {removed_from_sample} (not withdrawn)")
-    print(f"Checked UTC         : {now.strftime('%Y-%m-%d %H:%M')}")
-    print("Votes/upcoming      : Not collected yet")
-    print("CB6 representative filter: Not implemented yet")
-    print("=" * 44)
-
-
-if __name__ == "__main__":
-    try:
-        main()
-    except (urllib.error.URLError, ValueError, RuntimeError) as exc:
-        print(f"ERROR: {exc}", file=sys.stderr)
-        sys.exit(1)
+            with urllib.request.urlopen(req,timeout=50) as res: data=json.load(res)
+            if not isinstance(data,list): raise RuntimeError(f"Unexpected collection response: {path}")
+            return data
+        except urllib.error.HTTPError as e:
+            if e.code not in (429,500,502,503,504) or n==4: raise
+            time.sleep(min(2**n,20))
+        except (urllib.error.URLError,TimeoutError):
+            if n==4: raise
+            time.sleep(min(2**n,20))
+def paged(path,token,params,size=500):
+    out=[]; skip=0
+    while True:
+        page=api(path,token,{**params,"$top":size,"$skip":skip}); out.extend(page)
+        if len(page)<size: return out
+        skip+=len(page)
+        if skip>20000: raise RuntimeError(f"Unexpectedly large {path} response")
+def active(status):
+    s=str(status or "").strip().casefold()
+    return not any(x in s for x in TERMINAL)
+def bill_url(m):
+    mid=m.get("MatterId"); guid=m.get("MatterGuid")
+    return f"https://legistar.council.nyc.gov/LegislationDetail.aspx?ID={mid}&GUID={guid}" if guid else f"https://legistar.council.nyc.gov/LegislationDetail.aspx?ID={mid}"
+def main():
+    token=os.environ.get("NYC_LEGISTAR_TOKEN")
+    if not token: raise RuntimeError("NYC_LEGISTAR_TOKEN secret is missing")
+    now=dt.datetime.now(dt.timezone.utc); today=now.date(); start=f"{today.year}-01-01"; end=f"{today.year+1}-01-01"
+    aliases={norm(a):m for m in ROSTER["members"] for a in m["aliases"]}
+    matters=paged("Matters",token,{"$filter":f"MatterIntroDate ge datetime'{start}' and MatterIntroDate lt datetime'{end}'","$orderby":"MatterIntroDate desc"})
+    matters=[m for m in matters if m.get("MatterId") is not None and str(m.get("MatterFile") or "").startswith(("Int ","Res "))]
+    if not matters: raise RuntimeError("No current-year Int/Res returned; preserving prior report")
+    cache=json.loads(CACHE.read_text()).get("records",{}) if CACHE.exists() else {}
+    refresh=[m for m in matters if str(m["MatterId"]) not in cache or cache[str(m["MatterId"])].get("last_modified")!=m.get("MatterLastModifiedUtc")]
+    def sponsors(m):
+        rows=api(f"Matters/{m['MatterId']}/Sponsors",token); found=[]; seen=set()
+        for s in rows:
+            member=aliases.get(norm(s.get("MatterSponsorName")))
+            if not member: continue
+            key=(member["district"],s.get("MatterSponsorNameId"),s.get("MatterSponsorSequence"))
+            if key in seen: continue
+            seen.add(key); found.append({"member":member["name"],"district":member["district"],"neighborhoods":member.get("neighborhoods",[]),"api_name":s.get("MatterSponsorName"),"sponsor_id":s.get("MatterSponsorNameId"),"sequence":s.get("MatterSponsorSequence")})
+        first=min([x["sequence"] for x in found if isinstance(x.get("sequence"),(int,float))],default=None)
+        for x in found: x["role"]="Prime sponsor" if first is not None and x["sequence"]==first else "Co-sponsor"
+        return str(m["MatterId"]),{"last_modified":m.get("MatterLastModifiedUtc"),"sponsors":found}
+    if refresh:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+            for mid,val in pool.map(sponsors,refresh): cache[mid]=val
+    current={}
+    for m in matters:
+        mid=str(m["MatterId"]); matched=cache.get(mid,{}).get("sponsors",[])
+        if not matched: continue
+        current[mid]={"id":m["MatterId"],"number":m.get("MatterFile"),"title":m.get("MatterName"),"status":m.get("MatterStatusName"),"introduced":m.get("MatterIntroDate"),"last_modified":m.get("MatterLastModifiedUtc"),"sponsors":matched,"url":bill_url(m),"active":active(m.get("MatterStatusName"))}
+    # Link confirmed future Council events to their agenda matter IDs.
+    end_date=today+dt.timedelta(days=60)
+    events=paged("Events",token,{"$filter":f"EventDate ge datetime'{today.isoformat()}' and EventDate lt datetime'{end_date.isoformat()}'","$orderby":"EventDate asc"},200)
+    def event_items(e): return e,api(f"Events/{e['EventId']}/EventItems",token)
+    linked={}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        for e,items in pool.map(event_items,[e for e in events if e.get("EventId") is not None]):
+            for item in items:
+                mid=str(item.get("EventItemMatterId") or "")
+                if mid not in current: continue
+                linked.setdefault(mid,[]).append({"date":e.get("EventDate"),"event":e.get("EventBodyName") or e.get("EventName"),"event_name":e.get("EventName"),"item_action":item.get("EventItemTitle") or item.get("EventItemActionName"),"event_url":f"https://legistar.council.nyc.gov/MeetingDetail.aspx?ID={e.get('EventId')}&GUID={e.get('EventGuid')}" if e.get("EventGuid") else None})
+    for mid,r in current.items():
+        r["upcoming_actions"]=sorted(linked.get(mid,[]),key=lambda x:x.get("date") or "")
+        r["next_action"]=r["upcoming_actions"][0] if r["upcoming_actions"] else None
+    previous=json.loads(SNAP.read_text()).get("records",{}) if SNAP.exists() else {}
+    new_ids=set(current)-set(previous); changed={k for k in set(current)&set(previous) if current[k]!=previous[k]}
+    week=(today-dt.timedelta(days=7)).isoformat()
+    new=[r for mid,r in current.items() if str(r.get("introduced") or "")[:10]>=week or mid in new_ids]
+    active_rows=[r for r in current.values() if r["active"]]
+    active_rows.sort(key=lambda r:(r["next_action"] is None,(r["next_action"] or {}).get("date") or "9999",r.get("introduced") or ""))
+    new.sort(key=lambda r:r.get("introduced") or "",reverse=True)
+    upcoming=sorted([{"bill":r["number"],"title":r["title"],"bill_url":r["url"],**a} for r in current.values() for a in r["upcoming_actions"]],key=lambda x:x.get("date") or "")
+    stamp=now.isoformat()
+    report={"generated_at_utc":stamp,"source":"NYC Council Legistar API","scope":f"Current-year {today.year} Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.","roster_as_of":ROSTER.get("as_of"),"source_links":{"api":"https://council.nyc.gov/legislation/api/","legislation":"https://legistar.council.nyc.gov/"},"data_health":{"matters_scanned":len(matters),"sponsor_records_refreshed":len(refresh),"local_sponsored_matters":len(current),"events_scanned":len(events),"upcoming_actions_linked":len(upcoming),"historical_roster_verified":False},"active_count":len(active_rows),"new_this_week_count":len(new),"upcoming_actions_count":len(upcoming),"active":active_rows,"new_this_week":new,"upcoming_actions":upcoming[:100]}
+    REPORT.write_text(json.dumps(report,indent=2)+"\n"); SNAP.write_text(json.dumps({"generated_at_utc":stamp,"records":current},indent=2)+"\n"); CACHE.write_text(json.dumps({"generated_at_utc":stamp,"records":cache},indent=2)+"\n")
+    print("FOREST HILLS / REGO PARK // NYC COUNCIL MONITOR")
+    print(f"Matters scanned: {len(matters)} | Sponsor records refreshed: {len(refresh)}")
+    print(f"Local matters: {len(current)} | Active: {len(active_rows)} | New this week: {len(new)} | Upcoming actions: {len(upcoming)}")
+    print(f"Events scanned: {len(events)} | Updated UTC: {stamp} | Historical roster: NOT INCLUDED")
+if __name__=="__main__":
+    try: main()
+    except Exception as exc:
+        print(f"UPDATE FAILED (previous report preserved): {exc}",file=sys.stderr); sys.exit(1)
