@@ -21,4 +21,6 @@ jobs:
           python-version: '3.12'
 
       - name: Test legislative data connection
+        env:
+          NYC_LEGISTAR_TOKEN: ${{ secrets.NYC_LEGISTAR_TOKEN }}
         run: python update.py
