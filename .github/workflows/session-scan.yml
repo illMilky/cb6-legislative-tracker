@@ -1,0 +1,46 @@
+name: CB6 Full Session Scan
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 14 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cb6-full-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Scan current-session sponsors
+        env:
+          NYC_LEGISTAR_TOKEN: ${{ secrets.NYC_LEGISTAR_TOKEN }}
+        run: python session_scan.py
+      - name: Commit verified scan state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/cb6_scan_state.json
+          if [ -f output/cb6_inventory.json ]; then git add output/cb6_inventory.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Update CB6 full-session sponsor scan"
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Upload scan results
+        uses: actions/upload-artifact@v4
+        with:
+          name: cb6-session-scan
+          path: |
+            output/cb6_scan_state.json
+            output/cb6_inventory.json
+          retention-days: 14
