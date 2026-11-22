@@ -2,6 +2,10 @@
 
 ### [📱 Open the mobile dashboard](DASHBOARD.md)
 
+### [🖨️ Weekly printable legislative calendar](WEEKLY_CALENDAR.md)
+
+Only this week's Monday–Sunday future officially scheduled agenda items linked to tracked bills are included; no unrelated active bills. Opens in GitHub Mobile and can be printed from a browser. It refreshes automatically after each successful scan.
+
 Open **DASHBOARD.md** in the GitHub iPhone app. This private dashboard shows active legislation, new sponsorships and confirmed upcoming agenda dates. It regenerates after a successful daily or manual workflow run.
 
 
