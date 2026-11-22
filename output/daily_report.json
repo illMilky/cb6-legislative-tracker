@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-22T05:15:49.987524+00:00",
+  "generated_at_utc": "2026-11-22T05:47:10.569019+00:00",
   "source": "NYC Council Legistar API",
   "scope": "Current-year 2026 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
   "roster_as_of": "2026-11-21",
@@ -48,14 +48,14 @@
           "event": "Committee on Disabilities",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22829&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         },
         {
           "date": "2026-11-24T00:00:00",
           "event": "Committee on Parks and Recreation",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22830&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -63,7 +63,7 @@
         "event": "Committee on Disabilities",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22829&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -95,7 +95,7 @@
           "event": "Committee on Small Business",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to establishing a program to provide small businesses with technology literacy training",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22831&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -103,7 +103,7 @@
         "event": "Committee on Small Business",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to establishing a program to provide small businesses with technology literacy training",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22831&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -135,14 +135,14 @@
           "event": "Committee on Contracts",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a discounted bike share rate for seniors",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22815&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         },
         {
           "date": "2026-12-02T00:00:00",
           "event": "Committee on Transportation and Infrastructure",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a discounted bike share rate for seniors",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22816&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -150,7 +150,7 @@
         "event": "Committee on Contracts",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a discounted bike share rate for seniors",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22815&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -181,14 +181,14 @@
           "event": "Committee on Contracts",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to setting maximum amounts for certain member usage fees charged by a bike share operator",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22815&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         },
         {
           "date": "2026-12-02T00:00:00",
           "event": "Committee on Transportation and Infrastructure",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to setting maximum amounts for certain member usage fees charged by a bike share operator",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22816&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -196,7 +196,7 @@
         "event": "Committee on Contracts",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to setting maximum amounts for certain member usage fees charged by a bike share operator",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22815&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -228,14 +228,14 @@
           "event": "Committee on Contracts",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a discounted bike share rate for CUNY students",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22815&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         },
         {
           "date": "2026-12-02T00:00:00",
           "event": "Committee on Transportation and Infrastructure",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a discounted bike share rate for CUNY students",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22816&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -243,7 +243,7 @@
         "event": "Committee on Contracts",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a discounted bike share rate for CUNY students",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22815&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -275,7 +275,7 @@
           "event": "Committee on Mental Health and Substance Use",
           "event_name": null,
           "item_action": "Resolution calling upon the New York State Legislature to pass, and the Governor to sign, S.10462/A.11315, in relation to requiring State University of New York and City University of New York institutions which offer a master of social work degree program to offer a maternal mental health elective course to students",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22893&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -283,7 +283,7 @@
         "event": "Committee on Mental Health and Substance Use",
         "event_name": null,
         "item_action": "Resolution calling upon the New York State Legislature to pass, and the Governor to sign, S.10462/A.11315, in relation to requiring State University of New York and City University of New York institutions which offer a master of social work degree program to offer a maternal mental health elective course to students",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22893&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -326,14 +326,14 @@
           "event": "Committee on Veterans",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22899&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         },
         {
           "date": "2026-12-09T00:00:00",
           "event": "Committee on Small Business",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22900&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -341,7 +341,7 @@
         "event": "Committee on Veterans",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22899&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -373,7 +373,7 @@
           "event": "Committee on Consumer and Worker Protection",
           "event_name": null,
           "item_action": "A Local Law to amend the New York city charter, in relation to records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -381,7 +381,7 @@
         "event": "Committee on Consumer and Worker Protection",
         "event_name": null,
         "item_action": "A Local Law to amend the New York city charter, in relation to records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -447,7 +447,7 @@
           "event": "Committee on Consumer and Worker Protection",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring pharmacies and food retail stores to staff self-service checkout areas and impose a 15-item maximum for self-service checkout purchases to help combat retail theft",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -455,7 +455,7 @@
         "event": "Committee on Consumer and Worker Protection",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring pharmacies and food retail stores to staff self-service checkout areas and impose a 15-item maximum for self-service checkout purchases to help combat retail theft",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -487,7 +487,7 @@
           "event": "Committee on Consumer and Worker Protection",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to licensing of businesses that engage individuals to sell tickets in public spaces",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -495,7 +495,7 @@
         "event": "Committee on Consumer and Worker Protection",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to licensing of businesses that engage individuals to sell tickets in public spaces",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -538,7 +538,7 @@
           "event": "Committee on Consumer and Worker Protection",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to price disclosures by veterinary care facilities and publication of veterinary care facility price information",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -546,13 +546,13 @@
         "event": "Committee on Consumer and Worker Protection",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to price disclosures by veterinary care facilities and publication of veterinary care facility price information",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
       "id": 79315,
       "number": "Int 1121-2026",
-      "title": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.",
+      "title": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children\u2019s services or criminal incarceration.",
       "status": "Committee",
       "introduced": "2026-10-08T00:00:00",
       "last_modified": "2026-11-12T15:37:20.69",
@@ -576,30 +576,30 @@
           "date": "2026-12-10T00:00:00",
           "event": "Committee on Children and Youth",
           "event_name": null,
-          "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children\u2019s services or criminal incarceration",
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22865&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         },
         {
           "date": "2026-12-10T00:00:00",
           "event": "Committee on Civil Service and Labor",
           "event_name": null,
-          "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children\u2019s services or criminal incarceration",
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22866&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         },
         {
           "date": "2026-12-10T00:00:00",
           "event": "Committee on Workforce Development",
           "event_name": null,
-          "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children\u2019s services or criminal incarceration",
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22867&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
         "date": "2026-12-10T00:00:00",
         "event": "Committee on Children and Youth",
         "event_name": null,
-        "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children\u2019s services or criminal incarceration",
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22865&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -631,7 +631,7 @@
           "event": "Committee on Consumer and Worker Protection",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to human staffing at health clubs and certain non-food retail stores",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -639,7 +639,7 @@
         "event": "Committee on Consumer and Worker Protection",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to human staffing at health clubs and certain non-food retail stores",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -705,7 +705,7 @@
           "event": "Committee on Contracts",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring payment of undisputed invoice amounts under city contracts",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -713,7 +713,7 @@
         "event": "Committee on Contracts",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring payment of undisputed invoice amounts under city contracts",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -779,7 +779,7 @@
           "event": "Committee on Contracts",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to the payment of invoices during pending contract modifications on human services contracts",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -787,7 +787,7 @@
         "event": "Committee on Contracts",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to the payment of invoices during pending contract modifications on human services contracts",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -830,7 +830,7 @@
           "event": "Committee on Contracts",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to establishing budget-readiness and invoiceability standards for human services contracts",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -838,7 +838,7 @@
         "event": "Committee on Contracts",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to establishing budget-readiness and invoiceability standards for human services contracts",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -1274,7 +1274,7 @@
     {
       "id": 77140,
       "number": "Int 0311-2026",
-      "title": "Requiring the police department’s property clerk to look for a claimant’s identification in seized property upon request.",
+      "title": "Requiring the police department\u2019s property clerk to look for a claimant\u2019s identification in seized property upon request.",
       "status": "Committee",
       "introduced": "2026-01-29T00:00:00",
       "last_modified": "2026-10-26T17:27:05.687",
@@ -1396,7 +1396,7 @@
     {
       "id": 77201,
       "number": "Int 0048-2026",
-      "title": "Translating the citizen’s air complaint program portal into the designated citywide languages.",
+      "title": "Translating the citizen\u2019s air complaint program portal into the designated citywide languages.",
       "status": "Laid Over in Committee",
       "introduced": "2026-01-29T00:00:00",
       "last_modified": "2026-11-16T13:39:49.47",
@@ -1903,7 +1903,7 @@
     {
       "id": 77271,
       "number": "Int 0029-2026",
-      "title": "Requiring the department of buildings to create and maintain an assistance and outreach program for compliance with façade inspection requirements",
+      "title": "Requiring the department of buildings to create and maintain an assistance and outreach program for compliance with fa\u00e7ade inspection requirements",
       "status": "Committee",
       "introduced": "2026-01-29T00:00:00",
       "last_modified": "2026-10-26T17:25:28.977",
@@ -2570,7 +2570,7 @@
     {
       "id": 77353,
       "number": "Res 0047-2026",
-      "title": "Require that purchasers of new limited use motorcycles present a driver’s license appropriate for the legal operation of such limited use motorcycles. (A.8052 and S.7703)",
+      "title": "Require that purchasers of new limited use motorcycles present a driver\u2019s license appropriate for the legal operation of such limited use motorcycles. (A.8052 and S.7703)",
       "status": "Committee",
       "introduced": "2026-01-29T00:00:00",
       "last_modified": "2026-11-17T16:59:12.53",
@@ -4182,7 +4182,7 @@
     {
       "id": 77581,
       "number": "Res 0110-2026",
-      "title": "Wendy’s Law.",
+      "title": "Wendy\u2019s Law.",
       "status": "Committee",
       "introduced": "2026-01-29T00:00:00",
       "last_modified": "2026-10-26T17:27:10.377",
@@ -4709,7 +4709,7 @@
     {
       "id": 77627,
       "number": "Res 0128-2026",
-      "title": "United States Federal Aviation Administration to eliminate the continual use of LaGuardia Airport’s TNNIS flight path.",
+      "title": "United States Federal Aviation Administration to eliminate the continual use of LaGuardia Airport\u2019s TNNIS flight path.",
       "status": "Committee",
       "introduced": "2026-01-29T00:00:00",
       "last_modified": "2026-10-26T17:27:28.873",
@@ -4821,7 +4821,7 @@
     {
       "id": 77639,
       "number": "Res 0129-2026",
-      "title": "Amending New York State’s animal cruelty laws by codifying them in the Penal Law and increasing penalties.",
+      "title": "Amending New York State\u2019s animal cruelty laws by codifying them in the Penal Law and increasing penalties.",
       "status": "Committee",
       "introduced": "2026-01-29T00:00:00",
       "last_modified": "2026-10-26T17:27:29.28",
@@ -5840,7 +5840,7 @@
     {
       "id": 77787,
       "number": "Res 0153-2026",
-      "title": "Recognize institutional and systemic racism and generations of harm embedded in today’s child protective services (CPS) systems.",
+      "title": "Recognize institutional and systemic racism and generations of harm embedded in today\u2019s child protective services (CPS) systems.",
       "status": "Committee",
       "introduced": "2026-01-29T00:00:00",
       "last_modified": "2026-10-26T17:28:05.733",
@@ -7421,7 +7421,7 @@
     {
       "id": 78027,
       "number": "Res 0250-2026",
-      "title": "GLSEN’s 2023-2024 “Rise Up for Youth” campaign.",
+      "title": "GLSEN\u2019s 2023-2024 \u201cRise Up for Youth\u201d campaign.",
       "status": "Laid Over in Committee",
       "introduced": "2026-02-12T00:00:00",
       "last_modified": "2026-10-26T14:33:39.06",
@@ -7977,7 +7977,7 @@
     {
       "id": 78064,
       "number": "Int 0561-2026",
-      "title": "Regulating the idling of engines and the use of citizen’s complaints to enforce laws enforced by the department of environmental protection.",
+      "title": "Regulating the idling of engines and the use of citizen\u2019s complaints to enforce laws enforced by the department of environmental protection.",
       "status": "Laid Over in Committee",
       "introduced": "2026-02-12T00:00:00",
       "last_modified": "2026-11-16T13:39:59.813",
@@ -8547,7 +8547,7 @@
     {
       "id": 78089,
       "number": "Res 0192-2026",
-      "title": "Adopt a “not protective” determination in its third five-year review report concerning the Hudson River polychlorinated biphenyl cleanup.",
+      "title": "Adopt a \u201cnot protective\u201d determination in its third five-year review report concerning the Hudson River polychlorinated biphenyl cleanup.",
       "status": "Committee",
       "introduced": "2026-02-12T00:00:00",
       "last_modified": "2026-10-26T14:33:08.103",
@@ -10114,7 +10114,7 @@
     {
       "id": 78428,
       "number": "Int 0796-2026",
-      "title": "Regulating the police department’s response to first amendment events.",
+      "title": "Regulating the police department\u2019s response to first amendment events.",
       "status": "Committee",
       "introduced": "2026-03-26T00:00:00",
       "last_modified": "2026-11-17T14:19:51.18",
@@ -10599,7 +10599,7 @@
     {
       "id": 78548,
       "number": "Res 0426-2026",
-      "title": "“Hot Foods Act of 2025\" (S.1202/H.R.2512).",
+      "title": "\u201cHot Foods Act of 2025\" (S.1202/H.R.2512).",
       "status": "Laid Over in Committee",
       "introduced": "2026-04-16T00:00:00",
       "last_modified": "2026-11-12T18:35:15.767",
@@ -10676,7 +10676,7 @@
     {
       "id": 78555,
       "number": "Res 0422-2026",
-      "title": "Issue an emergency rule restricting Con Edison’s ability to apply its interconnection methodology.",
+      "title": "Issue an emergency rule restricting Con Edison\u2019s ability to apply its interconnection methodology.",
       "status": "Committee",
       "introduced": "2026-04-16T00:00:00",
       "last_modified": "2026-11-10T14:12:12.19",
@@ -10702,7 +10702,7 @@
     {
       "id": 78570,
       "number": "Res 0427-2026",
-      "title": "“New York affordable drug manufacturing act”. (S.4786/A.8345A)",
+      "title": "\u201cNew York affordable drug manufacturing act\u201d. (S.4786/A.8345A)",
       "status": "Laid Over in Committee",
       "introduced": "2026-04-16T00:00:00",
       "last_modified": "2026-08-17T14:22:08.697",
@@ -11915,7 +11915,7 @@
     {
       "id": 78772,
       "number": "Int 0897-2026",
-      "title": "Department of social services’ response to certain severe winter weather conditions.",
+      "title": "Department of social services\u2019 response to certain severe winter weather conditions.",
       "status": "Laid Over in Committee",
       "introduced": "2026-05-14T00:00:00",
       "last_modified": "2026-11-09T19:43:25.443",
@@ -11978,7 +11978,7 @@
     {
       "id": 78776,
       "number": "Res 0467-2026",
-      "title": "Establish a camera enforcement program to enforce a state law which prohibits motorists from blocking the intersection and crosswalk, known as the “Don’t Block the Box” Law.",
+      "title": "Establish a camera enforcement program to enforce a state law which prohibits motorists from blocking the intersection and crosswalk, known as the \u201cDon\u2019t Block the Box\u201d Law.",
       "status": "Committee",
       "introduced": "2026-05-14T00:00:00",
       "last_modified": "2026-09-11T14:01:10.67",
@@ -12338,7 +12338,7 @@
     {
       "id": 78913,
       "number": "Res 0482-2026",
-      "title": "Support of the Wildlife Conservation Society’s New York Aquarium’s proposal to have Hudson Canyon.",
+      "title": "Support of the Wildlife Conservation Society\u2019s New York Aquarium\u2019s proposal to have Hudson Canyon.",
       "status": "Committee",
       "introduced": "2026-05-20T00:00:00",
       "last_modified": "2026-10-21T14:14:51",
@@ -13024,7 +13024,7 @@
     {
       "id": 79014,
       "number": "Res 0503-2026",
-      "title": "Review Major League Baseball’s antitrust exemption and the Federal Communications Commission to explore approaches that promote the availability of professional sports programming on free, over-the-air broadcast television.",
+      "title": "Review Major League Baseball\u2019s antitrust exemption and the Federal Communications Commission to explore approaches that promote the availability of professional sports programming on free, over-the-air broadcast television.",
       "status": "Committee",
       "introduced": "2026-06-11T00:00:00",
       "last_modified": "2026-09-30T14:24:17.907",
@@ -13050,7 +13050,7 @@
     {
       "id": 79039,
       "number": "Res 0512-2026",
-      "title": "Provide for a continuation of senior citizen rent increase exemption or disability rent increase exemption benefits after a period of ineligibility due to a head of household’s temporary increase in income. (S.4252/A.10721)",
+      "title": "Provide for a continuation of senior citizen rent increase exemption or disability rent increase exemption benefits after a period of ineligibility due to a head of household\u2019s temporary increase in income. (S.4252/A.10721)",
       "status": "Laid Over in Committee",
       "introduced": "2026-06-11T00:00:00",
       "last_modified": "2026-11-17T20:36:04.66",
@@ -13191,7 +13191,7 @@
     {
       "id": 79059,
       "number": "Int 0934-2026",
-      "title": "The creation of additional annual income categories and corresponding exemption percentages for certain households eligible for the senior citizens homeowners’ exemption.",
+      "title": "The creation of additional annual income categories and corresponding exemption percentages for certain households eligible for the senior citizens homeowners\u2019 exemption.",
       "status": "Laid Over in Committee",
       "introduced": "2026-06-11T00:00:00",
       "last_modified": "2026-10-01T15:48:59.967",
@@ -13829,7 +13829,7 @@
     {
       "id": 79170,
       "number": "Int 0993-2026",
-      "title": "Establishing the taxi and limousine commission’s authority over pedicabs, and to repeal subchapter 9 of chapter 2 of title 20 of such code relating to the department of consumer and worker protection’s oversight and regulation of pedicabs.",
+      "title": "Establishing the taxi and limousine commission\u2019s authority over pedicabs, and to repeal subchapter 9 of chapter 2 of title 20 of such code relating to the department of consumer and worker protection\u2019s oversight and regulation of pedicabs.",
       "status": "Laid Over in Committee",
       "introduced": "2026-08-13T00:00:00",
       "last_modified": "2026-10-14T20:02:55.533",
@@ -13943,7 +13943,7 @@
     {
       "id": 79241,
       "number": "Res 0593-2026",
-      "title": "Expand authorizing language for the Commercial Property Assessed Clean Energy (“C-PACE”) Program (S.1335-B/A.5404-B).",
+      "title": "Expand authorizing language for the Commercial Property Assessed Clean Energy (\u201cC-PACE\u201d) Program (S.1335-B/A.5404-B).",
       "status": "Committee",
       "introduced": "2026-08-13T00:00:00",
       "last_modified": "2026-11-20T19:08:28.797",
@@ -14179,7 +14179,7 @@
     {
       "id": 79275,
       "number": "Res 0610-2026",
-      "title": "Authorizing the City of New York to provide a full exemption from real property taxation to homeowners eligible for the Senior Citizen Homeowners’ Exemption (SCHE) and whose household’s only source of income is Social Security.",
+      "title": "Authorizing the City of New York to provide a full exemption from real property taxation to homeowners eligible for the Senior Citizen Homeowners\u2019 Exemption (SCHE) and whose household\u2019s only source of income is Social Security.",
       "status": "Laid Over in Committee",
       "introduced": "2026-08-13T00:00:00",
       "last_modified": "2026-11-17T19:26:15.013",
@@ -14268,7 +14268,7 @@
     {
       "id": 79302,
       "number": "Int 1017-2026",
-      "title": "Requiring analyses of cooling towers associated with Legionnaires’ disease clusters.",
+      "title": "Requiring analyses of cooling towers associated with Legionnaires\u2019 disease clusters.",
       "status": "Laid Over in Committee",
       "introduced": "2026-08-13T00:00:00",
       "last_modified": "2026-09-30T15:53:58.86",
@@ -14293,7 +14293,7 @@
     {
       "id": 79308,
       "number": "Int 1010-2026",
-      "title": "Increasing the maximum income level qualifying for the senior citizen homeowner’s exemption and the disabled homeowner’s exemption.",
+      "title": "Increasing the maximum income level qualifying for the senior citizen homeowner\u2019s exemption and the disabled homeowner\u2019s exemption.",
       "status": "Laid Over in Committee",
       "introduced": "2026-08-13T00:00:00",
       "last_modified": "2026-10-20T13:19:38.67",
@@ -14330,7 +14330,7 @@
     {
       "id": 79313,
       "number": "Int 1016-2026",
-      "title": "Establishing a Legionnaires’ disease hotline.",
+      "title": "Establishing a Legionnaires\u2019 disease hotline.",
       "status": "Committee",
       "introduced": "2026-08-13T00:00:00",
       "last_modified": "2026-09-30T15:53:57.453",
@@ -14382,7 +14382,7 @@
     {
       "id": 79318,
       "number": "Int 0999-2026",
-      "title": "Establishing temporary Legionnaires’ disease testing sites and a digital map of testing sites.",
+      "title": "Establishing temporary Legionnaires\u2019 disease testing sites and a digital map of testing sites.",
       "status": "Laid Over in Committee",
       "introduced": "2026-08-13T00:00:00",
       "last_modified": "2026-09-30T15:53:46.71",
@@ -14571,7 +14571,7 @@
     {
       "id": 78243,
       "number": "Res 0634-2026",
-      "title": "Recognizing the immeasurable civic value and contributions of 501(c)(19) veterans’ organizations and designating the week that includes November 11, Veterans Day, annually as Veterans’ Organizations Awareness Week.",
+      "title": "Recognizing the immeasurable civic value and contributions of 501(c)(19) veterans\u2019 organizations and designating the week that includes November 11, Veterans Day, annually as Veterans\u2019 Organizations Awareness Week.",
       "status": "Laid Over in Committee",
       "introduced": "2026-09-10T00:00:00",
       "last_modified": "2026-11-12T17:58:22.473",
@@ -15509,7 +15509,7 @@
     {
       "id": 79431,
       "number": "Res 0655-2026",
-      "title": "FIFA to pay New York City the $1 million “legacy contribution” promised for hosting the 2026 World Cup.",
+      "title": "FIFA to pay New York City the $1 million \u201clegacy contribution\u201d promised for hosting the 2026 World Cup.",
       "status": "Laid Over in Committee",
       "introduced": "2026-09-24T00:00:00",
       "last_modified": "2026-11-20T14:06:06.697",
@@ -15586,7 +15586,7 @@
     {
       "id": 79494,
       "number": "Res 0645-2026",
-      "title": "“One Big Beautiful Bill\" (OBBA) H.R.1.",
+      "title": "\u201cOne Big Beautiful Bill\" (OBBA) H.R.1.",
       "status": "Committee",
       "introduced": "2026-09-24T00:00:00",
       "last_modified": "2026-11-10T15:28:21.533",
@@ -16205,7 +16205,7 @@
     {
       "id": 79442,
       "number": "Res 0694-2026",
-      "title": "MTA to include “good jobs” standards in its Request for Proposal for new subway cars and encourage rolling stock manufacturers receiving high-dollar value MTA contracts to enter into Community Benefits Agreements with impacted communities.",
+      "title": "MTA to include \u201cgood jobs\u201d standards in its Request for Proposal for new subway cars and encourage rolling stock manufacturers receiving high-dollar value MTA contracts to enter into Community Benefits Agreements with impacted communities.",
       "status": "Committee",
       "introduced": "2026-10-22T00:00:00",
       "last_modified": "2026-11-20T16:03:17.097",
@@ -17122,7 +17122,7 @@
           "event": "Committee on Consumer and Worker Protection",
           "event_name": null,
           "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to human staffing at health clubs and certain non-food retail stores",
-          "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
       "next_action": {
@@ -17130,7 +17130,7 @@
         "event": "Committee on Consumer and Worker Protection",
         "event_name": null,
         "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to human staffing at health clubs and certain non-food retail stores",
-        "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       }
     },
     {
@@ -17273,7 +17273,7 @@
       "event": "Committee on Disabilities",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22829&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 1177-2026",
@@ -17283,7 +17283,7 @@
       "event": "Committee on Parks and Recreation",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22830&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0942-2026",
@@ -17293,7 +17293,7 @@
       "event": "Committee on Small Business",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to establishing a program to provide small businesses with technology literacy training",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22831&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0944-2026",
@@ -17303,7 +17303,7 @@
       "event": "Committee on Contracts",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a discounted bike share rate for CUNY students",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22815&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0944-2026",
@@ -17313,7 +17313,7 @@
       "event": "Committee on Transportation and Infrastructure",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a discounted bike share rate for CUNY students",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22816&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0656-2026",
@@ -17323,7 +17323,7 @@
       "event": "Committee on Contracts",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to setting maximum amounts for certain member usage fees charged by a bike share operator",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22815&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0656-2026",
@@ -17333,7 +17333,7 @@
       "event": "Committee on Transportation and Infrastructure",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to setting maximum amounts for certain member usage fees charged by a bike share operator",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22816&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0309-2026",
@@ -17343,7 +17343,7 @@
       "event": "Committee on Contracts",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a discounted bike share rate for seniors",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22815&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0309-2026",
@@ -17353,7 +17353,7 @@
       "event": "Committee on Transportation and Infrastructure",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a discounted bike share rate for seniors",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22816&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0916-2026",
@@ -17363,7 +17363,7 @@
       "event": "Committee on Veterans",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22899&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0916-2026",
@@ -17373,7 +17373,7 @@
       "event": "Committee on Small Business",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22900&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Res 0444-2026",
@@ -17383,7 +17383,7 @@
       "event": "Committee on Mental Health and Substance Use",
       "event_name": null,
       "item_action": "Resolution calling upon the New York State Legislature to pass, and the Governor to sign, S.10462/A.11315, in relation to requiring State University of New York and City University of New York institutions which offer a master of social work degree program to offer a maternal mental health elective course to students",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22893&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 1186-2026",
@@ -17393,37 +17393,37 @@
       "event": "Committee on Consumer and Worker Protection",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to human staffing at health clubs and certain non-food retail stores",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 1121-2026",
-      "title": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.",
+      "title": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children\u2019s services or criminal incarceration.",
       "bill_url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79315",
       "date": "2026-12-10T00:00:00",
       "event": "Committee on Children and Youth",
       "event_name": null,
-      "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children\u2019s services or criminal incarceration",
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22865&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 1121-2026",
-      "title": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.",
+      "title": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children\u2019s services or criminal incarceration.",
       "bill_url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79315",
       "date": "2026-12-10T00:00:00",
       "event": "Committee on Civil Service and Labor",
       "event_name": null,
-      "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children\u2019s services or criminal incarceration",
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22866&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 1121-2026",
-      "title": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.",
+      "title": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children\u2019s services or criminal incarceration.",
       "bill_url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79315",
       "date": "2026-12-10T00:00:00",
       "event": "Committee on Workforce Development",
       "event_name": null,
-      "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children\u2019s services or criminal incarceration",
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22867&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 1098-2026",
@@ -17433,7 +17433,7 @@
       "event": "Committee on Consumer and Worker Protection",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to price disclosures by veterinary care facilities and publication of veterinary care facility price information",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 1009-2026",
@@ -17443,7 +17443,7 @@
       "event": "Committee on Consumer and Worker Protection",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to licensing of businesses that engage individuals to sell tickets in public spaces",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0729-2026",
@@ -17453,7 +17453,7 @@
       "event": "Committee on Consumer and Worker Protection",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring pharmacies and food retail stores to staff self-service checkout areas and impose a 15-item maximum for self-service checkout purchases to help combat retail theft",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0524-2026",
@@ -17463,7 +17463,7 @@
       "event": "Committee on Consumer and Worker Protection",
       "event_name": null,
       "item_action": "A Local Law to amend the New York city charter, in relation to records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 1047-2026",
@@ -17473,7 +17473,7 @@
       "event": "Committee on Contracts",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to establishing budget-readiness and invoiceability standards for human services contracts",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0900-2026",
@@ -17483,7 +17483,7 @@
       "event": "Committee on Contracts",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring payment of undisputed invoice amounts under city contracts",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "bill": "Int 0901-2026",
@@ -17493,7 +17493,7 @@
       "event": "Committee on Contracts",
       "event_name": null,
       "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to the payment of invoices during pending contract modifications on human services contracts",
-      "event_url": "https://legistar.council.nyc.gov/Calendar.aspx"
+      "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     }
   ]
 }
