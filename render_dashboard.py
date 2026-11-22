@@ -5,6 +5,7 @@ Runs only after update.py succeeds. Does not make API calls or change the data.
 import datetime as dt
 import json
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 REPORT = Path("output/daily_report.json")
 TARGET = Path("DASHBOARD.md")
@@ -51,7 +52,7 @@ def render(report):
     stamp = report.get("generated_at_utc")
     try:
         updated = dt.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
-        timestamp = updated.strftime("%b %d, %Y at %H:%M UTC")
+        timestamp = updated.astimezone(ZoneInfo("America/New_York")).strftime("%b %d, %Y at %I:%M %p %Z")
     except (TypeError, ValueError, AttributeError):
         raise ValueError("Report missing a valid update timestamp")
     active = report.get("active")
