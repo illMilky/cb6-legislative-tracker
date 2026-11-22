@@ -1,6 +1,6 @@
 {
   "session_start": "2026-01-01",
-  "last_scan_utc": "2026-11-22T04:12:24.120954+00:00",
+  "last_scan_utc": "2026-11-22T04:18:20.394482+00:00",
   "sponsors_by_id": {
     "71732": [
       {
@@ -641,6 +641,511 @@
       }
     ],
     "77136": [],
-    "77137": []
+    "77137": [],
+    "77138": [],
+    "77140": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 18
+      },
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 7
+      }
+    ],
+    "77141": [],
+    "77142": [],
+    "77143": [],
+    "77144": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 19
+      },
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 9
+      }
+    ],
+    "77145": [],
+    "77146": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 17
+      },
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 6
+      }
+    ],
+    "77148": [],
+    "77150": [],
+    "77151": [],
+    "77152": [],
+    "77154": [],
+    "77156": [],
+    "77157": [],
+    "77159": [],
+    "77161": [],
+    "77162": [],
+    "77163": [],
+    "77165": [],
+    "77167": [],
+    "77168": [],
+    "77174": [
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 4
+      },
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 2
+      }
+    ],
+    "77177": [],
+    "77180": [],
+    "77181": [],
+    "77184": [],
+    "77185": [],
+    "77186": [],
+    "77187": [],
+    "77188": [],
+    "77189": [],
+    "77190": [],
+    "77191": [],
+    "77192": [],
+    "77193": [],
+    "77194": [],
+    "77195": [],
+    "77196": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 14
+      }
+    ],
+    "77197": [],
+    "77198": [],
+    "77199": [],
+    "77200": [],
+    "77201": [
+      {
+        "member": "James F. Gennaro",
+        "district": 24,
+        "api_name": "James F. Gennaro",
+        "sponsor_id": 5273,
+        "sequence": 38
+      },
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 3
+      }
+    ],
+    "77202": [],
+    "77203": [],
+    "77204": [],
+    "77205": [],
+    "77206": [],
+    "77207": [],
+    "77208": [],
+    "77210": [],
+    "77211": [],
+    "77213": [],
+    "77214": [],
+    "77215": [],
+    "77216": [],
+    "77217": [],
+    "77218": [],
+    "77219": [
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 1
+      },
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 1
+      }
+    ],
+    "77220": [],
+    "77221": [
+      {
+        "member": "James F. Gennaro",
+        "district": 24,
+        "api_name": "James F. Gennaro",
+        "sponsor_id": 5273,
+        "sequence": 13
+      }
+    ],
+    "77222": [],
+    "77223": [],
+    "77225": [],
+    "77227": [],
+    "77228": [],
+    "77230": [],
+    "77231": [],
+    "77232": [],
+    "77233": [],
+    "77234": [],
+    "77236": [],
+    "77237": [],
+    "77238": [],
+    "77239": [],
+    "77241": [],
+    "77243": [],
+    "77244": [],
+    "77245": [
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 4
+      }
+    ],
+    "77246": [],
+    "77247": [
+      {
+        "member": "James F. Gennaro",
+        "district": 24,
+        "api_name": "James F. Gennaro",
+        "sponsor_id": 5273,
+        "sequence": 9
+      }
+    ],
+    "77248": [],
+    "77249": [],
+    "77250": [],
+    "77251": [],
+    "77252": [],
+    "77253": [],
+    "77254": [],
+    "77255": [],
+    "77256": [],
+    "77257": [],
+    "77258": [],
+    "77259": [],
+    "77260": [],
+    "77261": [],
+    "77262": [],
+    "77263": [
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 6
+      }
+    ],
+    "77265": [],
+    "77267": [],
+    "77268": [],
+    "77270": [],
+    "77271": [],
+    "77272": [],
+    "77273": [],
+    "77274": [],
+    "77275": [],
+    "77276": [],
+    "77277": [],
+    "77278": [],
+    "77279": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77280": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 7
+      }
+    ],
+    "77281": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77282": [],
+    "77283": [
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 2
+      },
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77284": [
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 2
+      },
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77285": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77286": [
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 3
+      },
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77287": [
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 2
+      },
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77288": [],
+    "77289": [],
+    "77290": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77291": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77292": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77293": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77295": [],
+    "77297": [],
+    "77298": [
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 2
+      },
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77299": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77300": [],
+    "77301": [],
+    "77302": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77303": [],
+    "77304": [
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 6
+      },
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77305": [],
+    "77306": [],
+    "77307": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 1
+      }
+    ],
+    "77308": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77309": [],
+    "77310": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77311": [],
+    "77312": [],
+    "77314": [],
+    "77315": [
+      {
+        "member": "Phil Wong",
+        "district": 30,
+        "api_name": "Phil Wong ",
+        "sponsor_id": 7900,
+        "sequence": 6
+      },
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77316": [],
+    "77317": [],
+    "77318": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ],
+    "77319": [],
+    "77320": [],
+    "77321": [
+      {
+        "member": "Joann Ariola",
+        "district": 32,
+        "api_name": "Joann Ariola ",
+        "sponsor_id": 7819,
+        "sequence": 0
+      }
+    ]
   }
 }
