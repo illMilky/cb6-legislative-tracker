@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-22T04:05:43.063956+00:00",
+  "generated_at_utc": "2026-11-22T04:08:18.050350+00:00",
   "source": "NYC Council Legistar API",
   "scope": "Latest 100 introduced matters; Int/Res only; NOT CB6 filtered",
   "sampled_matters": 100,
   "sampled_bills_resolutions": 48,
-  "baseline_available": false,
-  "new_to_sample": null,
-  "changed_in_sample": null,
-  "left_sample": null,
+  "baseline_available": true,
+  "new_to_sample": 0,
+  "changed_in_sample": 0,
+  "left_sample": 0,
   "activity": []
 }
