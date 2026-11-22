@@ -3,7 +3,8 @@ name: Legislative Tracker
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 14 * * *' # Daily 9 AM EST / 10 AM EDT
+    - cron: '15 9,18 * * *' # Twice daily: 9:15 AM and 6:15 PM Eastern
+      timezone: 'America/New_York'
 
 permissions:
   contents: write
