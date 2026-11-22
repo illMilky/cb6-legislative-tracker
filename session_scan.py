@@ -1,6 +1,6 @@
 """Incremental full-session NYC Council sponsor inventory.
 
-Scans all 2026+ Int/Res matters in batches, never labels partial data complete.
+Scans 2024-2026 Int/Res matters in batches, never labels partial data complete.
 Run repeatedly until scan_complete=true; subsequent runs recheck all matters
 in batches, with full reconciliation after each completed pass.
 """
@@ -22,7 +22,8 @@ OUT.mkdir(exist_ok=True)
 STATE = OUT / "cb6_scan_state.json"
 REPORT = OUT / "cb6_inventory.json"
 ROSTER = json.loads(Path("config/cb6_council_roster.json").read_text())
-START = "2026-01-01"
+START = "2024-01-01"
+END = "2026-12-31"
 PAGE = 500
 BATCH = int(os.getenv("CB6_SCAN_BATCH", "150"))
 
@@ -63,13 +64,13 @@ def main():
     while True:
         page = fetch(BASE, token, {
             "$top": PAGE, "$skip": offset,
-            "$filter": "MatterIntroDate ge datetime'2026-01-01'",
+            "$filter": "MatterIntroDate ge datetime'2024-01-01' and MatterIntroDate lt datetime'2027-01-01'",
             "$orderby": "MatterIntroDate asc"
         })
         for m in page:
             if (m.get("MatterId") is not None
                     and str(m.get("MatterFile") or "").startswith(("Int ", "Res "))
-                    and str(m.get("MatterIntroDate") or "")[:10] >= START):
+                    and START <= str(m.get("MatterIntroDate") or "")[:10] <= END):
                 all_matters[str(m["MatterId"])] = m
         offset += len(page)
         if len(page) < PAGE:
@@ -133,6 +134,7 @@ def main():
                     "title": m.get("MatterName"), "status": m.get("MatterStatusName"),
                     "introduced": m.get("MatterIntroDate"),
                     "last_modified": m.get("MatterLastModifiedUtc"),
+                    "legislative_session": ("2024-2025" if str(m.get("MatterIntroDate") or "")[:4] in ("2024", "2025") else "2026-2027"),
                     "sponsors": matches
                 })
         previous = {}
@@ -141,9 +143,10 @@ def main():
         current = {str(r["id"]): r for r in records}
         report = {
             "generated_at_utc": stamp,
-            "scope": "NYC Council 2026+ Int/Res; CB6 directory roster (geographic verification pending)",
+            "scope": "NYC Council 2024-2026 introductions; provisional current CB6 roster; historical representative coverage not verified",
             "roster_source": ROSTER["source_url"],
-            "session_start": START, "scan_complete": True,
+            "session_start": START, "session_end": END, "scan_complete": True,
+            "historical_roster_verified": False,
             "session_matters_checked": len(ids),
             "tracked_legislation": len(records),
             "new_since_previous_complete_scan": (
@@ -154,7 +157,8 @@ def main():
             "records": records
         }
         REPORT.write_text(json.dumps(report, indent=2) + "\n")
-    print("CB6 COUNCIL // SESSION SPONSOR SCAN")
+    print("CB6 COUNCIL // 2024-2026 SPONSOR SCAN")
+    print("Historical representative coverage: NOT VERIFIED")
     print(f"Session Int/Res discovered : {len(ids)}")
     print(f"Sponsors checked this run  : {len(target)}")
     print(f"Session matters remaining  : {len(remaining)}")
