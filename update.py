@@ -41,34 +41,40 @@ except urllib.error.HTTPError as error:
     print(f'API request failed with HTTP {error.code}')
     raise
 
-print("\nTESTING SPONSOR DATA")
+print("\nTESTING BILL SPONSORS")
 
-if not matters:
-    raise RuntimeError("No matters returned")
+params = urllib.parse.urlencode({
+    "token": token,
+    "$top": 100,
+    "$orderby": "MatterIntroDate desc"
+})
 
-matter = matters[0]
-matter_id = matter["MatterId"]
-
-sponsor_url = (
-    f"{base_url}/{matter_id}/Sponsors?"
-    + urllib.parse.urlencode({"token": token})
-)
-
-sponsor_request = urllib.request.Request(
-    sponsor_url,
+request = urllib.request.Request(
+    f"{base_url}?{params}",
     headers={"User-Agent": "CB6-Legislative-Tracker/0.1"}
 )
 
-with urllib.request.urlopen(sponsor_request, timeout=30) as response:
-    sponsors = json.load(response)
+with urllib.request.urlopen(request, timeout=30) as response:
+    recent_matters = json.load(response)
 
-print("Record:", matter.get("MatterFile", "Unknown"))
-print("Matter ID:", matter_id)
-print("Sponsors found:", len(sponsors))
+candidates = [
+    m for m in recent_matters
+    if str(m.get("MatterFile", "")).startswith(("Int ", "Res "))
+]
 
-for sponsor in sponsors:
+print("Introductions/resolutions found:", len(candidates))
+
+for matter in candidates[:10]:
+    matter_id = matter["MatterId"]
+    sponsor_url = f"{base_url}/{matter_id}/Sponsors?" + urllib.parse.urlencode({"token": token})
+    sponsor_request = urllib.request.Request(sponsor_url, headers={"User-Agent": "CB6-Legislative-Tracker/0.1"})
+    with urllib.request.urlopen(sponsor_request, timeout=30) as response:
+        sponsors = json.load(response)
     print("---")
-    print("Name:", sponsor.get("MatterSponsorName"))
-    print("Name ID:", sponsor.get("MatterSponsorNameId"))
-    print("Sequence:", sponsor.get("MatterSponsorSequence"))
-    print("Link flag:", sponsor.get("MatterSponsorLinkFlag"))
+    print("Bill:", matter.get("MatterFile"))
+    print("Title:", matter.get("MatterName"))
+    print("Sponsors found:", len(sponsors))
+    for sponsor in sponsors:
+        print("Sponsor record:", sponsor)
+    if sponsors:
+        break
