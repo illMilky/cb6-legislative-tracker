@@ -1,7 +1,7 @@
 {
   "scope": "Current NYC Council districts whose official Council member directory lists Forest Hills and/or Rego Park among their represented neighborhoods. This is a neighborhood-level discovery roster, not a parcel-level boundary overlay.",
   "source_url": "https://council.nyc.gov/districts/",
-  "as_of": "2026-11-22",
+  "as_of": "2026-11-21",
   "verification": "Current member and neighborhood associations checked against the official NYC Council directory. Exact address-to-district assignment should use the Council's address lookup or current district boundary GIS.",
   "members": [
     {
