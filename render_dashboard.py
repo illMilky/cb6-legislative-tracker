@@ -85,9 +85,12 @@ def render(report):
     for a in upcoming[:25]:
         title = clean(a.get("title") or "")
         number = clean(a.get("bill") or "")
-        link = a.get("event_url") or a.get("bill_url")
+        bill_link = a.get("bill_url")
+        meeting_link = a.get("event_url")
         label = f"{day(a.get('date'))} · {clean(a.get('event') or 'Council event')}"
-        lines.append(f"- **{label}** — [{number}]({link}) — {title}" if isinstance(link, str) and link.startswith("https://") else f"- **{label}** — {number} — {title}")
+        bill_label = f"[{number}]({bill_link})" if isinstance(bill_link, str) and bill_link.startswith("https://") else number
+        meeting_label = f" · [View meeting]({meeting_link})" if isinstance(meeting_link, str) and meeting_link.startswith("https://") else ""
+        lines.append(f"- **{label}** — {bill_label} — {title}{meeting_label}")
         matched = active_by_number.get(a.get("bill"))
         people = matched.get("sponsors") if matched else []
         if people:
