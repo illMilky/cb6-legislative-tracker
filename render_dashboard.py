@@ -1,0 +1,135 @@
+"""Render a compact, private GitHub Mobile-friendly Markdown legislative dashboard.
+
+Runs only after update.py succeeds. Does not make API calls or change the data.
+"""
+import datetime as dt
+import json
+from pathlib import Path
+
+REPORT = Path("output/daily_report.json")
+TARGET = Path("DASHBOARD.md")
+
+
+def clean(value):
+    return " ".join(str(value or "").replace("|", "¦").replace("[", "(").replace("]", ")").split())
+
+
+def day(value):
+    if not value:
+        return "Not scheduled"
+    try:
+        return dt.date.fromisoformat(str(value)[:10]).strftime("%b %d, %Y")
+    except ValueError:
+        return "Date unavailable"
+
+
+def local_roles(record):
+    sponsors = record.get("sponsors") or []
+    if not sponsors:
+        return "Sponsorship unavailable"
+    return "; ".join(
+        clean(s.get("member")) + " (" + clean(s.get("role") or "Role unverified") + ")"
+        for s in sponsors
+    )
+
+
+def bill_line(record):
+    number = clean(record.get("number") or "Bill")
+    title = clean(record.get("title") or "Title unavailable")
+    url = record.get("url")
+    head = f"[{number}]({url})" if isinstance(url, str) and url.startswith("https://") else number
+    next_action = record.get("next_action")
+    scheduled = day(next_action.get("date")) + " — " + clean(next_action.get("event")) if next_action else "Not scheduled"
+    return (
+        f"- **{head} — {title}**\n"
+        f"  - {local_roles(record)} · {clean(record.get('status') or 'Status unavailable')}\n"
+        f"  - Next confirmed agenda item: {scheduled}"
+    )
+
+
+def render(report):
+    stamp = report.get("generated_at_utc")
+    try:
+        updated = dt.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+        timestamp = updated.strftime("%b %d, %Y at %H:%M UTC")
+    except (TypeError, ValueError, AttributeError):
+        raise ValueError("Report missing a valid update timestamp")
+    active = report.get("active")
+    recent = report.get("new_this_week")
+    upcoming = report.get("upcoming_actions")
+    if not all(isinstance(x, list) for x in (active, recent, upcoming)):
+        raise ValueError("Report is missing dashboard arrays")
+    if report.get("active_count") != len(active) or report.get("new_this_week_count") != len(recent):
+        raise ValueError("Report count mismatch; refusing to publish dashboard")
+
+    scheduled = [x for x in active if x.get("next_action")]
+    scheduled.sort(key=lambda x: x["next_action"].get("date") or "")
+    unscheduled = [x for x in active if not x.get("next_action")]
+    unscheduled.sort(key=lambda x: x.get("introduced") or "", reverse=True)
+
+    lines = [
+        "# Forest Hills / Rego Park — Legislative Monitor",
+        "",
+        "**NYC Council · Internal daily snapshot**",
+        "",
+        f"**Last verified:** {timestamp}",
+        "",
+        f"**Active:** {report['active_count']} · **New this week:** {report['new_this_week_count']} · **Upcoming agenda actions:** {report.get('upcoming_actions_count', 0)}",
+        "",
+        "> Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.",
+        "",
+        "## Upcoming agenda actions",
+        "",
+    ]
+    for a in upcoming[:25]:
+        title = clean(a.get("title") or "")
+        number = clean(a.get("bill") or "")
+        link = a.get("event_url") or a.get("bill_url")
+        label = f"{day(a.get('date'))} · {clean(a.get('event') or 'Council event')}"
+        lines.append(f"- **{label}** — [{number}]({link}) — {title}" if isinstance(link, str) and link.startswith("https://") else f"- **{label}** — {number} — {title}")
+    if not upcoming:
+        lines.append("_No future bill-linked agenda actions are recorded in the latest scan._")
+    if len(upcoming) > 25:
+        lines.append(f"\n_Only 25 of {len(upcoming)} upcoming items are shown here._")
+    lines.extend(["", "## New or newly sponsored this week", ""])
+    for rec in recent[:30]:
+        lines.append(bill_line(rec))
+        lines.append("")
+    if not recent:
+        lines.append("_No new bills or newly detected sponsorship changes in the latest scan._")
+    if len(recent) > 30:
+        lines.append(f"\n_Only 30 of {len(recent)} recent items are shown here._")
+    lines.extend(["", "## Active bills with a next scheduled agenda item", ""])
+    for rec in scheduled[:25]:
+        lines.append(bill_line(rec))
+        lines.append("")
+    if not scheduled:
+        lines.append("_No confirmed future agenda items are linked to active bills._")
+    lines.extend(["", "## Other active bills — most recently introduced", ""])
+    for rec in unscheduled[:30]:
+        lines.append(bill_line(rec))
+        lines.append("")
+    if not unscheduled:
+        lines.append("_No other active bills._")
+    lines.extend([
+        "",
+        f"_Showing {min(25,len(scheduled))} active bills with scheduled agenda items and {min(30,len(unscheduled))} other active bills out of {len(active)} active total._",
+        "",
+        "**[View full machine-readable report](output/daily_report.json)**",
+        "",
+        "**[Manually run an update](../../actions/workflows/update.yml)**",
+        "",
+        "Data: NYC Council Legistar API. Information is matched to a neighborhood-level current Council roster; the historical roster is separate. Only confirmed source-linked agenda dates appear.",
+        "",
+    ])
+    return "\n".join(lines)
+
+
+def main():
+    report = json.loads(REPORT.read_text())
+    TARGET.write_text(render(report), encoding="utf-8")
+    print(f"Rendered {TARGET} with {report['active_count']} active items and {report['new_this_week_count']} recent items")
+
+
+if __name__ == "__main__":
+    main()
