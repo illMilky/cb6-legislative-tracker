@@ -2,7 +2,7 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Nov 22 2026, 12:48 AM EST
+**Last verified:** Nov 22, 2026 at 03:44 PM EST
 
 **Active:** 566 · **New this week:** 9 · **Upcoming agenda actions:** 23
 

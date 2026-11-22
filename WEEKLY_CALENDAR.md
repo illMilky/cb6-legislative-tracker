@@ -4,7 +4,7 @@
 
 **Week:** November 16 – November 22, 2026 (Monday–Sunday, Eastern Time)
 
-**Last scan:** Nov 22, 2026 at 12:48 AM ET
+**Last scan:** Nov 22, 2026 at 03:44 PM ET
 
 **Officially scheduled agenda matches this week:** 0
 
