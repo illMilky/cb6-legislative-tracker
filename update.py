@@ -17,7 +17,7 @@ params = urllib.parse.urlencode({
     "$top": 5,
     "$orderby": "MatterIntroDate desc"
 })
-})
+
 url = f'{base_url}?{params}'
 
 request = urllib.request.Request(
