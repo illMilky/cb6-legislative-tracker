@@ -32,7 +32,7 @@ def active(status):
     return not any(x in s for x in TERMINAL)
 def bill_url(m):
     mid=m.get("MatterId"); guid=m.get("MatterGuid")
-    return f"https://legistar.council.nyc.gov/LegislationDetail.aspx?ID={mid}&GUID={guid}" if guid else f"https://legistar.council.nyc.gov/LegislationDetail.aspx?ID={mid}"
+    return f"https://legistar.council.nyc.gov/gateway.aspx?M=L&ID={mid}" if mid is not None else "https://legistar.council.nyc.gov/Legislation.aspx"
 def main():
     token=os.environ.get("NYC_LEGISTAR_TOKEN")
     if not token: raise RuntimeError("NYC_LEGISTAR_TOKEN secret is missing")
@@ -74,7 +74,7 @@ def main():
             for item in items:
                 mid=str(item.get("EventItemMatterId") or "")
                 if mid not in current: continue
-                linked.setdefault(mid,[]).append({"date":e.get("EventDate"),"event":e.get("EventBodyName") or e.get("EventName"),"event_name":e.get("EventName"),"item_action":item.get("EventItemTitle") or item.get("EventItemActionName"),"event_url":f"https://legistar.council.nyc.gov/MeetingDetail.aspx?ID={e.get('EventId')}&GUID={e.get('EventGuid')}" if e.get("EventGuid") else None})
+                linked.setdefault(mid,[]).append({"date":e.get("EventDate"),"event":e.get("EventBodyName") or e.get("EventName"),"event_name":e.get("EventName"),"item_action":item.get("EventItemTitle") or item.get("EventItemActionName"),"event_url":e.get("EventInSiteURL") if str(e.get("EventInSiteURL") or "").startswith("https://") else "https://legistar.council.nyc.gov/Calendar.aspx"})
     for mid,r in current.items():
         r["upcoming_actions"]=sorted(linked.get(mid,[]),key=lambda x:x.get("date") or "")
         r["next_action"]=r["upcoming_actions"][0] if r["upcoming_actions"] else None
