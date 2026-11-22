@@ -1,0 +1,22 @@
+{
+  "city_council": [
+    {
+      "district": 24,
+      "name": "James Gennaro",
+      "verified_cb6_overlap": false
+    },
+    {
+      "district": 29,
+      "name": "Lynn Schulman",
+      "verified_cb6_overlap": false
+    },
+    {
+      "district": 30,
+      "name": "Phil Wong",
+      "verified_cb6_overlap": false
+    }
+  ],
+  "state_assembly": [],
+  "state_senate": [],
+  "us_house": []
+}
