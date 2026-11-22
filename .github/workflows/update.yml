@@ -23,6 +23,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Validate Python syntax
+        run: python -m py_compile update.py
       - name: Refresh Forest Hills / Rego Park NYC Council monitor
         env:
           NYC_LEGISTAR_TOKEN: ${{ secrets.NYC_LEGISTAR_TOKEN }}
