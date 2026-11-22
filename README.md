@@ -1,45 +1,63 @@
-# CB6 // LEGISLATIVE TRACKER
+# CB6 // LOCAL LEGISLATION TRACKER
 
-Internal, terminal-style legislative tracker for Queens Community District 6.
+A small, private, terminal-style tracker for legislation introduced by elected officials representing **Forest Hills and Rego Park**.
 
-## Current status: NYC Council discovery stage
+## Product goal
 
-The GitHub Actions workflow runs `python update.py` daily at **14:00 UTC**
-(9 AM EST / 10 AM EDT), or manually through **Actions → Legislative Tracker → Run workflow**.
+At a glance, answer three questions:
 
-The script requires the existing repository secret **`NYC_LEGISTAR_TOKEN`**.
+1. **What is active?** Bills and resolutions sponsored or co-sponsored by the area's elected representatives that have not reached a terminal outcome.
+2. **What's new?** Newly introduced legislation, with the representative's role clearly identified as prime sponsor or co-sponsor.
+3. **What's next?** The next scheduled hearing, committee meeting, stated meeting, vote, or other dated legislative action. Show "No date scheduled" when the official record has no confirmed date.
 
-Each successful run:
-- Fetches the latest 100 introduced NYC Council matters from the official Legistar API.
-- Reports how many sampled matters are introductions (`Int`) or resolutions (`Res`).
-- Compares matching IDs with the previous successful sample and reports changes.
-- Prints a compact terminal summary in the GitHub Actions log.
-- Saves `output/daily_report.json` and `output/previous_snapshot.json` in this private repository.
-- Attaches the daily JSON report to the workflow run.
+Keep the interface minimal. No policy essays, AI summaries, complex charts, or elaborate profiles are required.
 
-**Important scope limitation:** These are *sample statistics*, **not CB6 legislative
-statistics**. The latest 100 introduced matters are not the full current session.
-A bill leaving the sample does not mean it was withdrawn. The first run establishes
-a baseline and does not invent change counts. Sponsor filtering, CB6 representative
-verification, full session ingestion, votes, confirmed upcoming actions, and weekly
-email delivery remain to be implemented.
+## Initial scope: New York City Council
 
-## Run it manually
+Track only Council districts whose official NYC Council directory lists Forest Hills and/or Rego Park. Current neighborhood-level discovery roster:
 
-1. Open the repository's **Actions** tab.
-2. Select **Legislative Tracker**.
-3. Choose **Run workflow** on `main`.
-4. Open the completed run → **Refresh NYC Council snapshot** to view the summary.
+- District 21 — Shanel Thomas-Henry (Rego Park)
+- District 24 — James F. Gennaro (Forest Hills and Rego Park)
+- District 29 — Lynn C. Schulman (Forest Hills and Rego Park)
+- District 30 — Phil Wong (Rego Park)
 
-## Security
+Official source: https://council.nyc.gov/districts/
 
-Keep the repository private. Never put the Legistar token in source files, logs,
-or exported JSON. Configure the token only under repository **Settings → Secrets
-and variables → Actions** as `NYC_LEGISTAR_TOKEN`.
+This is a neighborhood-level discovery roster, not a parcel-level boundary overlay. Use the Council's address lookup/current district GIS for exact address assignment. The roster is date-effective and must not be applied retroactively to prior terms.
 
-## Next implementation milestone
+### Historical coverage
 
-Confirm the current NYC Council representatives overlapping Queens CB6 using
-official district boundaries, then collect all current-session legislation sponsored
-or cosponsored by those verified representatives. Only then can this report be
-labeled a CB6 legislative tracker rather than a discovery sample.
+The requested archive window is 2024–2026. NYC Legistar identifies separate sessions: 2024–2025 and 2026–2029. Historical 2024–2025 representatives must be independently verified before those records are labeled as local-representative matches. Do not apply the current 2026–2029 roster to earlier bills.
+
+## Minimal daily dashboard
+
+- **Active bills:** one row per bill, with bill number, short official title, current status, prime sponsor/co-sponsors, and next confirmed key date.
+- **New this week:** newly introduced bills, clearly marking sponsor versus co-sponsor.
+- **Upcoming actions:** next dated hearings, committee agendas, stated meetings, and votes, linked to official records.
+- **Last updated:** timestamp of the last successful source refresh.
+
+Default sort: next key date first for active items; newest introduction first for new items. Keep a bill visible only once even when multiple tracked representatives sponsor it.
+
+## Data rules
+
+- NYC Council Legistar is the authoritative source for Council matters, sponsors, histories, events, and roll-call votes: https://council.nyc.gov/legislation/api/
+- Use official records and preserve direct links to each bill and event.
+- Distinguish prime sponsor from co-sponsor.
+- An upcoming date is shown only when confirmed by an official event/agenda or matter-history record. Never infer a date.
+- Separate bill status from next scheduled action.
+- Preserve records and source timestamps; do not treat a bill disappearing from a limited query as withdrawn.
+- Daily refresh, with manual refresh available.
+- Weekly email is a concise Friday digest; no per-bill alerts.
+- Keep this repository private and keep API credentials in GitHub Actions secrets.
+
+## Expansion path
+
+After the NYC Council tracker is stable, add the New York State Assembly and Senate, then the U.S. House and Senate. Use the same minimal fields and date-effective district-representative rosters at each level.
+
+## Important current implementation caveat
+
+The existing 2024–2026 sponsor scan was built using an earlier provisional roster. It must be corrected before its 997-record result is treated as a valid Forest Hills/Rego Park inventory. The current roster above adds District 21 and removes District 32, and historical 2024–2025 coverage requires a separate roster. The 997 count is not a verified local total.
+
+## Running the current workflows
+
+Open the repository's **Actions** tab to run the existing workflows manually. The daily snapshot and session scan are collection/testing infrastructure; the minimal user-facing dashboard described above is the target product.
