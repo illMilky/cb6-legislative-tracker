@@ -2,11 +2,11 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Nov 22, 2026, 04:51 UTC
+**Last verified:** Nov 22, 2026 at 05:15 UTC
 
 **Active:** 566 · **New this week:** 9 · **Upcoming agenda actions:** 23
 
-> Counts are based on the current-year Council data and configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record for details.
+> Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
 
 ## Upcoming agenda actions
 
@@ -269,4 +269,4 @@ _Showing 16 active bills with scheduled agenda items and 30 other active bills o
 
 **[Manually run an update](../../actions/workflows/update.yml)**
 
-Data: NYC Council Legistar API. Information is matched to a neighborhood-level current Council roster; historical coverage is separate. Only confirmed source-linked agenda dates appear.
+Data: NYC Council Legistar API. Information is matched to a neighborhood-level current Council roster; the historical roster is separate. Only confirmed source-linked agenda dates appear.
