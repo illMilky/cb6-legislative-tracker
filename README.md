@@ -1,5 +1,10 @@
 # Forest Hills / Rego Park Legislative Monitor
 
+### [📱 Open the mobile dashboard](DASHBOARD.md)
+
+Open **DASHBOARD.md** in the GitHub iPhone app. This private dashboard shows active legislation, new sponsorships and confirmed upcoming agenda dates. It regenerates after a successful daily or manual workflow run.
+
+
 A private, minimal daily monitor of NYC Council legislation sponsored or co-sponsored by Council Members whose districts include Forest Hills and/or Rego Park.
 
 ## The daily view
