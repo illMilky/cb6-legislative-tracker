@@ -1,0 +1,389 @@
+{
+  "generated_at_utc": "2026-11-22T04:05:43.063956+00:00",
+  "records": {
+    "76096": {
+      "id": 76096,
+      "number": "Int 1201-2026",
+      "title": "Ed Koch Queensboro Bridge and to repeal local law number 19 for the year 2011 in relation thereto.",
+      "status": "Withdrawn",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:07:32.533"
+    },
+    "79535": {
+      "id": 79535,
+      "number": "Int 1191-2026",
+      "title": "Notice and pre-approval of invoicing requirements and changes to such requirements.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:42:38.623"
+    },
+    "79594": {
+      "id": 79594,
+      "number": "Res 0751-2026",
+      "title": "LU 148 - Zoning, 108-05 68th Road Rezoning, Queens (C 260234 ZMQ).",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:52.84"
+    },
+    "79595": {
+      "id": 79595,
+      "number": "Res 0752-2026",
+      "title": "LU 149 - Zoning, 108-05 68th Road Rezoning, Queens (N 260235 ZRQ).",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:53.277"
+    },
+    "79596": {
+      "id": 79596,
+      "number": "Res 0753-2026",
+      "title": "LU 150 - Zoning, 100-12 Queens Boulevard Rezoning, Queens (C 260184 ZMQ).",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:53.713"
+    },
+    "79597": {
+      "id": 79597,
+      "number": "Res 0754-2026",
+      "title": "LU 151 - Zoning, 100-12 Queens Boulevard Rezoning, Queens (N 260185 ZRQ).",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:54.317"
+    },
+    "79645": {
+      "id": 79645,
+      "number": "Int 1192-2026",
+      "title": "Reimbursement of financing costs incurred by nonprofit contractors due to city-controlled delays.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:43:23.187"
+    },
+    "79657": {
+      "id": 79657,
+      "number": "Int 1194-2026",
+      "title": "Public disclosure for proposed construction or conversion of buildings operating as shelters.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:44:32.92"
+    },
+    "79673": {
+      "id": 79673,
+      "number": "Int 1195-2026",
+      "title": "Establishing a citywide collective bargaining assessment committee for the purpose of evaluating the City\u2019s collective bargaining practices.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:07:30.107"
+    },
+    "79674": {
+      "id": 79674,
+      "number": "Int 1202-2026",
+      "title": "Department of consumer and worker protection and fire department authority to seal the premises of retailers of powered bicycles, powered mobility devices, or storage batteries.",
+      "status": "Laid Over in Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T20:53:20.997"
+    },
+    "79717": {
+      "id": 79717,
+      "number": "Res 0741-2026",
+      "title": "Approving the new designation and changes in the designation of certain organizations to receive funding in the Expense Budget.",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:46.997"
+    },
+    "79722": {
+      "id": 79722,
+      "number": "Int 1188-2026",
+      "title": "Prohibiting the live boiling of crustaceans in food service establishments.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:07:27.83"
+    },
+    "79723": {
+      "id": 79723,
+      "number": "Int 1187-2026",
+      "title": "Requiring large private businesses to enable their customers to connect to a human customer service agent.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:40:51.073"
+    },
+    "79732": {
+      "id": 79732,
+      "number": "Int 1198-2026",
+      "title": "Notifying local elected officials of certain stop work orders.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T19:30:38.697"
+    },
+    "79736": {
+      "id": 79736,
+      "number": "Int 1200-2026",
+      "title": "Requiring bike share operator verification of rider age.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:47:45.28"
+    },
+    "79749": {
+      "id": 79749,
+      "number": "Int 1186-2026",
+      "title": "Human staffing at health clubs and certain non-food retail stores.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:39:50.87"
+    },
+    "79750": {
+      "id": 79750,
+      "number": "Res 0742-2026",
+      "title": "Honoring Pierre Damas Bel and calling on United States Immigration and Customs Enforcement to cease the use of ankle monitors and other body-worn electronic monitoring devices on individuals in civil immigration proceedings with no criminal convictions.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:50:33.587"
+    },
+    "79757": {
+      "id": 79757,
+      "number": "Int 1183-2026",
+      "title": "Verification of compliant delivery devices operated by contracted delivery workers, and to repeal section 20-1526 of such code, relating to powered mobility devices of contracted delivery workers.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:34:32.963"
+    },
+    "79759": {
+      "id": 79759,
+      "number": "Res 0739-2026",
+      "title": "Opposing the practice of federal immigration authorities using parking facilities as staging locations for enforcement actions anywhere in the five boroughs and calling on private operators to refuse participation",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:48:43.117"
+    },
+    "79773": {
+      "id": 79773,
+      "number": "Int 1190-2026",
+      "title": "Buildings required to be benchmarked for energy and water efficiency.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:07:28.237"
+    },
+    "79775": {
+      "id": 79775,
+      "number": "Res 0743-2026",
+      "title": "LU 159 - Fordham Bedford Cluster Phase 3: Block 3197, Lot 23; Block 3198, Lot 55; Block 3026, Lot 59, Bronx, Community Districts 5 and 7, Council Districts 14 and 15.",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:47.46"
+    },
+    "79777": {
+      "id": 79777,
+      "number": "Res 0745-2026",
+      "title": "LU 160 - 160-159 Realty LLC.PLP.FY27: Block 2109, Lot 17; Block 2118, Lot 11, Manhattan, Community District 12, Council District 10.",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:48.153"
+    },
+    "79781": {
+      "id": 79781,
+      "number": "Int 1199-2026",
+      "title": "Department of parks and recreation\u2019s response to complaints of risk of imminent harm posed by trees on public property.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:46:55.573"
+    },
+    "79783": {
+      "id": 79783,
+      "number": "Int 1184-2026",
+      "title": "Establishing an outreach, inspection, and enforcement plan for reducing the fire risks posed by certain powered bicycles, powered mobility devices, and storage batteries used by such devices.",
+      "status": "Laid Over in Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T20:52:25.613"
+    },
+    "79785": {
+      "id": 79785,
+      "number": "Int 1189-2026",
+      "title": "Penalties for the possession, sale, lease, or rental of unsafe powered bicycles, powered mobility devices, and storage batteries and the assembly or sale of second-use lithium-ion batteries.",
+      "status": "Laid Over in Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T20:52:58.683"
+    },
+    "79788": {
+      "id": 79788,
+      "number": "Int 1185-2026",
+      "title": "Prohibiting the use of city resources to enforce restrictions on reproductive care.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T20:01:10.74"
+    },
+    "79789": {
+      "id": 79789,
+      "number": "Res 0740-2026",
+      "title": "Designating July 11th annually as Lil\u2019 Kim Day.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:49:28.433"
+    },
+    "79791": {
+      "id": 79791,
+      "number": "Int 1197-2026",
+      "title": "Prohibiting the use of stationary transport refrigeration units within applicable facilities.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:45:21.1"
+    },
+    "79792": {
+      "id": 79792,
+      "number": "Int 1196-2026",
+      "title": "Requiring on-site nonpotable water reuse systems for certain properties.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:07:30.34"
+    },
+    "79801": {
+      "id": 79801,
+      "number": "Int 1193-2026",
+      "title": "Increasing the availability of accessible swings in playgrounds.",
+      "status": "Committee",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T18:44:20.417"
+    },
+    "79809": {
+      "id": 79809,
+      "number": "Res 0744-2026",
+      "title": "LU 159 - Fordham Bedford Cluster Phase 3: Block 3197, Lot 23; Block 3198, Lot 55; Block 3026, Lot 59, Bronx, Community Districts 5 and 7, Council Districts 14 and 15.",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:47.68"
+    },
+    "79813": {
+      "id": 79813,
+      "number": "Res 0746-2026",
+      "title": "M 93 - Anthony Crowell, City Planning Commission.",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:50.523"
+    },
+    "79814": {
+      "id": 79814,
+      "number": "Res 0747-2026",
+      "title": "M 94 - Kenneth Knuckles, City Planning Commission.",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:50.997"
+    },
+    "79816": {
+      "id": 79816,
+      "number": "Res 0748-2026",
+      "title": "M 96 - Margaret Anadu, City Planning Commission.",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:51.45"
+    },
+    "79817": {
+      "id": 79817,
+      "number": "Res 0749-2026",
+      "title": "M 97 - Meenakshi Srinivasan, City Planning Commission.",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:51.893"
+    },
+    "79818": {
+      "id": 79818,
+      "number": "Res 0750-2026",
+      "title": "M 100 - Martha King, Board of Corrections.",
+      "status": "Adopted",
+      "introduced": "2026-11-19T00:00:00",
+      "last_modified": "2026-11-20T16:09:52.367"
+    },
+    "75269": {
+      "id": 75269,
+      "number": "Res 0735-2026",
+      "title": "Amend the education law. (S.1018/A.8440)",
+      "status": "Laid Over in Committee",
+      "introduced": "2026-11-12T00:00:00",
+      "last_modified": "2026-11-19T22:38:55.937"
+    },
+    "77188": {
+      "id": 77188,
+      "number": "Int 1179-2026",
+      "title": "Licensing of tire shops.",
+      "status": "Committee",
+      "introduced": "2026-11-12T00:00:00",
+      "last_modified": "2026-11-19T14:19:09.803"
+    },
+    "78637": {
+      "id": 78637,
+      "number": "Int 1176-2026",
+      "title": "Enhancing the pre-arraignment physical and behavioral health screenings of arrestees held at the central booking facility of a criminal court in the city of New York.",
+      "status": "Committee",
+      "introduced": "2026-11-12T00:00:00",
+      "last_modified": "2026-11-19T14:19:09.137"
+    },
+    "79016": {
+      "id": 79016,
+      "number": "Int 1171-2026",
+      "title": "Creating a portal to connect mural artists with mural opportunities in the city.",
+      "status": "Committee",
+      "introduced": "2026-11-12T00:00:00",
+      "last_modified": "2026-11-19T15:43:08.02"
+    },
+    "79055": {
+      "id": 79055,
+      "number": "Res 0730-2026",
+      "title": "MTA to revitalize vacant retail spaces and newsstands in the subway system, conduct a study on the development of new retail opportunities.",
+      "status": "Committee",
+      "introduced": "2026-11-12T00:00:00",
+      "last_modified": "2026-11-20T22:21:23.57"
+    },
+    "79096": {
+      "id": 79096,
+      "number": "Int 1165-2026",
+      "title": "An analysis and plan on vacant rent-stabilized dwelling units.",
+      "status": "Committee",
+      "introduced": "2026-11-12T00:00:00",
+      "last_modified": "2026-11-19T14:19:05.323"
+    },
+    "79251": {
+      "id": 79251,
+      "number": "Int 1169-2026",
+      "title": "Establishing a pilot program to support teen and young adult content creators.",
+      "status": "Committee",
+      "introduced": "2026-11-12T00:00:00",
+      "last_modified": "2026-11-19T14:19:06.98"
+    },
+    "79388": {
+      "id": 79388,
+      "number": "Int 1180-2026",
+      "title": "Informing cooling center visitors about social services.",
+      "status": "Committee",
+      "introduced": "2026-11-12T00:00:00",
+      "last_modified": "2026-11-19T14:19:10.79"
+    },
+    "79443": {
+      "id": 79443,
+      "number": "Int 1178-2026",
+      "title": "Enabling respondents to submit proof of cured violations.",
+      "status": "Committee",
+      "introduced": "2026-11-12T00:00:00",
+      "last_modified": "2026-11-19T14:19:09.593"
+    },
+    "79497": {
+      "id": 79497,
+      "number": "Res 0729-2026",
+      "title": "The BUILD Act (A.2689/S.4538).",
+      "status": "Committee",
+      "introduced": "2026-11-12T00:00:00",
+      "last_modified": "2026-11-19T16:00:19.143"
+    },
+    "79515": {
+      "id": 79515,
+      "number": "Res 0719-2026",
+      "title": "Establishing the Child Care Workforce Pay Equity Fund. (S.5533/A.492A)",
+      "status": "Committee",
+      "introduced": "2026-11-12T00:00:00",
+      "last_modified": "2026-11-19T14:19:02.99"
+    },
+    "79527": {
+      "id": 79527,
+      "number": "Int 1174-2026",
+      "title": "Creation of an FDNY fire emergency dashboard.",
+      "status": "Laid Over in Committee",
+      "introduced": "2026-11-12T00:00:00",
+      "last_modified": "2026-11-20T20:51:56.593"
+    }
+  }
+}
