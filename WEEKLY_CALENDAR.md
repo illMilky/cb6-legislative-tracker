@@ -6,6 +6,8 @@
 
 **Last scan:** Nov 22, 2026 at 03:44 PM ET
 
+**Latest scan comparison:** CHANGE CHECK PENDING — available after next successful scan
+
 **Officially scheduled agenda matches this week:** 0
 
 > Includes only this week's future NYC Council agenda items linked to legislation sponsored/co-sponsored by the configured local Council roster. An agenda listing does not necessarily mean a hearing or vote. Check the official meeting link before attending.
