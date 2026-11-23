@@ -2,19 +2,29 @@
 
 **Forest Hills / Rego Park · NYC Council**
 
-**Week:** November 16 – November 22, 2026 (Monday–Sunday, Eastern Time)
+**Week:** November 23 – November 29, 2026 (Monday–Sunday, Eastern Time)
 
-**Last scan:** Nov 22, 2026 at 10:45 PM ET
+**Last scan:** Nov 23, 2026 at 07:45 AM ET
 
 **Latest scan comparison:** NO CHANGES since the previous scan
 
-**Officially scheduled agenda matches this week:** 0
+**Officially scheduled agenda matches this week:** 2
 
 > Includes only this week's future NYC Council agenda items linked to legislation sponsored/co-sponsored by the configured local Council roster. An agenda listing does not necessarily mean a hearing or vote. Check the official meeting link before attending.
 
-## No confirmed agenda matches this week
+## Tuesday, November 24
 
-No tracked bills or resolutions currently appear on an upcoming official Council agenda during this Monday–Sunday period.
+**[Committee on Disabilities](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22829&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)**
+
+- **Bill:** [Int 1177-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79743) — Requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities.
+- **Local sponsor(s):** Lynn C. Schulman — Prime sponsor
+- **Time:** Not supplied in this tracker; check official meeting notice
+
+**[Committee on Parks and Recreation](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22830&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)**
+
+- **Bill:** [Int 1177-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79743) — Requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities.
+- **Local sponsor(s):** Lynn C. Schulman — Prime sponsor
+- **Time:** Not supplied in this tracker; check official meeting notice
 
 ---
 

@@ -1,7 +1,7 @@
 {
   "change_summary": {
     "state": "no_changes",
-    "previous_scan": "2026-11-23T01:29:02.206572+00:00",
+    "previous_scan": "2026-11-23T03:45:11.477222+00:00",
     "total": 0,
     "counts": {
       "newly_tracked": 0,
@@ -14,7 +14,7 @@
     "details": [],
     "details_truncated": 0
   },
-  "generated_at_utc": "2026-11-23T03:45:11.477222+00:00",
+  "generated_at_utc": "2026-11-23T12:45:17.661016+00:00",
   "source": "NYC Council Legistar API",
   "scope": "Current-year 2026 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
   "roster_as_of": "2026-11-21",
@@ -24,7 +24,7 @@
   },
   "data_health": {
     "matters_scanned": 1952,
-    "sponsor_records_refreshed": 0,
+    "sponsor_records_refreshed": 20,
     "local_sponsored_matters": 680,
     "events_scanned": 49,
     "upcoming_actions_linked": 23,
@@ -1577,7 +1577,7 @@
       "title": "Shared housing.",
       "status": "Laid Over in Committee",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-10-30T19:45:47.797",
+      "last_modified": "2026-11-23T11:36:42.7",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -3341,7 +3341,7 @@
       "title": "Housing decisions for transgender, gender nonconforming, non-binary and intersex individuals.",
       "status": "Committee",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-10-26T17:26:07.6",
+      "last_modified": "2026-11-23T11:21:33.013",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -6064,7 +6064,7 @@
       "title": "Minimum number of gender-neutral bathrooms.",
       "status": "Committee",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-10-26T17:26:47.063",
+      "last_modified": "2026-11-23T12:15:23.547",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -7413,7 +7413,7 @@
       "title": "LGBTQIA+ resource guide for middle and high school students.",
       "status": "Committee",
       "introduced": "2026-02-12T00:00:00",
-      "last_modified": "2026-10-26T14:33:20.43",
+      "last_modified": "2026-11-23T12:18:13.653",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -7699,7 +7699,7 @@
       "title": "Recognizing the duty of the Federal Government to develop and implement a Transgender Bill of Rights (S. Res. 144/H. Res. 269).",
       "status": "Committee",
       "introduced": "2026-02-12T00:00:00",
-      "last_modified": "2026-10-26T14:33:32.127",
+      "last_modified": "2026-11-23T11:31:25.053",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -13157,7 +13157,7 @@
       "title": "Requiring the department of health and mental hygiene to create and make available on their website LGBTQI+ health and gender-affirming care resources and a searchable map of LGBTQI+ health services.",
       "status": "Laid Over in Committee",
       "introduced": "2026-06-11T00:00:00",
-      "last_modified": "2026-10-26T12:23:04.527",
+      "last_modified": "2026-11-23T12:19:04.86",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -16938,7 +16938,7 @@
       "title": "Penalties for the possession, sale, lease, or rental of unsafe powered bicycles, powered mobility devices, and storage batteries and the assembly or sale of second-use lithium-ion batteries.",
       "status": "Laid Over in Committee",
       "introduced": "2026-11-19T00:00:00",
-      "last_modified": "2026-11-20T20:52:58.683",
+      "last_modified": "2026-11-23T11:26:36.4",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -17232,7 +17232,7 @@
       "title": "Penalties for the possession, sale, lease, or rental of unsafe powered bicycles, powered mobility devices, and storage batteries and the assembly or sale of second-use lithium-ion batteries.",
       "status": "Laid Over in Committee",
       "introduced": "2026-11-19T00:00:00",
-      "last_modified": "2026-11-20T20:52:58.683",
+      "last_modified": "2026-11-23T11:26:36.4",
       "sponsors": [
         {
           "member": "James F. Gennaro",
