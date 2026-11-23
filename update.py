@@ -33,6 +33,47 @@ def active(status):
 def bill_url(m):
     mid=m.get("MatterId"); guid=m.get("MatterGuid")
     return f"https://legistar.council.nyc.gov/gateway.aspx?M=L&ID={mid}" if mid is not None else "https://legistar.council.nyc.gov/Legislation.aspx"
+def sponsor_signature(record):
+    return sorted((str(s.get("district")), str(s.get("role"))) for s in record.get("sponsors", []))
+
+def future_agenda(record, today):
+    return {(str(a.get("date") or "")[:10], str(a.get("event") or ""), str(a.get("item_action") or ""))
+            for a in record.get("upcoming_actions", [])
+            if str(a.get("date") or "")[:10] >= today.isoformat()}
+
+def change_summary(current, previous, today, prior_stamp):
+    # Compare substantive changes only: not scan times, links or metadata.
+    if not prior_stamp:
+        return {"state": "baseline", "previous_scan": None, "counts": {}, "details": []}
+    counts = {"newly_tracked": 0, "no_longer_tracked": 0, "status_changed": 0,
+              "sponsorship_changed": 0, "agenda_added": 0, "agenda_removed": 0}
+    details = []
+    def add(kind, record, description):
+        counts[kind] += 1
+        details.append({"type": kind, "number": record.get("number"),
+                        "title": record.get("title"), "url": record.get("url"),
+                        "description": description})
+    for mid in sorted(set(current) - set(previous)):
+        add("newly_tracked", current[mid], "Newly matched bill or resolution")
+    for mid in sorted(set(previous) - set(current)):
+        add("no_longer_tracked", previous[mid], "No longer in the tracked roster results")
+    for mid in sorted(set(current) & set(previous)):
+        latest, older = current[mid], previous[mid]
+        if latest.get("status") != older.get("status"):
+            add("status_changed", latest,
+                "Status: {} → {}".format(older.get("status") or "Unknown", latest.get("status") or "Unknown"))
+        if sponsor_signature(latest) != sponsor_signature(older):
+            add("sponsorship_changed", latest, "Local sponsor or sponsor role changed")
+        new_actions, old_actions = future_agenda(latest, today), future_agenda(older, today)
+        for date, event, _ in sorted(new_actions - old_actions):
+            add("agenda_added", latest, "Agenda added: {} · {}".format(date, event))
+        for date, event, _ in sorted(old_actions - new_actions):
+            add("agenda_removed", latest, "Future agenda item removed: {} · {}".format(date, event))
+    total = sum(counts.values())
+    return {"state": "changed" if total else "no_changes", "previous_scan": prior_stamp,
+            "total": total, "counts": counts, "details": details[:40],
+            "details_truncated": max(0, total - 40)}
+
 def main():
     token=os.environ.get("NYC_LEGISTAR_TOKEN")
     if not token: raise RuntimeError("NYC_LEGISTAR_TOKEN secret is missing")
@@ -79,7 +120,8 @@ def main():
         r["upcoming_actions"]=sorted(linked.get(mid,[]),key=lambda x:x.get("date") or "")
         r["next_action"]=r["upcoming_actions"][0] if r["upcoming_actions"] else None
     previous=json.loads(SNAP.read_text()).get("records",{}) if SNAP.exists() else {}
-    new_ids=set(current)-set(previous); changed={k for k in set(current)&set(previous) if current[k]!=previous[k]}
+    prior_stamp=json.loads(SNAP.read_text()).get("generated_at_utc") if SNAP.exists() else None
+    changes=change_summary(current,previous,today,prior_stamp)
     week=(today-dt.timedelta(days=7)).isoformat()
     sponsor_changed={mid for mid in set(current)&set(previous) if current[mid].get("sponsors")!=previous[mid].get("sponsors")}
     new=[r for mid,r in current.items() if str(r.get("introduced") or "")[:10]>=week or mid in sponsor_changed]
@@ -88,7 +130,7 @@ def main():
     new.sort(key=lambda r:r.get("introduced") or "",reverse=True)
     upcoming=sorted([{"bill":r["number"],"title":r["title"],"bill_url":r["url"],**a} for r in current.values() for a in r["upcoming_actions"]],key=lambda x:x.get("date") or "")
     stamp=now.isoformat()
-    report={"generated_at_utc":stamp,"source":"NYC Council Legistar API","scope":f"Current-year {today.year} Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.","roster_as_of":ROSTER.get("as_of"),"source_links":{"api":"https://council.nyc.gov/legislation/api/","legislation":"https://legistar.council.nyc.gov/"},"data_health":{"matters_scanned":len(matters),"sponsor_records_refreshed":len(refresh),"local_sponsored_matters":len(current),"events_scanned":len(events),"upcoming_actions_linked":len(upcoming),"historical_roster_verified":False},"active_count":len(active_rows),"new_this_week_count":len(new),"upcoming_actions_count":len(upcoming),"active":active_rows,"new_this_week":new,"upcoming_actions":upcoming[:100]}
+    report={"change_summary":changes,"generated_at_utc":stamp,"source":"NYC Council Legistar API","scope":f"Current-year {today.year} Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.","roster_as_of":ROSTER.get("as_of"),"source_links":{"api":"https://council.nyc.gov/legislation/api/","legislation":"https://legistar.council.nyc.gov/"},"data_health":{"matters_scanned":len(matters),"sponsor_records_refreshed":len(refresh),"local_sponsored_matters":len(current),"events_scanned":len(events),"upcoming_actions_linked":len(upcoming),"historical_roster_verified":False},"active_count":len(active_rows),"new_this_week_count":len(new),"upcoming_actions_count":len(upcoming),"active":active_rows,"new_this_week":new,"upcoming_actions":upcoming[:100]}
     REPORT.write_text(json.dumps(report,indent=2)+"\n"); SNAP.write_text(json.dumps({"generated_at_utc":stamp,"records":current},indent=2)+"\n"); CACHE.write_text(json.dumps({"generated_at_utc":stamp,"records":cache},indent=2)+"\n")
     print("FOREST HILLS / REGO PARK // NYC COUNCIL MONITOR")
     print(f"Matters scanned: {len(matters)} | Sponsor records refreshed: {len(refresh)}")
