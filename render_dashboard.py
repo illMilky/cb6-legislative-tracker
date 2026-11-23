@@ -63,6 +63,24 @@ def render(report):
     if report.get("active_count") != len(active) or report.get("new_this_week_count") != len(recent):
         raise ValueError("Report count mismatch; refusing to publish dashboard")
 
+    change = report.get("change_summary") or {}
+    state = change.get("state")
+    if state == "changed":
+        indicator = f"**CHANGED — {change.get('total', 0)} change(s) since previous scan**"
+    elif state == "no_changes":
+        indicator = "**NO CHANGES since previous scan**"
+    else:
+        indicator = "**CHANGE CHECK PENDING — comparison begins with next scan**"
+    labels = {
+        "newly_tracked": "Newly tracked", "no_longer_tracked": "No longer tracked",
+        "status_changed": "Status changes", "sponsorship_changed": "Sponsorship changes",
+        "agenda_added": "Agenda items added", "agenda_removed": "Future agenda items removed"
+    }
+    change_counts = [
+        f"{label}: {change.get('counts', {}).get(key, 0)}"
+        for key, label in labels.items() if change.get('counts', {}).get(key, 0)
+    ]
+
     active_by_number = {x.get("number"): x for x in active}
     scheduled = [x for x in active if x.get("next_action")]
     scheduled.sort(key=lambda x: x["next_action"].get("date") or "")
@@ -76,13 +94,30 @@ def render(report):
         "",
         f"**Last verified:** {timestamp}",
         "",
+        indicator,
+        "",
+        *([", ".join(change_counts), ""] if change_counts else []),
+        "",
         f"**Active:** {report['active_count']} · **New this week:** {report['new_this_week_count']} · **Upcoming agenda actions:** {report.get('upcoming_actions_count', 0)}",
         "",
         "> Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.",
         "",
-        "## Upcoming agenda actions",
-        "",
     ]
+    lines.extend(["## Changes since previous scan", ""])
+    if state == "changed":
+        for entry in change.get("details", [])[:20]:
+            number = clean(entry.get("number") or "Bill")
+            url = entry.get("url")
+            link = f"[{number}]({url})" if isinstance(url, str) and url.startswith("https://") else number
+            lines.append(f"- {link}: {clean(entry.get('description'))}")
+        if change.get("total", 0) > 20:
+            lines.append(f"_Showing 20 of {change.get('total')} changes._")
+    elif state == "no_changes":
+        lines.append("_No substantive bill, sponsor, status or future agenda changes since the prior successful scan._")
+    else:
+        lines.append("_The first comparison will be available after the next successful scan._")
+    lines.extend(["", "## Upcoming agenda actions", ""])
+
     for a in upcoming[:25]:
         title = clean(a.get("title") or "")
         number = clean(a.get("bill") or "")
