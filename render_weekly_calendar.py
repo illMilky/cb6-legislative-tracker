@@ -61,6 +61,15 @@ def render(report):
     for bill in active:
         sponsors[bill.get("number")] = bill.get("sponsors") or []
 
+    change = report.get("change_summary") or {}
+    state = change.get("state")
+    if state == "changed":
+        indicator = "CHANGED — {} legislative update(s) since the previous scan".format(change.get("total", 0))
+    elif state == "no_changes":
+        indicator = "NO CHANGES since the previous scan"
+    else:
+        indicator = "CHANGE CHECK PENDING — available after next successful scan"
+
     lines = [
         "# Weekly Legislative Calendar",
         "",
@@ -69,6 +78,8 @@ def render(report):
         f"**Week:** {monday:%B %d} – {sunday:%B %d, %Y} (Monday–Sunday, Eastern Time)",
         "",
         f"**Last scan:** {local:%b %d, %Y at %I:%M %p ET}",
+        "",
+        f"**Latest scan comparison:** {indicator}",
         "",
         f"**Officially scheduled agenda matches this week:** {len(deduped)}",
         "",
