@@ -4,9 +4,16 @@
 
 **Last verified:** Nov 22, 2026 at 03:44 PM EST
 
+**CHANGE CHECK PENDING — comparison begins with next successful scan**
+
+
 **Active:** 566 · **New this week:** 9 · **Upcoming agenda actions:** 23
 
 > Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
+
+## Changes since previous scan
+
+_The first comparison will be available after the next successful scan._
 
 ## Upcoming agenda actions
 
