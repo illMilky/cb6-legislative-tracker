@@ -4,9 +4,9 @@
 
 **Week:** November 16 – November 22, 2026 (Monday–Sunday, Eastern Time)
 
-**Last scan:** Nov 22, 2026 at 03:44 PM ET
+**Last scan:** Nov 22, 2026 at 08:29 PM ET
 
-**Latest scan comparison:** CHANGE CHECK PENDING — available after next successful scan
+**Latest scan comparison:** NO CHANGES since the previous scan
 
 **Officially scheduled agenda matches this week:** 0
 

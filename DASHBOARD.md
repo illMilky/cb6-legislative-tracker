@@ -2,9 +2,9 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Nov 22, 2026 at 03:44 PM EST
+**Last verified:** Nov 22, 2026 at 08:29 PM EST
 
-**CHANGE CHECK PENDING — comparison begins with next successful scan**
+**NO CHANGES since previous scan**
 
 
 **Active:** 566 · **New this week:** 9 · **Upcoming agenda actions:** 23
@@ -13,7 +13,7 @@
 
 ## Changes since previous scan
 
-_The first comparison will be available after the next successful scan._
+_No substantive bill, sponsor, status or future agenda changes since the prior successful scan._
 
 ## Upcoming agenda actions
 

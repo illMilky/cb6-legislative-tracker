@@ -1,5 +1,20 @@
 {
-  "generated_at_utc": "2026-11-22T20:44:35.676160+00:00",
+  "change_summary": {
+    "state": "no_changes",
+    "previous_scan": "2026-11-22T20:44:35.676160+00:00",
+    "total": 0,
+    "counts": {
+      "newly_tracked": 0,
+      "no_longer_tracked": 0,
+      "status_changed": 0,
+      "sponsorship_changed": 0,
+      "agenda_added": 0,
+      "agenda_removed": 0
+    },
+    "details": [],
+    "details_truncated": 0
+  },
+  "generated_at_utc": "2026-11-23T01:29:02.206572+00:00",
   "source": "NYC Council Legistar API",
   "scope": "Current-year 2026 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
   "roster_as_of": "2026-11-21",
@@ -11,7 +26,7 @@
     "matters_scanned": 1952,
     "sponsor_records_refreshed": 0,
     "local_sponsored_matters": 680,
-    "events_scanned": 48,
+    "events_scanned": 49,
     "upcoming_actions_linked": 23,
     "historical_roster_verified": false
   },
