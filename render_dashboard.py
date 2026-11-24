@@ -118,8 +118,6 @@ def render(report):
         group = groups.setdefault(key, [])
         if a not in group:
             group.append(a)
-    ordered = sorted(groups.items(), key=lambda pair: (pair[0][0], str(pair[0][1])))
-    scheduled_numbers = {key[1] for key in groups}
     # The collector currently caps its upcoming array; recover any additional
     # active bill actions already present in the same source report.
     for rec in active:
@@ -131,7 +129,8 @@ def render(report):
                               "bill_url": rec.get("url"), **a})
     ordered = sorted(groups.items(), key=lambda pair: (pair[0][0], str(pair[0][1])))
     scheduled_numbers = {key[1] for key in groups}
-    recent_numbers = {x.get("number") for x in recent}
+    recent = list({x.get("number"): x for x in recent}.values())
+    recent_numbers = {x.get("number") for x in recent[:30]}
     unscheduled = sorted([x for x in active if x.get("number") not in scheduled_numbers | recent_numbers],
                          key=lambda x: x.get("introduced") or "", reverse=True)
 
