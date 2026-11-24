@@ -2,22 +2,40 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Nov 24, 2026 at 11:35 AM EST
+**Last verified:** Nov 24, 2026 at 06:29 PM EST
 
-**NO CHANGES since previous scan**
+**CHANGED — 7 change(s) since previous scan**
+
+Status changes: 6, Sponsorship changes: 1
 
 
-**Active:** 568 · **New this week:** 9 · **Scheduled bills:** 16 · **Agenda actions:** 23
+**Active:** 563 · **New this week:** 9 · **Scheduled bills:** 16 · **Agenda actions:** 25
 
 > Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
 
+## Changes since previous scan
+
+- **NEW CHANGE** — [Res 0028-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77322): Status: Reported from Committee → Adopted · Official change date unavailable
+  - Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Res 0108-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77579): Status: Reported from Committee → Adopted · Official change date unavailable
+  - James F. Gennaro (District 24, Co-sponsor)
+- **NEW CHANGE** — [Res 0089-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77751): Status: Reported from Committee → Adopted · Official change date unavailable
+  - Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Res 0494-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78901): Status: Reported from Committee → Adopted · Official change date unavailable
+  - Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Res 0626-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79354): Status: Reported from Committee → Adopted · Official change date unavailable
+  - Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Int 1198-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79732): Added: James F. Gennaro (Co-sponsor) · Official change date unavailable
+  - James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); Shanel Thomas-Henry (District 21, Prime sponsor)
+- **NEW CHANGE** — [Int 1177-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79743): Status: Committee → Laid Over in Committee · Official change date unavailable
+  - Lynn C. Schulman (District 29, Prime sponsor)
 
 ## Upcoming agenda actions
 
 ### Nov 24, 2026
 
-- **[Int 1177-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79743) — Requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities.**
-  - Introduced: Nov 12, 2026 · Status: Committee
+- **[Int 1177-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79743) — Requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities.** — NEW CHANGE
+  - Introduced: Nov 12, 2026 · Status: Laid Over in Committee
   - Council member(s): Lynn C. Schulman (District 29, Prime sponsor)
   - Meeting: [Committee on Disabilities](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22829&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
   - Meeting: [Committee on Parks and Recreation](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22830&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
@@ -113,6 +131,7 @@
   - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
   - Meeting: [Committee on Contracts](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
 
+_Some agenda actions are not present in the source report; see the raw data._
 
 ## New or newly sponsored this week
 
@@ -126,9 +145,9 @@
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
-- **[Int 1198-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79732) — Notifying local elected officials of certain stop work orders.**
+- **[Int 1198-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79732) — Notifying local elected officials of certain stop work orders.** — NEW CHANGE
   - Introduced: Nov 19, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); Shanel Thomas-Henry (District 21, Prime sponsor)
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); Shanel Thomas-Henry (District 21, Prime sponsor)
   - Next confirmed agenda item: Not scheduled
 
 - **[Int 1186-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79749)** — Introduced: Nov 19, 2026 · See Upcoming agenda actions
@@ -312,7 +331,17 @@
   - Next confirmed agenda item: Not scheduled
 
 
-_Showing 16 scheduled bills and 30 other active bills; 568 active total._
+## Recent change history (last 30 days of comparisons)
+
+- Int 1177-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
+- Int 1198-2026: Added: James F. Gennaro (Co-sponsor) · Official change date unavailable
+- Res 0626-2026: Status: Reported from Committee → Adopted · Official change date unavailable
+- Res 0494-2026: Status: Reported from Committee → Adopted · Official change date unavailable
+- Res 0089-2026: Status: Reported from Committee → Adopted · Official change date unavailable
+- Res 0108-2026: Status: Reported from Committee → Adopted · Official change date unavailable
+- Res 0028-2026: Status: Reported from Committee → Adopted · Official change date unavailable
+
+_Showing 16 scheduled bills and 30 other active bills; 563 active total._
 
 **[View full machine-readable report](output/daily_report.json)**
 

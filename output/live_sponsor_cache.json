@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-24T16:35:47.586074+00:00",
+  "generated_at_utc": "2026-11-24T23:29:43.907071+00:00",
   "records": {
     "76096": {
       "last_modified": "2026-11-20T16:07:32.533",
@@ -7,12 +7,12 @@
       "date_schema": 1
     },
     "79535": {
-      "last_modified": "2026-11-24T14:27:46.25",
+      "last_modified": "2026-11-24T19:09:55.633",
       "sponsors": [],
       "date_schema": 1
     },
     "79594": {
-      "last_modified": "2026-11-20T16:09:52.84",
+      "last_modified": "2026-11-24T16:36:28.153",
       "sponsors": [],
       "date_schema": 1
     },
@@ -32,7 +32,7 @@
       "date_schema": 1
     },
     "79645": {
-      "last_modified": "2026-11-23T21:10:07.673",
+      "last_modified": "2026-11-24T19:14:52.113",
       "sponsors": [],
       "date_schema": 1
     },
@@ -127,8 +127,23 @@
       "date_schema": 1
     },
     "79732": {
-      "last_modified": "2026-11-23T21:23:11.137",
+      "last_modified": "2026-11-24T21:51:06.34",
       "sponsors": [
+        {
+          "member": "James F. Gennaro",
+          "district": 24,
+          "neighborhoods": [
+            "Forest Hills",
+            "Rego Park"
+          ],
+          "api_name": "James F. Gennaro",
+          "sponsor_id": 5273,
+          "sequence": 22,
+          "sponsor_record_modified_utc": "2026-11-24T21:45:03.743",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-11-24T23:29:43.907071+00:00",
+          "first_seen_is_baseline": false
+        },
         {
           "member": "Lynn C. Schulman",
           "district": 29,
@@ -139,7 +154,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 10,
-          "sponsor_record_modified_utc": "2026-11-23T21:20:08.22",
+          "sponsor_record_modified_utc": "2026-11-24T21:45:03.847",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -153,7 +168,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-11-23T21:20:08.24",
+          "sponsor_record_modified_utc": "2026-11-24T21:45:03.927",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -167,7 +182,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-11-23T21:20:08.24",
+          "sponsor_record_modified_utc": "2026-11-24T21:45:03.933",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -181,7 +196,7 @@
       "date_schema": 1
     },
     "79749": {
-      "last_modified": "2026-11-20T18:39:50.87",
+      "last_modified": "2026-11-24T21:58:36.05",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -193,7 +208,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 5,
-          "sponsor_record_modified_utc": "2026-11-20T18:39:09.853",
+          "sponsor_record_modified_utc": "2026-11-24T21:57:40.66",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -347,7 +362,7 @@
       "date_schema": 1
     },
     "79801": {
-      "last_modified": "2026-11-23T20:22:47.207",
+      "last_modified": "2026-11-24T20:56:57.123",
       "sponsors": [],
       "date_schema": 1
     },
@@ -357,7 +372,7 @@
       "date_schema": 1
     },
     "79813": {
-      "last_modified": "2026-11-20T16:09:50.523",
+      "last_modified": "2026-11-24T18:59:57.237",
       "sponsors": [],
       "date_schema": 1
     },
@@ -367,12 +382,12 @@
       "date_schema": 1
     },
     "79816": {
-      "last_modified": "2026-11-20T16:09:51.45",
+      "last_modified": "2026-11-24T20:01:35.86",
       "sponsors": [],
       "date_schema": 1
     },
     "79817": {
-      "last_modified": "2026-11-20T16:09:51.893",
+      "last_modified": "2026-11-24T19:59:50.507",
       "sponsors": [],
       "date_schema": 1
     },
@@ -413,7 +428,7 @@
       "date_schema": 1
     },
     "79016": {
-      "last_modified": "2026-11-23T19:18:44.593",
+      "last_modified": "2026-11-24T21:54:23.347",
       "sponsors": [],
       "date_schema": 1
     },
@@ -703,7 +718,7 @@
       "date_schema": 1
     },
     "79710": {
-      "last_modified": "2026-11-20T19:37:53.607",
+      "last_modified": "2026-11-24T20:02:15.81",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -715,7 +730,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 14,
-          "sponsor_record_modified_utc": "2026-11-20T19:34:31.38",
+          "sponsor_record_modified_utc": "2026-11-24T19:56:29.2",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -755,7 +770,7 @@
       "date_schema": 1
     },
     "79715": {
-      "last_modified": "2026-11-23T16:32:20.497",
+      "last_modified": "2026-11-24T20:56:46.533",
       "sponsors": [],
       "date_schema": 1
     },
@@ -790,7 +805,7 @@
       "date_schema": 1
     },
     "79743": {
-      "last_modified": "2026-11-23T20:23:40.473",
+      "last_modified": "2026-11-24T20:57:06.557",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -811,7 +826,7 @@
       "date_schema": 1
     },
     "79744": {
-      "last_modified": "2026-11-20T18:26:37.513",
+      "last_modified": "2026-11-24T21:57:11.91",
       "sponsors": [],
       "date_schema": 1
     },
@@ -866,12 +881,12 @@
       "date_schema": 1
     },
     "76076": {
-      "last_modified": "2026-10-26T00:34:37.05",
+      "last_modified": "2026-11-24T19:39:51.77",
       "sponsors": [],
       "date_schema": 1
     },
     "76188": {
-      "last_modified": "2026-10-30T21:08:07.63",
+      "last_modified": "2026-11-24T17:08:35.7",
       "sponsors": [],
       "date_schema": 1
     },
@@ -926,7 +941,7 @@
       "date_schema": 1
     },
     "78806": {
-      "last_modified": "2026-10-26T00:34:42.567",
+      "last_modified": "2026-11-24T20:03:52.01",
       "sponsors": [],
       "date_schema": 1
     },
@@ -1294,7 +1309,7 @@
       "date_schema": 1
     },
     "79662": {
-      "last_modified": "2026-11-24T16:20:47.21",
+      "last_modified": "2026-11-24T17:06:52.43",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -1340,7 +1355,7 @@
       "date_schema": 1
     },
     "79687": {
-      "last_modified": "2026-11-09T03:53:07.827",
+      "last_modified": "2026-11-24T17:11:45.893",
       "sponsors": [],
       "date_schema": 1
     },
@@ -1832,7 +1847,7 @@
       "date_schema": 1
     },
     "79601": {
-      "last_modified": "2026-11-19T18:27:43.763",
+      "last_modified": "2026-11-24T20:11:08.273",
       "sponsors": [],
       "date_schema": 1
     },
@@ -1923,7 +1938,7 @@
       "date_schema": 1
     },
     "77142": {
-      "last_modified": "2026-11-23T19:11:50.68",
+      "last_modified": "2026-11-24T19:48:05.737",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1934,7 +1949,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 21,
-          "sponsor_record_modified_utc": "2026-11-23T19:11:11.05",
+          "sponsor_record_modified_utc": "2026-11-24T19:48:05.697",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -1943,7 +1958,7 @@
       "date_schema": 1
     },
     "77143": {
-      "last_modified": "2026-11-23T19:13:27.373",
+      "last_modified": "2026-11-24T19:55:03.5",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1954,7 +1969,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 22,
-          "sponsor_record_modified_utc": "2026-11-23T19:12:48.437",
+          "sponsor_record_modified_utc": "2026-11-24T19:54:12.907",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -2105,7 +2120,7 @@
       "date_schema": 1
     },
     "79123": {
-      "last_modified": "2026-11-10T15:28:20.453",
+      "last_modified": "2026-11-24T20:00:31.683",
       "sponsors": [],
       "date_schema": 1
     },
@@ -2155,7 +2170,7 @@
       "date_schema": 1
     },
     "79244": {
-      "last_modified": "2026-11-23T20:29:41.55",
+      "last_modified": "2026-11-24T19:51:28.087",
       "sponsors": [],
       "date_schema": 1
     },
@@ -2205,7 +2220,7 @@
       "date_schema": 1
     },
     "79411": {
-      "last_modified": "2026-11-10T15:28:20.027",
+      "last_modified": "2026-11-24T19:39:33.893",
       "sponsors": [],
       "date_schema": 1
     },
@@ -2261,7 +2276,7 @@
       "date_schema": 1
     },
     "79446": {
-      "last_modified": "2026-11-10T15:28:23.303",
+      "last_modified": "2026-11-24T20:02:37.63",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -2273,7 +2288,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-09-25T16:24:45.123",
+          "sponsor_record_modified_utc": "2026-11-24T20:01:47.453",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -2318,7 +2333,7 @@
       "date_schema": 1
     },
     "79499": {
-      "last_modified": "2026-11-24T14:17:12.657",
+      "last_modified": "2026-11-24T19:41:03.71",
       "sponsors": [],
       "date_schema": 1
     },
@@ -2434,7 +2449,7 @@
       "date_schema": 1
     },
     "79523": {
-      "last_modified": "2026-11-10T15:28:19.26",
+      "last_modified": "2026-11-24T19:38:42.703",
       "sponsors": [],
       "date_schema": 1
     },
@@ -2498,7 +2513,7 @@
       "date_schema": 1
     },
     "79536": {
-      "last_modified": "2026-11-20T12:45:36.72",
+      "last_modified": "2026-11-24T19:45:31.733",
       "sponsors": [],
       "date_schema": 1
     },
@@ -2513,7 +2528,7 @@
       "date_schema": 1
     },
     "75786": {
-      "last_modified": "2026-11-23T20:43:46.68",
+      "last_modified": "2026-11-24T19:20:56.153",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -2524,7 +2539,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-11-23T20:41:19.077",
+          "sponsor_record_modified_utc": "2026-11-24T19:20:03.373",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -2539,7 +2554,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-11-23T20:41:19.09",
+          "sponsor_record_modified_utc": "2026-11-24T19:20:03.39",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -2678,7 +2693,7 @@
       "date_schema": 1
     },
     "78711": {
-      "last_modified": "2026-11-10T18:58:20.537",
+      "last_modified": "2026-11-24T20:06:41.687",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -2690,7 +2705,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 7,
-          "sponsor_record_modified_utc": "2026-11-10T18:56:47.26",
+          "sponsor_record_modified_utc": "2026-11-24T20:05:37.743",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -2704,7 +2719,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 3,
-          "sponsor_record_modified_utc": "2026-11-10T18:56:47.27",
+          "sponsor_record_modified_utc": "2026-11-24T20:05:37.76",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -2898,7 +2913,7 @@
       "date_schema": 1
     },
     "79120": {
-      "last_modified": "2026-09-17T15:52:49.27",
+      "last_modified": "2026-11-24T21:55:31.023",
       "sponsors": [],
       "date_schema": 1
     },
@@ -2963,7 +2978,7 @@
       "date_schema": 1
     },
     "79240": {
-      "last_modified": "2026-11-10T18:59:41.7",
+      "last_modified": "2026-11-24T19:24:53.813",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -3088,7 +3103,7 @@
       "date_schema": 1
     },
     "79309": {
-      "last_modified": "2026-11-12T16:51:39.647",
+      "last_modified": "2026-11-24T19:45:09.737",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -3100,7 +3115,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-11-12T16:50:36.22",
+          "sponsor_record_modified_utc": "2026-11-24T19:44:18.7",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -3215,7 +3230,7 @@
       "date_schema": 1
     },
     "79354": {
-      "last_modified": "2026-11-20T16:09:56.907",
+      "last_modified": "2026-11-24T18:08:11.74",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -3418,7 +3433,7 @@
       "date_schema": 1
     },
     "79408": {
-      "last_modified": "2026-11-23T12:32:08.613",
+      "last_modified": "2026-11-24T18:08:18.923",
       "sponsors": [],
       "date_schema": 1
     },
@@ -3678,7 +3693,7 @@
       "date_schema": 1
     },
     "79124": {
-      "last_modified": "2026-11-13T16:29:12.7",
+      "last_modified": "2026-11-24T19:42:26.82",
       "sponsors": [],
       "date_schema": 1
     },
@@ -3744,7 +3759,7 @@
       "date_schema": 1
     },
     "79179": {
-      "last_modified": "2026-10-23T13:51:06.71",
+      "last_modified": "2026-11-24T19:24:41.853",
       "sponsors": [],
       "date_schema": 1
     },
@@ -3875,7 +3890,7 @@
       "date_schema": 1
     },
     "79241": {
-      "last_modified": "2026-11-23T20:39:24.35",
+      "last_modified": "2026-11-24T19:46:59.26",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -3887,7 +3902,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-11-23T20:38:21.953",
+          "sponsor_record_modified_utc": "2026-11-24T19:46:04.89",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -4002,7 +4017,7 @@
       "date_schema": 1
     },
     "79259": {
-      "last_modified": "2026-11-23T20:41:00.78",
+      "last_modified": "2026-11-24T21:44:46.073",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -4014,7 +4029,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 23,
-          "sponsor_record_modified_utc": "2026-11-23T20:39:39.56",
+          "sponsor_record_modified_utc": "2026-11-24T21:19:10.203",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -4028,7 +4043,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 22,
-          "sponsor_record_modified_utc": "2026-11-23T20:39:39.567",
+          "sponsor_record_modified_utc": "2026-11-24T21:19:10.207",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -4142,7 +4157,7 @@
       "date_schema": 1
     },
     "79275": {
-      "last_modified": "2026-11-17T19:26:15.013",
+      "last_modified": "2026-11-24T20:22:32.977",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -4182,7 +4197,7 @@
       "date_schema": 1
     },
     "79287": {
-      "last_modified": "2026-09-30T15:53:49.913",
+      "last_modified": "2026-11-24T19:41:03.157",
       "sponsors": [],
       "date_schema": 1
     },
@@ -4192,7 +4207,7 @@
       "date_schema": 1
     },
     "79290": {
-      "last_modified": "2026-09-30T15:53:50.31",
+      "last_modified": "2026-11-24T20:10:34.363",
       "sponsors": [],
       "date_schema": 1
     },
@@ -4279,7 +4294,7 @@
       "date_schema": 1
     },
     "79308": {
-      "last_modified": "2026-10-20T13:19:38.67",
+      "last_modified": "2026-11-24T20:13:08.9",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -4291,7 +4306,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 10,
-          "sponsor_record_modified_utc": "2026-10-20T13:19:38.573",
+          "sponsor_record_modified_utc": "2026-11-24T20:07:16.553",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -4305,7 +4320,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-10-20T13:19:38.66",
+          "sponsor_record_modified_utc": "2026-11-24T20:07:16.57",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -5652,7 +5667,7 @@
       "date_schema": 1
     },
     "78641": {
-      "last_modified": "2026-10-11T17:06:46.217",
+      "last_modified": "2026-11-24T20:53:26.747",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -5853,7 +5868,7 @@
       "date_schema": 1
     },
     "78901": {
-      "last_modified": "2026-11-20T16:09:56.68",
+      "last_modified": "2026-11-24T18:08:04.13",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -5965,7 +5980,7 @@
       "date_schema": 1
     },
     "78958": {
-      "last_modified": "2026-11-18T21:21:11.56",
+      "last_modified": "2026-11-24T20:53:13.22",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -6515,7 +6530,7 @@
       "date_schema": 1
     },
     "79039": {
-      "last_modified": "2026-11-17T20:36:04.66",
+      "last_modified": "2026-11-24T20:21:28.44",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -6527,7 +6542,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 4,
-          "sponsor_record_modified_utc": "2026-11-17T20:35:06.213",
+          "sponsor_record_modified_utc": "2026-11-24T20:20:39.883",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -6576,7 +6591,7 @@
       "date_schema": 1
     },
     "79042": {
-      "last_modified": "2026-11-23T13:02:05.783",
+      "last_modified": "2026-11-24T17:24:43.75",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -6618,7 +6633,7 @@
       "date_schema": 1
     },
     "79045": {
-      "last_modified": "2026-11-23T12:19:04.86",
+      "last_modified": "2026-11-24T20:24:35.14",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -6630,7 +6645,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-11-23T12:18:34.37",
+          "sponsor_record_modified_utc": "2026-11-24T20:23:39.48",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -6696,7 +6711,7 @@
       "date_schema": 1
     },
     "79059": {
-      "last_modified": "2026-10-01T15:48:59.967",
+      "last_modified": "2026-11-24T20:06:29.573",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -6708,7 +6723,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 3,
-          "sponsor_record_modified_utc": "2026-09-16T13:53:11.007",
+          "sponsor_record_modified_utc": "2026-11-24T20:05:46.8",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -6722,7 +6737,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-09-16T13:53:11.037",
+          "sponsor_record_modified_utc": "2026-11-24T20:05:46.807",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -7941,12 +7956,12 @@
       "date_schema": 1
     },
     "78461": {
-      "last_modified": "2026-11-20T16:09:56.467",
+      "last_modified": "2026-11-24T18:07:54.717",
       "sponsors": [],
       "date_schema": 1
     },
     "78473": {
-      "last_modified": "2026-11-23T20:38:05.977",
+      "last_modified": "2026-11-24T19:14:21.757",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -7957,7 +7972,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 13,
-          "sponsor_record_modified_utc": "2026-11-23T20:36:13.23",
+          "sponsor_record_modified_utc": "2026-11-24T19:13:11.573",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -8018,7 +8033,7 @@
       "date_schema": 1
     },
     "78591": {
-      "last_modified": "2026-11-23T18:59:41.19",
+      "last_modified": "2026-11-24T20:47:52.34",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -8030,7 +8045,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 16,
-          "sponsor_record_modified_utc": "2026-11-12T14:46:39.207",
+          "sponsor_record_modified_utc": "2026-11-24T20:47:09.23",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -8044,7 +8059,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 8,
-          "sponsor_record_modified_utc": "2026-11-12T14:46:39.223",
+          "sponsor_record_modified_utc": "2026-11-24T20:47:09.253",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -8283,7 +8298,7 @@
       "date_schema": 1
     },
     "78712": {
-      "last_modified": "2026-11-17T19:29:12.51",
+      "last_modified": "2026-11-24T20:37:05.283",
       "sponsors": [],
       "date_schema": 1
     },
@@ -8458,7 +8473,7 @@
       "date_schema": 1
     },
     "78735": {
-      "last_modified": "2026-11-23T12:31:51.233",
+      "last_modified": "2026-11-24T18:07:13.547",
       "sponsors": [],
       "date_schema": 1
     },
@@ -8499,7 +8514,7 @@
       "date_schema": 1
     },
     "78743": {
-      "last_modified": "2026-11-23T18:59:53.49",
+      "last_modified": "2026-11-24T20:09:23.697",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -8511,7 +8526,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 15,
-          "sponsor_record_modified_utc": "2026-11-12T14:47:12.267",
+          "sponsor_record_modified_utc": "2026-11-24T20:08:32.3",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -8525,7 +8540,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 8,
-          "sponsor_record_modified_utc": "2026-11-12T14:47:12.277",
+          "sponsor_record_modified_utc": "2026-11-24T20:08:32.337",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -9079,7 +9094,7 @@
       "date_schema": 1
     },
     "78587": {
-      "last_modified": "2026-11-23T20:35:04.707",
+      "last_modified": "2026-11-24T20:36:00.493",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -9090,7 +9105,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-11-23T20:34:05.38",
+          "sponsor_record_modified_utc": "2026-11-24T20:35:12.767",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -9815,7 +9830,7 @@
       "date_schema": 1
     },
     "72312": {
-      "last_modified": "2026-11-23T20:31:04.15",
+      "last_modified": "2026-11-24T19:19:50.747",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -9826,7 +9841,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-11-23T20:30:02.727",
+          "sponsor_record_modified_utc": "2026-11-24T19:18:45.347",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -10491,7 +10506,7 @@
       "date_schema": 1
     },
     "78502": {
-      "last_modified": "2026-11-20T22:18:32.233",
+      "last_modified": "2026-11-24T19:12:54.533",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -10502,7 +10517,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 16,
-          "sponsor_record_modified_utc": "2026-11-20T22:17:48.447",
+          "sponsor_record_modified_utc": "2026-11-24T19:11:45.39",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -10517,7 +10532,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 9,
-          "sponsor_record_modified_utc": "2026-11-20T22:17:48.463",
+          "sponsor_record_modified_utc": "2026-11-24T19:11:45.407",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -10531,7 +10546,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 7,
-          "sponsor_record_modified_utc": "2026-11-20T22:17:48.467",
+          "sponsor_record_modified_utc": "2026-11-24T19:11:45.41",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -10546,7 +10561,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 3,
-          "sponsor_record_modified_utc": "2026-11-20T22:17:48.473",
+          "sponsor_record_modified_utc": "2026-11-24T19:11:45.48",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -10781,7 +10796,7 @@
       "date_schema": 1
     },
     "78543": {
-      "last_modified": "2026-10-26T20:27:14.127",
+      "last_modified": "2026-11-24T19:43:15.143",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -10792,7 +10807,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 4,
-          "sponsor_record_modified_utc": "2026-10-26T20:27:14.11",
+          "sponsor_record_modified_utc": "2026-11-24T19:41:38.477",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -10807,7 +10822,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 3,
-          "sponsor_record_modified_utc": "2026-10-26T20:27:14.113",
+          "sponsor_record_modified_utc": "2026-11-24T19:41:38.48",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -12579,7 +12594,7 @@
       "date_schema": 1
     },
     "75141": {
-      "last_modified": "2026-11-20T16:09:55.967",
+      "last_modified": "2026-11-24T18:06:59.087",
       "sponsors": [],
       "date_schema": 1
     },
@@ -13140,7 +13155,7 @@
       "date_schema": 1
     },
     "77471": {
-      "last_modified": "2026-11-23T19:28:00.32",
+      "last_modified": "2026-11-24T19:16:57.51",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -13151,7 +13166,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 10,
-          "sponsor_record_modified_utc": "2026-11-23T19:27:24.34",
+          "sponsor_record_modified_utc": "2026-11-24T19:16:12.613",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -13226,7 +13241,7 @@
       "date_schema": 1
     },
     "77698": {
-      "last_modified": "2026-11-12T18:49:48.03",
+      "last_modified": "2026-11-24T17:20:43.8",
       "sponsors": [],
       "date_schema": 1
     },
@@ -15432,7 +15447,7 @@
       "date_schema": 1
     },
     "78103": {
-      "last_modified": "2026-11-10T19:19:29.347",
+      "last_modified": "2026-11-24T19:36:59.047",
       "sponsors": [],
       "date_schema": 1
     },
@@ -16703,7 +16718,7 @@
       "date_schema": 1
     },
     "77123": {
-      "last_modified": "2026-11-24T14:31:16.373",
+      "last_modified": "2026-11-24T20:57:16.55",
       "sponsors": [],
       "date_schema": 1
     },
@@ -17351,7 +17366,7 @@
       "date_schema": 1
     },
     "77211": {
-      "last_modified": "2026-11-18T21:44:18.623",
+      "last_modified": "2026-11-24T21:01:20.633",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -17362,7 +17377,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 5,
-          "sponsor_record_modified_utc": "2026-11-18T21:43:05.693",
+          "sponsor_record_modified_utc": "2026-11-24T21:00:49.74",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -17633,7 +17648,7 @@
       "date_schema": 1
     },
     "77243": {
-      "last_modified": "2026-10-26T17:25:29.263",
+      "last_modified": "2026-11-24T19:23:28.267",
       "sponsors": [],
       "date_schema": 1
     },
@@ -18411,7 +18426,7 @@
       "date_schema": 1
     },
     "77322": {
-      "last_modified": "2026-11-20T16:09:54.92",
+      "last_modified": "2026-11-24T18:07:25.79",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -19714,7 +19729,7 @@
       "date_schema": 1
     },
     "77423": {
-      "last_modified": "2026-11-23T12:14:25.383",
+      "last_modified": "2026-11-24T19:43:55.98",
       "sponsors": [],
       "date_schema": 1
     },
@@ -19862,7 +19877,7 @@
       "date_schema": 1
     },
     "77437": {
-      "last_modified": "2026-11-17T20:39:44.42",
+      "last_modified": "2026-11-24T19:57:43.997",
       "sponsors": [],
       "date_schema": 1
     },
@@ -20740,7 +20755,7 @@
       "date_schema": 1
     },
     "77546": {
-      "last_modified": "2026-11-23T13:00:11.153",
+      "last_modified": "2026-11-24T16:59:54.14",
       "sponsors": [],
       "date_schema": 1
     },
@@ -21024,7 +21039,7 @@
       "date_schema": 1
     },
     "77573": {
-      "last_modified": "2026-10-27T19:08:12.86",
+      "last_modified": "2026-11-24T20:09:46.45",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -21036,7 +21051,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-10-26T12:31:19.67",
+          "sponsor_record_modified_utc": "2026-11-24T20:08:36.62",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -21129,7 +21144,7 @@
       "date_schema": 1
     },
     "77579": {
-      "last_modified": "2026-11-20T16:22:46.123",
+      "last_modified": "2026-11-24T18:07:43.153",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -21341,7 +21356,7 @@
       "date_schema": 1
     },
     "77592": {
-      "last_modified": "2026-10-26T17:27:16.967",
+      "last_modified": "2026-11-24T20:52:58.75",
       "sponsors": [],
       "date_schema": 1
     },
@@ -21356,7 +21371,7 @@
       "date_schema": 1
     },
     "77595": {
-      "last_modified": "2026-11-09T17:24:47.393",
+      "last_modified": "2026-11-24T19:23:57.95",
       "sponsors": [],
       "date_schema": 1
     },
@@ -21846,7 +21861,7 @@
       "date_schema": 1
     },
     "77634": {
-      "last_modified": "2026-11-23T20:33:39.63",
+      "last_modified": "2026-11-24T19:18:29.48",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -21857,7 +21872,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 17,
-          "sponsor_record_modified_utc": "2026-11-23T20:31:30.037",
+          "sponsor_record_modified_utc": "2026-11-24T19:17:14.98",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -22020,7 +22035,7 @@
       "date_schema": 1
     },
     "77651": {
-      "last_modified": "2026-11-16T15:55:09.743",
+      "last_modified": "2026-11-24T19:48:43.28",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -22031,7 +22046,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 25,
-          "sponsor_record_modified_utc": "2026-11-16T15:53:18.893",
+          "sponsor_record_modified_utc": "2026-11-24T19:47:20.017",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -22046,7 +22061,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 7,
-          "sponsor_record_modified_utc": "2026-11-16T15:53:18.933",
+          "sponsor_record_modified_utc": "2026-11-24T19:47:20.053",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -22061,7 +22076,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-11-16T15:53:19.123",
+          "sponsor_record_modified_utc": "2026-11-24T19:47:20.07",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -22550,7 +22565,7 @@
       "date_schema": 1
     },
     "77703": {
-      "last_modified": "2026-10-26T17:28:22.793",
+      "last_modified": "2026-11-24T19:54:23.723",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -22562,7 +22577,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 19,
-          "sponsor_record_modified_utc": "2026-08-24T20:57:42.04",
+          "sponsor_record_modified_utc": "2026-11-24T19:51:50.64",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -22577,7 +22592,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 17,
-          "sponsor_record_modified_utc": "2026-08-24T20:57:42.043",
+          "sponsor_record_modified_utc": "2026-11-24T19:51:50.643",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -22904,7 +22919,7 @@
       "date_schema": 1
     },
     "77727": {
-      "last_modified": "2026-11-23T18:59:01.72",
+      "last_modified": "2026-11-24T20:08:06.177",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -22916,7 +22931,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 9,
-          "sponsor_record_modified_utc": "2026-11-20T22:21:56.657",
+          "sponsor_record_modified_utc": "2026-11-24T20:07:19.02",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -23198,7 +23213,7 @@
       "date_schema": 1
     },
     "77751": {
-      "last_modified": "2026-11-20T16:21:39.887",
+      "last_modified": "2026-11-24T18:07:34.34",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -23275,7 +23290,7 @@
       "date_schema": 1
     },
     "77767": {
-      "last_modified": "2026-11-17T16:58:16.457",
+      "last_modified": "2026-11-24T19:31:13.053",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -23287,7 +23302,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 5,
-          "sponsor_record_modified_utc": "2026-11-17T16:57:33.36",
+          "sponsor_record_modified_utc": "2026-11-24T19:30:21.653",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -24011,7 +24026,7 @@
       "date_schema": 1
     },
     "77818": {
-      "last_modified": "2026-10-30T18:20:07.463",
+      "last_modified": "2026-11-24T19:56:11.273",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -24023,7 +24038,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 18,
-          "sponsor_record_modified_utc": "2026-10-30T18:18:44.43",
+          "sponsor_record_modified_utc": "2026-11-24T19:54:37.38",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -24038,7 +24053,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 17,
-          "sponsor_record_modified_utc": "2026-10-30T18:18:44.43",
+          "sponsor_record_modified_utc": "2026-11-24T19:54:37.38",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -24260,7 +24275,7 @@
       "date_schema": 1
     },
     "77852": {
-      "last_modified": "2026-10-26T17:27:42.033",
+      "last_modified": "2026-11-24T19:24:24.76",
       "sponsors": [],
       "date_schema": 1
     },
