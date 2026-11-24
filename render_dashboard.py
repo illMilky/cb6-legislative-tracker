@@ -36,15 +36,16 @@ def eastern_date(value):
         return "Unavailable"
 
 
+def official_change_date(entry):
+    # Introduction and agenda dates are not dates of later sponsorship/status changes.
+    if entry.get("type") == "newly_tracked" and entry.get("introduced"):
+        return "Official introduction: " + day(entry["introduced"])
+    return "Official change date unavailable"
+
+
 def sponsor_dates(s):
     label = clean(s.get("member")) + " (District " + clean(s.get("district")) + ", " + clean(s.get("role")) + ")"
-    observed = s.get("first_seen_at_utc")
-    if observed:
-        label += "; " + ("present by " if s.get("first_seen_is_baseline") else "first detected ") + eastern_date(observed)
-    modified = s.get("sponsor_record_modified_utc")
-    if modified:
-        label += "; sponsor record updated " + eastern_date(modified)
-    return label + "; exact sponsorship date not provided by API"
+    return label + "; official sponsorship date unavailable"
 
 
 def local_roles(record):
@@ -68,6 +69,9 @@ def bill_line(record):
         f"- **{head} — {title}**" + (" — NEW CHANGE" if record.get("changed_this_scan") else "") + "\n"
         f"  - Introduced: {day(record.get('introduced')) if record.get('introduced') else 'Unavailable'} · Status: {clean(record.get('status') or 'Status unavailable')}\n"
         f"  - Council member(s): {local_roles(record)}\n"
+        + (f"  - Official passage: {day(record['passed'])}\n" if record.get("passed") else "")
+        + (f"  - Official enactment: {day(record['enacted'])}\n" if record.get("enacted") else "")
+        + 
         f"  - Next confirmed agenda item: {scheduled}"
     )
 
@@ -133,7 +137,7 @@ def render(report):
             number = clean(entry.get("number") or "Bill")
             url = entry.get("url")
             link = f"[{number}]({url})" if isinstance(url, str) and url.startswith("https://") else number
-            lines.append(f"- **NEW · Detected {eastern_date(entry.get('detected_at_utc') or stamp)}** — {link}: {clean(entry.get('description'))}")
+            lines.append(f"- **NEW CHANGE** — {link}: {clean(entry.get('description'))} · {official_change_date(entry)}")
             if entry.get("sponsors"):
                 lines.append("  - " + "; ".join(sponsor_dates(s) for s in entry["sponsors"]))
         if change.get("total", 0) > 20:
@@ -144,9 +148,9 @@ def render(report):
         lines.append("_The first comparison will be available after the next successful scan._")
     history = report.get("change_history") or []
     if history:
-        lines.extend(["", "## Recent change history (last 30 days)", ""])
+        lines.extend(["", "## Recent change history (last 30 days of comparisons)", ""])
         for entry in reversed(history[-30:]):
-            lines.append(f"- **Detected {eastern_date(entry.get('detected_at_utc'))}** — {clean(entry.get('number'))}: {clean(entry.get('description'))}")
+            lines.append(f"- {clean(entry.get('number'))}: {clean(entry.get('description'))} · {official_change_date(entry)}")
         if len(history) > 30:
             lines.append("_More entries in the full JSON report._")
     lines.extend(["", "## Upcoming agenda actions", ""])
