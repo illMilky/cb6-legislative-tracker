@@ -45,7 +45,7 @@ def official_change_date(entry):
 
 def sponsor_dates(s):
     label = clean(s.get("member")) + " (District " + clean(s.get("district")) + ", " + clean(s.get("role")) + ")"
-    return label + "; official sponsorship date unavailable"
+    return label + ("; sponsored " + day(s["official_sponsorship_date"]) if s.get("official_sponsorship_date") else "")
 
 
 def local_roles(record):
@@ -110,10 +110,30 @@ def render(report):
     ]
 
     active_by_number = {x.get("number"): x for x in active}
-    scheduled = [x for x in active if x.get("next_action")]
-    scheduled.sort(key=lambda x: x["next_action"].get("date") or "")
-    unscheduled = [x for x in active if not x.get("next_action")]
-    unscheduled.sort(key=lambda x: x.get("introduced") or "", reverse=True)
+    active_by_number.update({x.get("number"): x for x in recent if x.get("number") not in active_by_number})
+    # Group only identical bill/date combinations; keep distinct meeting records.
+    groups = {}
+    for a in upcoming:
+        key = (str(a.get("date") or "")[:10], a.get("bill"))
+        group = groups.setdefault(key, [])
+        if a not in group:
+            group.append(a)
+    ordered = sorted(groups.items(), key=lambda pair: (pair[0][0], str(pair[0][1])))
+    scheduled_numbers = {key[1] for key in groups}
+    # The collector currently caps its upcoming array; recover any additional
+    # active bill actions already present in the same source report.
+    for rec in active:
+        for a in rec.get("upcoming_actions") or []:
+            key = (str(a.get("date") or "")[:10], rec.get("number"))
+            group = groups.setdefault(key, [])
+            if not any(all(x.get(k) == a.get(k) for k in a) for x in group):
+                group.append({"bill": rec.get("number"), "title": rec.get("title"),
+                              "bill_url": rec.get("url"), **a})
+    ordered = sorted(groups.items(), key=lambda pair: (pair[0][0], str(pair[0][1])))
+    scheduled_numbers = {key[1] for key in groups}
+    recent_numbers = {x.get("number") for x in recent}
+    unscheduled = sorted([x for x in active if x.get("number") not in scheduled_numbers | recent_numbers],
+                         key=lambda x: x.get("introduced") or "", reverse=True)
 
     lines = [
         "# Forest Hills / Rego Park — Legislative Monitor",
@@ -126,13 +146,13 @@ def render(report):
         "",
         *([", ".join(change_counts), ""] if change_counts else []),
         "",
-        f"**Active:** {report['active_count']} · **New this week:** {report['new_this_week_count']} · **Upcoming agenda actions:** {report.get('upcoming_actions_count', 0)}",
+        f"**Active:** {report['active_count']} · **New this week:** {report['new_this_week_count']} · **Scheduled bills:** {len(scheduled_numbers)} · **Agenda actions:** {report.get('upcoming_actions_count', 0)}",
         "",
         "> Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.",
         "",
     ]
-    lines.extend(["## Changes since previous scan", ""])
     if state == "changed":
+        lines.extend(["## Changes since previous scan", ""])
         for entry in change.get("details", [])[:20]:
             number = clean(entry.get("number") or "Bill")
             url = entry.get("url")
@@ -142,10 +162,53 @@ def render(report):
                 lines.append("  - " + "; ".join(sponsor_dates(s) for s in entry["sponsors"]))
         if change.get("total", 0) > 20:
             lines.append(f"_Showing 20 of {change.get('total')} changes._")
-    elif state == "no_changes":
-        lines.append("_No substantive bill, sponsor, status or future agenda changes since the prior successful scan._")
-    else:
-        lines.append("_The first comparison will be available after the next successful scan._")
+    lines.extend(["", "## Upcoming agenda actions", ""])
+    current_date = None
+    for (date, number), meetings in ordered:
+        if date != current_date:
+            lines.extend([f"### {day(date) if date else 'Date unavailable'}", ""])
+            current_date = date
+        a = meetings[0]
+        matched = active_by_number.get(number) or {}
+        record = dict(matched)
+        record.update({"number": number, "title": a.get("title") or matched.get("title"),
+                       "url": a.get("bill_url") or matched.get("url"),
+                       "introduced": a.get("introduced") or matched.get("introduced"),
+                       "sponsors": a.get("sponsors") or matched.get("sponsors") or [],
+                       "changed_this_scan": any(x.get("changed_this_scan") for x in meetings) or matched.get("changed_this_scan")})
+        # Reuse the existing bill formatting, excluding the single next-action line.
+        lines.append(bill_line(record).rsplit("\n", 1)[0])
+        for meeting in meetings:
+            event = clean(meeting.get("event") or "Council event")
+            url = meeting.get("event_url")
+            time = meeting.get("event_time") or meeting.get("meeting_time") or meeting.get("EventTime")
+            label = f"[{event}]({url})" if isinstance(url, str) and url.startswith("https://") else event
+            lines.append("  - Meeting: " + label + (" · " + clean(time) if time else ""))
+        lines.append("")
+    if not ordered:
+        lines.append("_No future bill-linked agenda actions are recorded in the latest scan._")
+    if report.get("upcoming_actions_count", 0) > sum(len(x) for x in groups.values()):
+        lines.append("_Some agenda actions are not present in the source report; see the raw data._")
+    lines.extend(["", "## New or newly sponsored this week", ""])
+    for rec in recent[:30]:
+        if rec.get("number") in scheduled_numbers:
+            number = clean(rec.get("number"))
+            url = rec.get("url")
+            link = f"[{number}]({url})" if isinstance(url, str) and url.startswith("https://") else number
+            lines.append(f"- **{link}** — Introduced: {day(rec.get('introduced'))} · See Upcoming agenda actions" + (" · NEW CHANGE" if rec.get("changed_this_scan") else ""))
+        else:
+            lines.append(bill_line(rec))
+        lines.append("")
+    if not recent:
+        lines.append("_No new bills or newly detected sponsorship changes in the latest scan._")
+    if len(recent) > 30:
+        lines.append(f"\n_Only 30 of {len(recent)} recent items are shown here._")
+    lines.extend(["", "## Other active bills — most recently introduced", ""])
+    for rec in unscheduled[:30]:
+        lines.append(bill_line(rec))
+        lines.append("")
+    if not unscheduled:
+        lines.append("_No other active bills._")
     history = report.get("change_history") or []
     if history:
         lines.extend(["", "## Recent change history (last 30 days of comparisons)", ""])
@@ -153,64 +216,15 @@ def render(report):
             lines.append(f"- {clean(entry.get('number'))}: {clean(entry.get('description'))} · {official_change_date(entry)}")
         if len(history) > 30:
             lines.append("_More entries in the full JSON report._")
-    lines.extend(["", "## Upcoming agenda actions", ""])
-
-    for a in upcoming[:25]:
-        title = clean(a.get("title") or "")
-        number = clean(a.get("bill") or "")
-        bill_link = a.get("bill_url")
-        meeting_link = a.get("event_url")
-        label = f"{day(a.get('date'))} · {clean(a.get('event') or 'Council event')}"
-        bill_label = f"[{number}]({bill_link})" if isinstance(bill_link, str) and bill_link.startswith("https://") else number
-        meeting_label = f" · [View meeting]({meeting_link})" if isinstance(meeting_link, str) and meeting_link.startswith("https://") else ""
-        lines.append(f"- **{label}** — {bill_label} — {title}{meeting_label}" + (" — NEW CHANGE" if a.get("changed_this_scan") else ""))
-        matched = active_by_number.get(a.get("bill"))
-        people = a.get("sponsors") or (matched.get("sponsors") if matched else [])
-        if people:
-            names = "; ".join(
-                sponsor_dates(s)
-                for s in people
-            )
-            lines.append(f"  - **Local elected official(s):** {names}")
-            introduced = a.get("introduced") or (matched or {}).get("introduced")
-            if introduced:
-                lines.append(f"  - Introduced: {day(introduced)}")
-        else:
-            lines.append("  - **Local elected official(s):** See official bill record; local sponsor not found in active list")
-        lines.append("")
-    if not upcoming:
-        lines.append("_No future bill-linked agenda actions are recorded in the latest scan._")
-    if len(upcoming) > 25:
-        lines.append(f"\n_Only 25 of {len(upcoming)} upcoming items are shown here._")
-    lines.extend(["", "## New or newly sponsored this week", ""])
-    for rec in recent[:30]:
-        lines.append(bill_line(rec))
-        lines.append("")
-    if not recent:
-        lines.append("_No new bills or newly detected sponsorship changes in the latest scan._")
-    if len(recent) > 30:
-        lines.append(f"\n_Only 30 of {len(recent)} recent items are shown here._")
-    lines.extend(["", "## Active bills with a next scheduled agenda item", ""])
-    for rec in scheduled[:25]:
-        lines.append(bill_line(rec))
-        lines.append("")
-    if not scheduled:
-        lines.append("_No confirmed future agenda items are linked to active bills._")
-    lines.extend(["", "## Other active bills — most recently introduced", ""])
-    for rec in unscheduled[:30]:
-        lines.append(bill_line(rec))
-        lines.append("")
-    if not unscheduled:
-        lines.append("_No other active bills._")
     lines.extend([
         "",
-        f"_Showing {min(25,len(scheduled))} active bills with scheduled agenda items and {min(30,len(unscheduled))} other active bills out of {len(active)} active total._",
+        f"_Showing {len(scheduled_numbers)} scheduled bills and {min(30,len(unscheduled))} other active bills; {len(active)} active total._",
         "",
         "**[View full machine-readable report](output/daily_report.json)**",
         "",
         "**[Manually run an update](https://github.com/illMilky/cb6-legislative-tracker/actions/workflows/update.yml)**",
         "",
-        "Data: NYC Council Legistar API. Information is matched to a neighborhood-level current Council roster; the historical roster is separate. Only confirmed source-linked agenda dates appear.",
+        "Data: NYC Council Legistar API. Information is matched to a neighborhood-level current Council roster; the historical roster is separate. Only confirmed source-linked agenda dates appear. Exact sponsorship dates are omitted when unavailable; record modification dates are not sponsorship dates.",
         "",
     ])
     return "\n".join(lines)
