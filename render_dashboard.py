@@ -24,12 +24,35 @@ def day(value):
         return "Date unavailable"
 
 
+def eastern_date(value):
+    if not value:
+        return "Unavailable"
+    try:
+        d = dt.datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=dt.timezone.utc)
+        return d.astimezone(ZoneInfo("America/New_York")).strftime("%b %d, %Y")
+    except (ValueError, TypeError):
+        return "Unavailable"
+
+
+def sponsor_dates(s):
+    label = clean(s.get("member")) + " (District " + clean(s.get("district")) + ", " + clean(s.get("role")) + ")"
+    observed = s.get("first_seen_at_utc")
+    if observed:
+        label += "; " + ("present by " if s.get("first_seen_is_baseline") else "first detected ") + eastern_date(observed)
+    modified = s.get("sponsor_record_modified_utc")
+    if modified:
+        label += "; sponsor record updated " + eastern_date(modified)
+    return label + "; exact sponsorship date not provided by API"
+
+
 def local_roles(record):
     sponsors = record.get("sponsors") or []
     if not sponsors:
         return "Sponsorship unavailable"
     return "; ".join(
-        clean(s.get("member")) + " (" + clean(s.get("role") or "Role unverified") + ")"
+        sponsor_dates(s)
         for s in sponsors
     )
 
@@ -42,8 +65,9 @@ def bill_line(record):
     next_action = record.get("next_action")
     scheduled = day(next_action.get("date")) + " — " + clean(next_action.get("event")) if next_action else "Not scheduled"
     return (
-        f"- **{head} — {title}**\n"
-        f"  - {local_roles(record)} · {clean(record.get('status') or 'Status unavailable')}\n"
+        f"- **{head} — {title}**" + (" — NEW CHANGE" if record.get("changed_this_scan") else "") + "\n"
+        f"  - Introduced: {day(record.get('introduced')) if record.get('introduced') else 'Unavailable'} · Status: {clean(record.get('status') or 'Status unavailable')}\n"
+        f"  - Council member(s): {local_roles(record)}\n"
         f"  - Next confirmed agenda item: {scheduled}"
     )
 
@@ -109,13 +133,22 @@ def render(report):
             number = clean(entry.get("number") or "Bill")
             url = entry.get("url")
             link = f"[{number}]({url})" if isinstance(url, str) and url.startswith("https://") else number
-            lines.append(f"- {link}: {clean(entry.get('description'))}")
+            lines.append(f"- **NEW · Detected {eastern_date(entry.get('detected_at_utc') or stamp)}** — {link}: {clean(entry.get('description'))}")
+            if entry.get("sponsors"):
+                lines.append("  - " + "; ".join(sponsor_dates(s) for s in entry["sponsors"]))
         if change.get("total", 0) > 20:
             lines.append(f"_Showing 20 of {change.get('total')} changes._")
     elif state == "no_changes":
         lines.append("_No substantive bill, sponsor, status or future agenda changes since the prior successful scan._")
     else:
         lines.append("_The first comparison will be available after the next successful scan._")
+    history = report.get("change_history") or []
+    if history:
+        lines.extend(["", "## Recent change history (last 30 days)", ""])
+        for entry in reversed(history[-30:]):
+            lines.append(f"- **Detected {eastern_date(entry.get('detected_at_utc'))}** — {clean(entry.get('number'))}: {clean(entry.get('description'))}")
+        if len(history) > 30:
+            lines.append("_More entries in the full JSON report._")
     lines.extend(["", "## Upcoming agenda actions", ""])
 
     for a in upcoming[:25]:
@@ -126,15 +159,18 @@ def render(report):
         label = f"{day(a.get('date'))} · {clean(a.get('event') or 'Council event')}"
         bill_label = f"[{number}]({bill_link})" if isinstance(bill_link, str) and bill_link.startswith("https://") else number
         meeting_label = f" · [View meeting]({meeting_link})" if isinstance(meeting_link, str) and meeting_link.startswith("https://") else ""
-        lines.append(f"- **{label}** — {bill_label} — {title}{meeting_label}")
+        lines.append(f"- **{label}** — {bill_label} — {title}{meeting_label}" + (" — NEW CHANGE" if a.get("changed_this_scan") else ""))
         matched = active_by_number.get(a.get("bill"))
-        people = matched.get("sponsors") if matched else []
+        people = a.get("sponsors") or (matched.get("sponsors") if matched else [])
         if people:
             names = "; ".join(
-                clean(s.get("member")) + " (District " + clean(s.get("district")) + ", " + clean(s.get("role") or "sponsor") + ")"
+                sponsor_dates(s)
                 for s in people
             )
             lines.append(f"  - **Local elected official(s):** {names}")
+            introduced = a.get("introduced") or (matched or {}).get("introduced")
+            if introduced:
+                lines.append(f"  - Introduced: {day(introduced)}")
         else:
             lines.append("  - **Local elected official(s):** See official bill record; local sponsor not found in active list")
         lines.append("")
