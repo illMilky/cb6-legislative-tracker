@@ -26,10 +26,26 @@ jobs:
           python-version: '3.12'
       - name: Validate Python syntax
         run: python -m py_compile update.py render_dashboard.py render_weekly_calendar.py
+      - name: Install UTS validator
+        run: pip install jsonschema==4.23.0
       - name: Refresh Forest Hills / Rego Park NYC Council monitor
+        id: refresh
         env:
           NYC_LEGISTAR_TOKEN: ${{ secrets.NYC_LEGISTAR_TOKEN }}
         run: python update.py
+      - name: Export and validate UTS data
+        run: |
+          python scripts/export_uts.py
+          python scripts/validate.py integration/latest.json
+      - name: Publish failed refresh health
+        if: failure() && steps.refresh.outcome == 'failure'
+        run: |
+          python scripts/export_uts.py --failed
+          python scripts/validate.py integration/latest.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add integration/latest.json
+          if ! git diff --cached --quiet; then git commit -m 'Record failed legislative refresh'; git push; fi
       - name: Generate GitHub Mobile dashboard
         run: python render_dashboard.py
       - name: Generate printable weekly calendar
@@ -38,7 +54,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add DASHBOARD.md WEEKLY_CALENDAR.md output/daily_report.json output/live_previous_snapshot.json output/live_sponsor_cache.json
+          git add integration/latest.json DASHBOARD.md WEEKLY_CALENDAR.md output/daily_report.json output/live_previous_snapshot.json output/live_sponsor_cache.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh local NYC Council legislative monitor"
             git push
