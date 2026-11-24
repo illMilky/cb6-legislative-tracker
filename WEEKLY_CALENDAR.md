@@ -4,7 +4,7 @@
 
 **Week:** November 23 – November 29, 2026 (Monday–Sunday, Eastern Time)
 
-**Last scan:** Nov 24, 2026 at 10:24 AM ET
+**Last scan:** Nov 24, 2026 at 11:35 AM ET
 
 **Latest scan comparison:** NO CHANGES since the previous scan
 

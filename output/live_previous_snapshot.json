@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-24T15:24:30.877003+00:00",
+  "generated_at_utc": "2026-11-24T16:35:47.586074+00:00",
   "records": {
     "79674": {
       "id": 79674,
@@ -1283,7 +1283,7 @@
       "introduced": "2026-10-22T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-24T14:55:04.36",
+      "last_modified": "2026-11-24T16:20:47.21",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -1295,7 +1295,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 9,
-          "sponsor_record_modified_utc": "2026-11-24T14:47:41.357",
+          "sponsor_record_modified_utc": "2026-11-24T16:19:33.65",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -24864,7 +24864,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-09T17:02:39.53",
+      "last_modified": "2026-11-24T15:55:54.453",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -24874,8 +24874,8 @@
           ],
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
-          "sequence": 5,
-          "sponsor_record_modified_utc": "2026-11-09T14:25:49.06",
+          "sequence": 4,
+          "sponsor_record_modified_utc": "2026-11-24T15:49:51.02",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true

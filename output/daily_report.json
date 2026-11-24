@@ -2,7 +2,7 @@
   "change_history": [],
   "change_summary": {
     "state": "no_changes",
-    "previous_scan": "2026-11-24T15:08:12.451810+00:00",
+    "previous_scan": "2026-11-24T15:24:30.877003+00:00",
     "total": 0,
     "counts": {
       "newly_tracked": 0,
@@ -15,7 +15,7 @@
     "details": [],
     "details_truncated": 0
   },
-  "generated_at_utc": "2026-11-24T15:24:30.877003+00:00",
+  "generated_at_utc": "2026-11-24T16:35:47.586074+00:00",
   "source": "NYC Council Legistar API",
   "scope": "Current-year 2026 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
   "roster_as_of": "2026-11-21",
@@ -25,9 +25,9 @@
   },
   "data_health": {
     "matters_scanned": 1952,
-    "sponsor_records_refreshed": 2,
+    "sponsor_records_refreshed": 7,
     "local_sponsored_matters": 682,
-    "events_scanned": 52,
+    "events_scanned": 54,
     "upcoming_actions_linked": 23,
     "historical_roster_verified": false
   },
@@ -6561,7 +6561,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-09T17:02:39.53",
+      "last_modified": "2026-11-24T15:55:54.453",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -6571,8 +6571,8 @@
           ],
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
-          "sequence": 5,
-          "sponsor_record_modified_utc": "2026-11-09T14:25:49.06",
+          "sequence": 4,
+          "sponsor_record_modified_utc": "2026-11-24T15:49:51.02",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -21390,7 +21390,7 @@
       "introduced": "2026-10-22T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-24T14:55:04.36",
+      "last_modified": "2026-11-24T16:20:47.21",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -21402,7 +21402,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 9,
-          "sponsor_record_modified_utc": "2026-11-24T14:47:41.357",
+          "sponsor_record_modified_utc": "2026-11-24T16:19:33.65",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
