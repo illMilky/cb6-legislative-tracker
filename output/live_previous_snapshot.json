@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-23T12:45:17.661016+00:00",
+  "generated_at_utc": "2026-11-24T01:42:15.220144+00:00",
   "records": {
     "79674": {
       "id": 79674,
@@ -44,7 +44,7 @@
       "title": "Requiring large private businesses to enable their customers to connect to a human customer service agent.",
       "status": "Committee",
       "introduced": "2026-11-19T00:00:00",
-      "last_modified": "2026-11-20T18:40:51.073",
+      "last_modified": "2026-11-23T19:23:58.86",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -81,7 +81,7 @@
       "title": "Notifying local elected officials of certain stop work orders.",
       "status": "Committee",
       "introduced": "2026-11-19T00:00:00",
-      "last_modified": "2026-11-20T19:30:38.697",
+      "last_modified": "2026-11-23T21:23:11.137",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -195,7 +195,7 @@
       "title": "Opposing the practice of federal immigration authorities using parking facilities as staging locations for enforcement actions anywhere in the five boroughs and calling on private operators to refuse participation",
       "status": "Committee",
       "introduced": "2026-11-19T00:00:00",
-      "last_modified": "2026-11-20T18:48:43.117",
+      "last_modified": "2026-11-23T19:22:13.093",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -273,7 +273,7 @@
       "title": "Prohibiting the use of stationary transport refrigeration units within applicable facilities.",
       "status": "Committee",
       "introduced": "2026-11-19T00:00:00",
-      "last_modified": "2026-11-20T18:45:21.1",
+      "last_modified": "2026-11-23T19:17:32.043",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -613,7 +613,7 @@
       "title": "Requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities.",
       "status": "Committee",
       "introduced": "2026-11-12T00:00:00",
-      "last_modified": "2026-11-19T14:19:09.363",
+      "last_modified": "2026-11-23T20:23:40.473",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -988,7 +988,7 @@
       "title": "Establishing a demonstration program for the installation and maintenance of intelligent speed assistance devices.",
       "status": "Laid Over in Committee",
       "introduced": "2026-10-22T00:00:00",
-      "last_modified": "2026-11-20T22:14:31.873",
+      "last_modified": "2026-11-23T19:42:46.797",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -1014,7 +1014,7 @@
       "title": "Agency transmissions of reports and attestations of compliance with operational requirements.",
       "status": "Enacted (Mayor's Desk for Signature)",
       "introduced": "2026-10-08T00:00:00",
-      "last_modified": "2026-11-20T16:17:34.067",
+      "last_modified": "2026-11-23T12:57:36.52",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1039,7 +1039,7 @@
       "title": "Changing the dates by when certain reports are to be transmitted to council; repeal the following provisions of the New York city charter: section 17; section 20-e; and also to repeal section 14-175 of the administrative code of the city of New York.",
       "status": "Enacted (Mayor's Desk for Signature)",
       "introduced": "2026-10-08T00:00:00",
-      "last_modified": "2026-11-20T16:14:12.01",
+      "last_modified": "2026-11-23T13:02:56.71",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1114,7 +1114,7 @@
       "title": "The due dates of agency reports to the council.",
       "status": "Enacted (Mayor's Desk for Signature)",
       "introduced": "2026-10-08T00:00:00",
-      "last_modified": "2026-11-20T16:16:48.843",
+      "last_modified": "2026-11-23T12:57:05.03",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1493,7 +1493,7 @@
       "title": "Limiting the circumstances in which a person may be detained by the police department on a civil immigration detainer.",
       "status": "Laid Over in Committee",
       "introduced": "2026-09-24T00:00:00",
-      "last_modified": "2026-11-20T22:08:36.337",
+      "last_modified": "2026-11-23T19:11:50.68",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1518,7 +1518,7 @@
       "title": "Limiting communication between the department of correction and federal immigration authorities.",
       "status": "Reported from Committee",
       "introduced": "2026-09-24T00:00:00",
-      "last_modified": "2026-11-20T22:10:49.35",
+      "last_modified": "2026-11-23T19:13:27.373",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1669,7 +1669,7 @@
       "title": "Notice of tax lien applicability of certain violations issued by the department of buildings.",
       "status": "Laid Over in Committee",
       "introduced": "2026-09-24T00:00:00",
-      "last_modified": "2026-11-18T21:27:58.29",
+      "last_modified": "2026-11-23T19:00:29.217",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -1960,8 +1960,19 @@
       "title": "Price disclosures by veterinary care facilities and publication of veterinary care facility price information.",
       "status": "Committee",
       "introduced": "2026-09-24T00:00:00",
-      "last_modified": "2026-11-20T18:32:28.323",
+      "last_modified": "2026-11-23T15:48:23.657",
       "sponsors": [
+        {
+          "member": "Phil Wong",
+          "district": 30,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Phil Wong ",
+          "sponsor_id": 7900,
+          "sequence": 13,
+          "role": "Co-sponsor"
+        },
         {
           "member": "Lynn C. Schulman",
           "district": 29,
@@ -2011,7 +2022,7 @@
       "title": "Requiring covered municipalities in New York State to adopt a residential automated solar permitting platform  (S.5781/A.6270).",
       "status": "Committee",
       "introduced": "2026-09-10T00:00:00",
-      "last_modified": "2026-11-20T19:10:10.967",
+      "last_modified": "2026-11-23T20:43:46.68",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -2196,7 +2207,7 @@
       "title": "Authorizing electronic registration of dwellings with the department of housing preservation and development and electronic payment of the fee associated with such registration.",
       "status": "Enacted (Mayor's Desk for Signature)",
       "introduced": "2026-09-10T00:00:00",
-      "last_modified": "2026-11-20T16:21:07.14",
+      "last_modified": "2026-11-23T12:55:48.18",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -2319,7 +2330,7 @@
       "title": "Requiring alternative invoicing methods during invoicing disruptions.",
       "status": "Committee",
       "introduced": "2026-09-10T00:00:00",
-      "last_modified": "2026-11-18T21:02:36.843",
+      "last_modified": "2026-11-23T21:12:50.95",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -2430,7 +2441,7 @@
       "title": "Establishing budget-readiness and invoiceability standards for human services contracts.",
       "status": "Committee",
       "introduced": "2026-09-10T00:00:00",
-      "last_modified": "2026-11-17T15:42:57.053",
+      "last_modified": "2026-11-23T21:16:54.28",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -2481,7 +2492,7 @@
       "title": "Interest to be paid on late contract payments to non-profit contractors.",
       "status": "Committee",
       "introduced": "2026-09-10T00:00:00",
-      "last_modified": "2026-11-16T18:53:33.033",
+      "last_modified": "2026-11-23T21:15:00.507",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -3170,7 +3181,7 @@
       "title": "Expand authorizing language for the Commercial Property Assessed Clean Energy (\u201cC-PACE\u201d) Program (S.1335-B/A.5404-B).",
       "status": "Committee",
       "introduced": "2026-08-13T00:00:00",
-      "last_modified": "2026-11-20T19:08:28.797",
+      "last_modified": "2026-11-23T20:39:24.35",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -3298,7 +3309,7 @@
       "title": "Portable solar generation devices (S.8512-C/A.9111-C).",
       "status": "Committee",
       "introduced": "2026-08-13T00:00:00",
-      "last_modified": "2026-11-16T16:13:01.977",
+      "last_modified": "2026-11-23T20:41:00.78",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -4016,9 +4027,9 @@
       "id": 79122,
       "number": "Int 0978-2026",
       "title": "Increasing the maximum income level qualifying for exemption from rent increases granted to certain senior citizens and persons with disabilities and adjusting the income requirements related thereto.",
-      "status": "Enacted (Mayor's Desk for Signature)",
+      "status": "Enacted",
       "introduced": "2026-07-16T00:00:00",
-      "last_modified": "2026-11-09T22:33:18.583",
+      "last_modified": "2026-11-23T13:02:34.28",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -4201,8 +4212,19 @@
       "title": "Digital map of licensed animal boarding establishments and an awareness campaign about the dangers of using unlicensed boarding establishments.",
       "status": "Committee",
       "introduced": "2026-07-16T00:00:00",
-      "last_modified": "2026-07-27T19:16:13.29",
+      "last_modified": "2026-11-23T15:50:53.65",
       "sponsors": [
+        {
+          "member": "Phil Wong",
+          "district": 30,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Phil Wong ",
+          "sponsor_id": 7900,
+          "sequence": 9,
+          "role": "Co-sponsor"
+        },
         {
           "member": "Lynn C. Schulman",
           "district": 29,
@@ -4807,7 +4829,7 @@
       "title": "Discounted bike share rate for CUNY students.",
       "status": "Committee",
       "introduced": "2026-06-11T00:00:00",
-      "last_modified": "2026-11-13T18:00:49.403",
+      "last_modified": "2026-11-23T14:22:47.707",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -5129,7 +5151,7 @@
       "title": "Prohibiting the operation of horse drawn cabs and establishing a horse drawn cab industry transition plan, and to repeal multiple sections of the administrative code of the city of New York, relating to carriage horses and horse drawn cabs.",
       "status": "Enacted",
       "introduced": "2026-06-11T00:00:00",
-      "last_modified": "2026-11-20T19:56:38.433",
+      "last_modified": "2026-11-23T13:18:38.55",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -5572,9 +5594,9 @@
       "id": 79042,
       "number": "Int 0927-2026",
       "title": "Renaming one thoroughfare and public place in the Borough of Queens, Edgemere Avenue, and to amend the official map of the city of New York accordingly.",
-      "status": "Enacted (Mayor's Desk for Signature)",
+      "status": "Enacted",
       "introduced": "2026-06-11T00:00:00",
-      "last_modified": "2026-11-10T21:08:37.74",
+      "last_modified": "2026-11-23T13:02:05.783",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -6271,7 +6293,7 @@
       "title": "Requiring payment of undisputed invoice amounts under city contracts.",
       "status": "Committee",
       "introduced": "2026-05-14T00:00:00",
-      "last_modified": "2026-11-17T16:22:32.657",
+      "last_modified": "2026-11-23T19:32:01.483",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -6562,7 +6584,7 @@
       "title": "Payment of invoices during pending contract modifications on human services contracts.",
       "status": "Committee",
       "introduced": "2026-05-14T00:00:00",
-      "last_modified": "2026-11-17T15:42:47.607",
+      "last_modified": "2026-11-23T20:28:02.93",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -6745,7 +6767,7 @@
       "title": "Prohibiting surveillance pricing.",
       "status": "Enacted (Mayor's Desk for Signature)",
       "introduced": "2026-05-14T00:00:00",
-      "last_modified": "2026-11-19T14:55:04.45",
+      "last_modified": "2026-11-23T13:53:42.68",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -6899,7 +6921,7 @@
       "title": "Master plan for the redevelopment of Rikers Island for sustainability and resiliency purposes.",
       "status": "Committee",
       "introduced": "2026-04-30T00:00:00",
-      "last_modified": "2026-11-18T21:53:33.533",
+      "last_modified": "2026-11-23T20:38:05.977",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -6976,7 +6998,7 @@
       "title": "Education and outreach campaign regarding the housing choice voucher homeownership program.",
       "status": "Laid Over in Committee",
       "introduced": "2026-04-30T00:00:00",
-      "last_modified": "2026-11-18T14:33:57.503",
+      "last_modified": "2026-11-23T18:59:41.19",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -7399,7 +7421,7 @@
       "title": "Establishing a homebuyer financial assistance program and mandating a minimum number of homebuyers to be assisted annually.",
       "status": "Laid Over in Committee",
       "introduced": "2026-04-30T00:00:00",
-      "last_modified": "2026-11-18T14:33:38.31",
+      "last_modified": "2026-11-23T18:59:53.49",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -7981,7 +8003,7 @@
       "title": "Tracking the disposal of lead water service lines.",
       "status": "Committee",
       "introduced": "2026-04-16T00:00:00",
-      "last_modified": "2026-11-20T22:17:19.43",
+      "last_modified": "2026-11-23T20:35:04.707",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -8058,7 +8080,7 @@
       "title": "Establishment and maintenance of a school bus performance dashboard.",
       "status": "Laid Over in Committee",
       "introduced": "2026-04-16T00:00:00",
-      "last_modified": "2026-11-19T22:40:09.437",
+      "last_modified": "2026-11-23T16:01:52.207",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -8093,9 +8115,9 @@
       "id": 78617,
       "number": "Int 0853-2026",
       "title": "Requiring a study on how social and economic factors affect access to special education programs and services.",
-      "status": "Enacted (Mayor's Desk for Signature)",
+      "status": "Enacted",
       "introduced": "2026-04-16T00:00:00",
-      "last_modified": "2026-11-13T15:04:59.197",
+      "last_modified": "2026-11-23T13:01:43.75",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -8192,7 +8214,7 @@
       "title": "Ferry service to Willets Point.",
       "status": "Laid Over in Committee",
       "introduced": "2026-04-16T00:00:00",
-      "last_modified": "2026-11-16T13:26:21.02",
+      "last_modified": "2026-11-23T15:49:53.97",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -8453,7 +8475,7 @@
       "title": "Increasing penalties for excessive noise from speakers and motor vehicles.",
       "status": "Committee",
       "introduced": "2026-04-16T00:00:00",
-      "last_modified": "2026-11-20T19:32:30.923",
+      "last_modified": "2026-11-23T19:15:02.18",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -8701,7 +8723,7 @@
       "title": "Requiring food service establishments to permit the use of reusable cups provided by customers.",
       "status": "Committee",
       "introduced": "2026-03-26T00:00:00",
-      "last_modified": "2026-11-20T22:16:03.79",
+      "last_modified": "2026-11-23T20:31:04.15",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -9327,7 +9349,7 @@
       "title": "Remote monitoring and independent inspections of certain energy storage systems.",
       "status": "Committee",
       "introduced": "2026-03-26T00:00:00",
-      "last_modified": "2026-10-07T13:09:13.603",
+      "last_modified": "2026-11-23T17:52:42.87",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -9509,9 +9531,9 @@
       "id": 78508,
       "number": "Int 0786-2026",
       "title": "Procedures for early mail and absentee ballots for voters in department of correction custody.",
-      "status": "Enacted (Mayor's Desk for Signature)",
+      "status": "Enacted",
       "introduced": "2026-03-26T00:00:00",
-      "last_modified": "2026-11-13T15:08:25.44",
+      "last_modified": "2026-11-23T13:00:48.95",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -10649,7 +10671,7 @@
       "title": "Requiring the department of buildings to inform property owners of permit sign-off requirements.",
       "status": "Enacted (Mayor's Desk for Signature)",
       "introduced": "2026-02-24T00:00:00",
-      "last_modified": "2026-11-20T16:20:25.607",
+      "last_modified": "2026-11-23T12:52:44.48",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -11249,6 +11271,31 @@
       "upcoming_actions": [],
       "next_action": null
     },
+    "77148": {
+      "id": 77148,
+      "number": "Int 0590-2026",
+      "title": "Keeping, restraint, or possession of elephants.",
+      "status": "Committee",
+      "introduced": "2026-02-12T00:00:00",
+      "last_modified": "2026-11-23T15:49:36.75",
+      "sponsors": [
+        {
+          "member": "Phil Wong",
+          "district": 30,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Phil Wong ",
+          "sponsor_id": 7900,
+          "sequence": 13,
+          "role": "Co-sponsor"
+        }
+      ],
+      "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77148",
+      "active": true,
+      "upcoming_actions": [],
+      "next_action": null
+    },
     "77161": {
       "id": 77161,
       "number": "Res 0207-2026",
@@ -11425,7 +11472,7 @@
       "title": "Inspections for lead-based paint.",
       "status": "Committee",
       "introduced": "2026-02-12T00:00:00",
-      "last_modified": "2026-11-20T19:07:00.13",
+      "last_modified": "2026-11-23T19:28:00.32",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -12648,8 +12695,19 @@
       "title": "Creating a good food purchasing program.",
       "status": "Committee",
       "introduced": "2026-02-12T00:00:00",
-      "last_modified": "2026-11-10T18:44:35.043",
+      "last_modified": "2026-11-23T16:11:15.88",
       "sponsors": [
+        {
+          "member": "Phil Wong",
+          "district": 30,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Phil Wong ",
+          "sponsor_id": 7900,
+          "sequence": 14,
+          "role": "Co-sponsor"
+        },
         {
           "member": "Shanel Thomas-Henry",
           "district": 21,
@@ -13957,7 +14015,7 @@
       "title": "Requiring the department of homeless services to report on the placement of families with children into shelters.",
       "status": "Laid Over in Committee",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-11-09T15:26:28.503",
+      "last_modified": "2026-11-23T19:05:40.41",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -14388,7 +14446,7 @@
       "title": "Requiring the department of health and mental hygiene to provide information regarding fertility treatment, including insurance coverage of fertility treatment.",
       "status": "Enacted (Mayor's Desk for Signature)",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-11-20T16:19:39.44",
+      "last_modified": "2026-11-23T12:51:16.627",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -15754,7 +15812,7 @@
       "title": "Ensure that battery energy storage systems are sited at an appropriate distance from neighboring properties. \r\n( A.6955-A/S.7197)",
       "status": "Committee",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-10-26T17:25:34.437",
+      "last_modified": "2026-11-23T17:51:29.373",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -16116,7 +16174,7 @@
       "title": "Requiring reporting of lease-up times for housing vouchers.",
       "status": "Laid Over in Committee",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-11-10T18:33:18.26",
+      "last_modified": "2026-11-23T19:06:58.403",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -16142,7 +16200,7 @@
       "title": "Procedure for determining that a dwelling unit is habitable for the purposes of the CityFHEPS program.",
       "status": "Laid Over in Committee",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-11-10T15:02:57.227",
+      "last_modified": "2026-11-23T19:04:13.427",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -16179,7 +16237,7 @@
       "title": "CityFHEPS application response times.",
       "status": "Laid Over in Committee",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-11-10T18:35:26.173",
+      "last_modified": "2026-11-23T19:08:18.577",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -17391,7 +17449,7 @@
       "title": "Requiring the department of education to distribute information about the importance of dental care.",
       "status": "Enacted (Mayor's Desk for Signature)",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-11-20T16:09:46.787",
+      "last_modified": "2026-11-23T12:51:44.463",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -18766,7 +18824,7 @@
       "title": "Requiring the department of sanitation to accept commercial solid waste at city-owned or operated marine transfer stations and city-owned or operated rail transfer stations.",
       "status": "Laid Over in Committee",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-11-20T19:03:47.073",
+      "last_modified": "2026-11-23T20:33:39.63",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -19702,7 +19760,7 @@
       "title": "Establishing a cooperative apartment board member training program.",
       "status": "Laid Over in Committee",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-11-20T22:22:39.82",
+      "last_modified": "2026-11-23T18:59:01.72",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -19890,7 +19948,7 @@
       "title": "Creating resources for access to doulas and a doula advisory council.",
       "status": "Enacted (Mayor's Desk for Signature)",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-11-20T16:18:54.033",
+      "last_modified": "2026-11-23T12:50:31.77",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",

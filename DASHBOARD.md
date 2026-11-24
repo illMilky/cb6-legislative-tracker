@@ -2,18 +2,27 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Nov 23, 2026 at 07:45 AM EST
+**Last verified:** Nov 23, 2026 at 08:42 PM EST
 
-**NO CHANGES since previous scan**
+**CHANGED — 8 change(s) since previous scan**
+
+Newly tracked: 1, Status changes: 4, Sponsorship changes: 3
 
 
-**Active:** 566 · **New this week:** 9 · **Upcoming agenda actions:** 23
+**Active:** 567 · **New this week:** 12 · **Upcoming agenda actions:** 23
 
 > Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
 
 ## Changes since previous scan
 
-_No substantive bill, sponsor, status or future agenda changes since the prior successful scan._
+- [Int 0590-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77148): Newly matched bill or resolution
+- [Int 0533-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78060): Local sponsor or sponsor role changed
+- [Int 0786-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78508): Status: Enacted (Mayor's Desk for Signature) → Enacted
+- [Int 0853-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78617): Status: Enacted (Mayor's Desk for Signature) → Enacted
+- [Int 0927-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79042): Status: Enacted (Mayor's Desk for Signature) → Enacted
+- [Int 0978-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79122): Status: Enacted (Mayor's Desk for Signature) → Enacted
+- [Int 0968-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79176): Local sponsor or sponsor role changed
+- [Int 1098-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79528): Local sponsor or sponsor role changed
 
 ## Upcoming agenda actions
 
@@ -66,7 +75,7 @@ _No substantive bill, sponsor, status or future agenda changes since the prior s
   - **Local elected official(s):** Shanel Thomas-Henry (District 21, Co-sponsor)
 
 - **Dec 10, 2026 · Committee on Consumer and Worker Protection** — [Int 1098-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79528) — Price disclosures by veterinary care facilities and publication of veterinary care facility price information. · [View meeting](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-  - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
+  - **Local elected official(s):** Phil Wong (District 30, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
 
 - **Dec 10, 2026 · Committee on Consumer and Worker Protection** — [Int 1009-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79252) — Licensing of businesses that engage individuals to sell tickets in public spaces. · [View meeting](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
   - **Local elected official(s):** Lynn C. Schulman (District 29, Co-sponsor)
@@ -125,6 +134,18 @@ _No substantive bill, sponsor, status or future agenda changes since the prior s
   - Lynn C. Schulman (Co-sponsor) · Committee
   - Next confirmed agenda item: Not scheduled
 
+- **[Int 1098-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79528) — Price disclosures by veterinary care facilities and publication of veterinary care facility price information.**
+  - Phil Wong (Co-sponsor); Lynn C. Schulman (Co-sponsor); Shanel Thomas-Henry (Co-sponsor) · Committee
+  - Next confirmed agenda item: Dec 10, 2026 — Committee on Consumer and Worker Protection
+
+- **[Int 0968-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79176) — Digital map of licensed animal boarding establishments and an awareness campaign about the dangers of using unlicensed boarding establishments.**
+  - Phil Wong (Co-sponsor); Lynn C. Schulman (Co-sponsor) · Committee
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 0533-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78060) — Creating a good food purchasing program.**
+  - Phil Wong (Co-sponsor); Shanel Thomas-Henry (Co-sponsor) · Committee
+  - Next confirmed agenda item: Not scheduled
+
 
 ## Active bills with a next scheduled agenda item
 
@@ -169,7 +190,7 @@ _No substantive bill, sponsor, status or future agenda changes since the prior s
   - Next confirmed agenda item: Dec 10, 2026 — Committee on Consumer and Worker Protection
 
 - **[Int 1098-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79528) — Price disclosures by veterinary care facilities and publication of veterinary care facility price information.**
-  - Lynn C. Schulman (Co-sponsor); Shanel Thomas-Henry (Co-sponsor) · Committee
+  - Phil Wong (Co-sponsor); Lynn C. Schulman (Co-sponsor); Shanel Thomas-Henry (Co-sponsor) · Committee
   - Next confirmed agenda item: Dec 10, 2026 — Committee on Consumer and Worker Protection
 
 - **[Int 1121-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79315) — A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.**
@@ -316,7 +337,7 @@ _No substantive bill, sponsor, status or future agenda changes since the prior s
   - Next confirmed agenda item: Not scheduled
 
 
-_Showing 16 active bills with scheduled agenda items and 30 other active bills out of 566 active total._
+_Showing 16 active bills with scheduled agenda items and 30 other active bills out of 567 active total._
 
 **[View full machine-readable report](output/daily_report.json)**
 
