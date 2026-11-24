@@ -4,9 +4,9 @@
 
 **Week:** November 23 – November 29, 2026 (Monday–Sunday, Eastern Time)
 
-**Last scan:** Nov 24, 2026 at 10:02 AM ET
+**Last scan:** Nov 24, 2026 at 10:08 AM ET
 
-**Latest scan comparison:** CHANGED — 1 legislative update(s) since the previous scan
+**Latest scan comparison:** NO CHANGES since the previous scan
 
 **Officially scheduled agenda matches this week:** 2
 
