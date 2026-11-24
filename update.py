@@ -1,6 +1,7 @@
 """Daily Forest Hills / Rego Park NYC Council legislative monitor."""
 import concurrent.futures, datetime as dt, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
+from zoneinfo import ZoneInfo
 ROOT="https://webapi.legistar.com/v1/nyc"; OUT=Path("output"); OUT.mkdir(exist_ok=True)
 CACHE=OUT/"live_sponsor_cache.json"; SNAP=OUT/"live_previous_snapshot.json"; REPORT=OUT/"daily_report.json"
 ROSTER=json.loads(Path("config/cb6_council_roster.json").read_text())
@@ -41,7 +42,7 @@ def future_agenda(record, today):
             for a in record.get("upcoming_actions", [])
             if str(a.get("date") or "")[:10] >= today.isoformat()}
 
-def change_summary(current, previous, today, prior_stamp):
+def change_summary(current, previous, today, prior_stamp, stamp):
     # Compare substantive changes only: not scan times, links or metadata.
     if not prior_stamp:
         return {"state": "baseline", "previous_scan": None, "counts": {}, "details": []}
@@ -52,7 +53,7 @@ def change_summary(current, previous, today, prior_stamp):
         counts[kind] += 1
         details.append({"type": kind, "number": record.get("number"),
                         "title": record.get("title"), "url": record.get("url"),
-                        "description": description})
+                        "description": description, "detected_at_utc": stamp, "introduced": record.get("introduced"), "sponsors": record.get("sponsors", []), "record_modified_utc": record.get("last_modified")})
     for mid in sorted(set(current) - set(previous)):
         add("newly_tracked", current[mid], "Newly matched bill or resolution")
     for mid in sorted(set(previous) - set(current)):
@@ -63,7 +64,10 @@ def change_summary(current, previous, today, prior_stamp):
             add("status_changed", latest,
                 "Status: {} → {}".format(older.get("status") or "Unknown", latest.get("status") or "Unknown"))
         if sponsor_signature(latest) != sponsor_signature(older):
-            add("sponsorship_changed", latest, "Local sponsor or sponsor role changed")
+            before = {(s.get("member"), s.get("role")) for s in older.get("sponsors", [])}
+            after = {(s.get("member"), s.get("role")) for s in latest.get("sponsors", [])}
+            description = "; ".join(["Added: {} ({})".format(*x) for x in sorted(after-before)] + ["Removed: {} ({})".format(*x) for x in sorted(before-after)])
+            add("sponsorship_changed", latest, description or "Local sponsor or role changed")
         new_actions, old_actions = future_agenda(latest, today), future_agenda(older, today)
         for date, event, _ in sorted(new_actions - old_actions):
             add("agenda_added", latest, "Agenda added: {} · {}".format(date, event))
@@ -71,19 +75,19 @@ def change_summary(current, previous, today, prior_stamp):
             add("agenda_removed", latest, "Future agenda item removed: {} · {}".format(date, event))
     total = sum(counts.values())
     return {"state": "changed" if total else "no_changes", "previous_scan": prior_stamp,
-            "total": total, "counts": counts, "details": details[:40],
-            "details_truncated": max(0, total - 40)}
+            "total": total, "counts": counts, "details": details,
+            "details_truncated": 0}
 
 def main():
     token=os.environ.get("NYC_LEGISTAR_TOKEN")
     if not token: raise RuntimeError("NYC_LEGISTAR_TOKEN secret is missing")
-    now=dt.datetime.now(dt.timezone.utc); today=now.date(); start=f"{today.year}-01-01"; end=f"{today.year+1}-01-01"
+    now=dt.datetime.now(dt.timezone.utc); today=now.astimezone(ZoneInfo('America/New_York')).date(); start=f"{today.year}-01-01"; end=f"{today.year+1}-01-01"
     aliases={norm(a):m for m in ROSTER["members"] for a in m["aliases"]}
     matters=paged("Matters",token,{"$filter":f"MatterIntroDate ge datetime'{start}' and MatterIntroDate lt datetime'{end}'","$orderby":"MatterIntroDate desc"})
     matters=[m for m in matters if m.get("MatterId") is not None and str(m.get("MatterFile") or "").startswith(("Int ","Res "))]
     if not matters: raise RuntimeError("No current-year Int/Res returned; preserving prior report")
     cache=json.loads(CACHE.read_text()).get("records",{}) if CACHE.exists() else {}
-    refresh=[m for m in matters if str(m["MatterId"]) not in cache or cache[str(m["MatterId"])].get("last_modified")!=m.get("MatterLastModifiedUtc")]
+    refresh=[m for m in matters if cache.get(str(m["MatterId"]),{}).get("date_schema") != 1 or cache[str(m["MatterId"])].get("last_modified")!=m.get("MatterLastModifiedUtc")]
     def sponsors(m):
         rows=api(f"Matters/{m['MatterId']}/Sponsors",token); found=[]; seen=set()
         first_all=min([s.get("MatterSponsorSequence") for s in rows if isinstance(s.get("MatterSponsorSequence"),(int,float))],default=None)
@@ -92,9 +96,9 @@ def main():
             if not member: continue
             key=(member["district"],s.get("MatterSponsorNameId"),s.get("MatterSponsorSequence"))
             if key in seen: continue
-            seen.add(key); found.append({"member":member["name"],"district":member["district"],"neighborhoods":member.get("neighborhoods",[]),"api_name":s.get("MatterSponsorName"),"sponsor_id":s.get("MatterSponsorNameId"),"sequence":s.get("MatterSponsorSequence")})
+            seen.add(key); found.append({"member":member["name"],"district":member["district"],"neighborhoods":member.get("neighborhoods",[]),"api_name":s.get("MatterSponsorName"),"sponsor_id":s.get("MatterSponsorNameId"),"sequence":s.get("MatterSponsorSequence"),"sponsor_record_modified_utc":s.get("MatterSponsorLastModifiedUtc")})
         for x in found: x["role"]="Prime sponsor" if first_all is not None and x["sequence"]==first_all else "Co-sponsor"
-        return str(m["MatterId"]),{"last_modified":m.get("MatterLastModifiedUtc"),"sponsors":found}
+        return str(m["MatterId"]),{"last_modified":m.get("MatterLastModifiedUtc"),"sponsors":found,"date_schema":1}
     if refresh:
         with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
             for mid,val in pool.map(sponsors,refresh): cache[mid]=val
@@ -102,7 +106,7 @@ def main():
     for m in matters:
         mid=str(m["MatterId"]); matched=cache.get(mid,{}).get("sponsors",[])
         if not matched: continue
-        current[mid]={"id":m["MatterId"],"number":m.get("MatterFile"),"title":m.get("MatterName"),"status":m.get("MatterStatusName"),"introduced":m.get("MatterIntroDate"),"last_modified":m.get("MatterLastModifiedUtc"),"sponsors":matched,"url":bill_url(m),"active":active(m.get("MatterStatusName"))}
+        current[mid]={"id":m["MatterId"],"number":m.get("MatterFile"),"title":m.get("MatterName"),"status":m.get("MatterStatusName"),"introduced":m.get("MatterIntroDate"),"passed":m.get("MatterPassedDate"),"enacted":m.get("MatterEnactmentDate"),"last_modified":m.get("MatterLastModifiedUtc"),"sponsors":matched,"url":bill_url(m),"active":active(m.get("MatterStatusName"))}
     if not current:
         raise RuntimeError("No local sponsored matters matched the configured roster; preserving prior report")
     # Link confirmed future Council events to their agenda matter IDs.
@@ -121,16 +125,32 @@ def main():
         r["next_action"]=r["upcoming_actions"][0] if r["upcoming_actions"] else None
     previous=json.loads(SNAP.read_text()).get("records",{}) if SNAP.exists() else {}
     prior_stamp=json.loads(SNAP.read_text()).get("generated_at_utc") if SNAP.exists() else None
-    changes=change_summary(current,previous,today,prior_stamp)
+    stamp=now.isoformat()
+    for mid, record in current.items():
+        older=previous.get(mid,{})
+        old_sponsors={(s.get("district"),s.get("role")):s for s in older.get("sponsors",[])}
+        record["first_seen_at_utc"]=older.get("first_seen_at_utc") or (prior_stamp if mid in previous else stamp)
+        record["first_seen_is_baseline"]=older.get("first_seen_is_baseline",mid in previous or not prior_stamp)
+        for s in record["sponsors"]:
+            old=old_sponsors.get((s.get("district"),s.get("role")))
+            s["first_seen_at_utc"]=(old.get("first_seen_at_utc") or prior_stamp) if old else stamp
+            s["first_seen_is_baseline"]=old.get("first_seen_is_baseline",True) if old else not bool(prior_stamp)
+    changes=change_summary(current,previous,today,prior_stamp,stamp)
+    previous_report=json.loads(REPORT.read_text()) if REPORT.exists() else {}
+    history=(previous_report.get("change_history") or []) + changes.get("details",[])
+    history=[x for x in history if str(x.get("detected_at_utc") or "")[:10] >= (today-dt.timedelta(days=30)).isoformat()]
+    changed_numbers={x.get("number") for x in changes.get("details",[])}
+    for record in current.values():
+        record["changed_this_scan"]=record.get("number") in changed_numbers
     week=(today-dt.timedelta(days=7)).isoformat()
-    sponsor_changed={mid for mid in set(current)&set(previous) if current[mid].get("sponsors")!=previous[mid].get("sponsors")}
-    new=[r for mid,r in current.items() if str(r.get("introduced") or "")[:10]>=week or mid in sponsor_changed]
+    sponsor_changed={mid for mid in set(current)&set(previous) if sponsor_signature(current[mid])!=sponsor_signature(previous[mid])}
+    new=[r for mid,r in current.items() if str(r.get("introduced") or "")[:10]>=week or mid in sponsor_changed or any(not s.get("first_seen_is_baseline",True) and str(s.get("first_seen_at_utc") or "")[:10]>=week for s in r.get("sponsors",[]))]
     active_rows=[r for r in current.values() if r["active"]]
     active_rows.sort(key=lambda r:(r["next_action"] is None,(r["next_action"] or {}).get("date") or "9999",r.get("introduced") or ""))
     new.sort(key=lambda r:r.get("introduced") or "",reverse=True)
-    upcoming=sorted([{"bill":r["number"],"title":r["title"],"bill_url":r["url"],**a} for r in current.values() for a in r["upcoming_actions"]],key=lambda x:x.get("date") or "")
+    upcoming=sorted([{"bill":r["number"],"title":r["title"],"bill_url":r["url"],"sponsors":r["sponsors"],"introduced":r["introduced"],"changed_this_scan":r["changed_this_scan"],**a} for r in current.values() for a in r["upcoming_actions"]],key=lambda x:x.get("date") or "")
     stamp=now.isoformat()
-    report={"change_summary":changes,"generated_at_utc":stamp,"source":"NYC Council Legistar API","scope":f"Current-year {today.year} Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.","roster_as_of":ROSTER.get("as_of"),"source_links":{"api":"https://council.nyc.gov/legislation/api/","legislation":"https://legistar.council.nyc.gov/"},"data_health":{"matters_scanned":len(matters),"sponsor_records_refreshed":len(refresh),"local_sponsored_matters":len(current),"events_scanned":len(events),"upcoming_actions_linked":len(upcoming),"historical_roster_verified":False},"active_count":len(active_rows),"new_this_week_count":len(new),"upcoming_actions_count":len(upcoming),"active":active_rows,"new_this_week":new,"upcoming_actions":upcoming[:100]}
+    report={"change_history":history,"change_summary":changes,"generated_at_utc":stamp,"source":"NYC Council Legistar API","scope":f"Current-year {today.year} Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.","roster_as_of":ROSTER.get("as_of"),"source_links":{"api":"https://council.nyc.gov/legislation/api/","legislation":"https://legistar.council.nyc.gov/"},"data_health":{"matters_scanned":len(matters),"sponsor_records_refreshed":len(refresh),"local_sponsored_matters":len(current),"events_scanned":len(events),"upcoming_actions_linked":len(upcoming),"historical_roster_verified":False},"active_count":len(active_rows),"new_this_week_count":len(new),"upcoming_actions_count":len(upcoming),"active":active_rows,"new_this_week":new,"upcoming_actions":upcoming[:100]}
     REPORT.write_text(json.dumps(report,indent=2)+"\n"); SNAP.write_text(json.dumps({"generated_at_utc":stamp,"records":current},indent=2)+"\n"); CACHE.write_text(json.dumps({"generated_at_utc":stamp,"records":cache},indent=2)+"\n")
     print("FOREST HILLS / REGO PARK // NYC COUNCIL MONITOR")
     print(f"Matters scanned: {len(matters)} | Sponsor records refreshed: {len(refresh)}")
