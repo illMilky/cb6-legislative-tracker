@@ -2,7 +2,7 @@
   "change_history": [],
   "change_summary": {
     "state": "no_changes",
-    "previous_scan": "2026-11-24T15:02:40.017018+00:00",
+    "previous_scan": "2026-11-24T15:08:12.451810+00:00",
     "total": 0,
     "counts": {
       "newly_tracked": 0,
@@ -15,7 +15,7 @@
     "details": [],
     "details_truncated": 0
   },
-  "generated_at_utc": "2026-11-24T15:08:12.451810+00:00",
+  "generated_at_utc": "2026-11-24T15:24:30.877003+00:00",
   "source": "NYC Council Legistar API",
   "scope": "Current-year 2026 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
   "roster_as_of": "2026-11-21",
@@ -25,7 +25,7 @@
   },
   "data_health": {
     "matters_scanned": 1952,
-    "sponsor_records_refreshed": 1952,
+    "sponsor_records_refreshed": 2,
     "local_sponsored_matters": 682,
     "events_scanned": 52,
     "upcoming_actions_linked": 23,
@@ -19802,7 +19802,7 @@
       "introduced": "2026-09-10T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-09-17T15:52:45.88",
+      "last_modified": "2026-11-24T15:09:08.8",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -19813,7 +19813,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 2,
-          "sponsor_record_modified_utc": "2026-09-11T14:12:20.317",
+          "sponsor_record_modified_utc": "2026-11-24T15:08:29.61",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true

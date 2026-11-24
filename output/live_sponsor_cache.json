@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-24T15:08:12.451810+00:00",
+  "generated_at_utc": "2026-11-24T15:24:30.877003+00:00",
   "records": {
     "76096": {
       "last_modified": "2026-11-20T16:07:32.533",
@@ -688,7 +688,7 @@
       "date_schema": 1
     },
     "79699": {
-      "last_modified": "2026-11-24T14:39:31.903",
+      "last_modified": "2026-11-24T15:22:27.547",
       "sponsors": [],
       "date_schema": 1
     },
@@ -3292,7 +3292,7 @@
       "date_schema": 1
     },
     "79365": {
-      "last_modified": "2026-09-17T15:52:45.88",
+      "last_modified": "2026-11-24T15:09:08.8",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -3303,7 +3303,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 2,
-          "sponsor_record_modified_utc": "2026-09-11T14:12:20.317",
+          "sponsor_record_modified_utc": "2026-11-24T15:08:29.61",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
