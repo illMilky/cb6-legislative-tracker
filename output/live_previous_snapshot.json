@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-24T01:42:15.220144+00:00",
+  "generated_at_utc": "2026-11-24T15:02:40.017018+00:00",
   "records": {
     "79674": {
       "id": 79674,
@@ -44,7 +44,7 @@
       "title": "Requiring large private businesses to enable their customers to connect to a human customer service agent.",
       "status": "Committee",
       "introduced": "2026-11-19T00:00:00",
-      "last_modified": "2026-11-23T19:23:58.86",
+      "last_modified": "2026-11-24T15:00:40.6",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -988,7 +988,7 @@
       "title": "Establishing a demonstration program for the installation and maintenance of intelligent speed assistance devices.",
       "status": "Laid Over in Committee",
       "introduced": "2026-10-22T00:00:00",
-      "last_modified": "2026-11-23T19:42:46.797",
+      "last_modified": "2026-11-24T14:55:04.36",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -1200,7 +1200,7 @@
       "title": "A program to support youth in entering education or obtaining employment after release from the custody of the administration for children\u2019s services or criminal incarceration.",
       "status": "Committee",
       "introduced": "2026-10-08T00:00:00",
-      "last_modified": "2026-11-12T15:37:20.69",
+      "last_modified": "2026-11-24T14:39:17.663",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -2330,7 +2330,7 @@
       "title": "Requiring alternative invoicing methods during invoicing disruptions.",
       "status": "Committee",
       "introduced": "2026-09-10T00:00:00",
-      "last_modified": "2026-11-23T21:12:50.95",
+      "last_modified": "2026-11-24T14:26:00.68",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -2441,7 +2441,7 @@
       "title": "Establishing budget-readiness and invoiceability standards for human services contracts.",
       "status": "Committee",
       "introduced": "2026-09-10T00:00:00",
-      "last_modified": "2026-11-23T21:16:54.28",
+      "last_modified": "2026-11-24T14:32:42.53",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -6767,7 +6767,7 @@
       "title": "Prohibiting surveillance pricing.",
       "status": "Enacted (Mayor's Desk for Signature)",
       "introduced": "2026-05-14T00:00:00",
-      "last_modified": "2026-11-23T13:53:42.68",
+      "last_modified": "2026-11-24T14:25:45.45",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -10775,6 +10775,31 @@
         }
       ],
       "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78248",
+      "active": true,
+      "upcoming_actions": [],
+      "next_action": null
+    },
+    "78255": {
+      "id": 78255,
+      "number": "Res 0321-2026",
+      "title": "Marking the month of December as Christian Heritage Month.",
+      "status": "Committee",
+      "introduced": "2026-02-24T00:00:00",
+      "last_modified": "2026-11-24T14:56:34",
+      "sponsors": [
+        {
+          "member": "Phil Wong",
+          "district": 30,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Phil Wong ",
+          "sponsor_id": 7900,
+          "sequence": 3,
+          "role": "Co-sponsor"
+        }
+      ],
+      "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78255",
       "active": true,
       "upcoming_actions": [],
       "next_action": null
@@ -16049,7 +16074,7 @@
       "title": "The retention of delivery data.",
       "status": "Laid Over in Committee",
       "introduced": "2026-01-29T00:00:00",
-      "last_modified": "2026-11-09T21:21:19.21",
+      "last_modified": "2026-11-24T14:36:40.163",
       "sponsors": [
         {
           "member": "James F. Gennaro",

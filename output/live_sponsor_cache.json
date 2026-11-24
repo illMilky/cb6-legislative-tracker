@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-24T01:42:15.220144+00:00",
+  "generated_at_utc": "2026-11-24T15:02:40.017018+00:00",
   "records": {
     "76096": {
       "last_modified": "2026-11-20T16:07:32.533",
       "sponsors": []
     },
     "79535": {
-      "last_modified": "2026-11-23T21:08:19.55",
+      "last_modified": "2026-11-24T14:27:46.25",
       "sponsors": []
     },
     "79594": {
@@ -74,7 +74,7 @@
       "sponsors": []
     },
     "79723": {
-      "last_modified": "2026-11-23T19:23:58.86",
+      "last_modified": "2026-11-24T15:00:40.6",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -552,7 +552,7 @@
       ]
     },
     "79699": {
-      "last_modified": "2026-11-23T11:33:06.62",
+      "last_modified": "2026-11-24T14:39:31.903",
       "sponsors": []
     },
     "79708": {
@@ -1038,7 +1038,7 @@
       "sponsors": []
     },
     "79662": {
-      "last_modified": "2026-11-23T19:42:46.797",
+      "last_modified": "2026-11-24T14:55:04.36",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -1215,7 +1215,7 @@
       ]
     },
     "79315": {
-      "last_modified": "2026-11-12T15:37:20.69",
+      "last_modified": "2026-11-24T14:39:17.663",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1859,7 +1859,7 @@
       ]
     },
     "79499": {
-      "last_modified": "2026-11-18T21:23:31.7",
+      "last_modified": "2026-11-24T14:17:12.657",
       "sponsors": []
     },
     "79506": {
@@ -2283,7 +2283,7 @@
       "sponsors": []
     },
     "78959": {
-      "last_modified": "2026-11-23T21:12:50.95",
+      "last_modified": "2026-11-24T14:26:00.68",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -2403,7 +2403,7 @@
       ]
     },
     "79249": {
-      "last_modified": "2026-11-23T21:16:54.28",
+      "last_modified": "2026-11-24T14:32:42.53",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -6247,7 +6247,7 @@
       "sponsors": []
     },
     "78826": {
-      "last_modified": "2026-11-23T13:53:42.68",
+      "last_modified": "2026-11-24T14:25:45.45",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -9886,8 +9886,20 @@
       "sponsors": []
     },
     "78255": {
-      "last_modified": "2026-04-24T18:36:31.303",
-      "sponsors": []
+      "last_modified": "2026-11-24T14:56:34",
+      "sponsors": [
+        {
+          "member": "Phil Wong",
+          "district": 30,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Phil Wong ",
+          "sponsor_id": 7900,
+          "sequence": 3,
+          "role": "Co-sponsor"
+        }
+      ]
     },
     "78256": {
       "last_modified": "2026-07-28T21:39:14.653",
@@ -12643,7 +12655,7 @@
       "sponsors": []
     },
     "78156": {
-      "last_modified": "2026-10-26T14:33:44.97",
+      "last_modified": "2026-11-24T14:41:43.373",
       "sponsors": []
     },
     "78157": {
@@ -13390,7 +13402,7 @@
       ]
     },
     "77123": {
-      "last_modified": "2026-11-23T20:24:10.483",
+      "last_modified": "2026-11-24T14:31:16.373",
       "sponsors": []
     },
     "77124": {
@@ -14860,7 +14872,7 @@
       "sponsors": []
     },
     "77336": {
-      "last_modified": "2026-11-09T21:21:19.21",
+      "last_modified": "2026-11-24T14:36:40.163",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -16635,7 +16647,7 @@
       "sponsors": []
     },
     "77548": {
-      "last_modified": "2026-10-26T17:26:59.96",
+      "last_modified": "2026-11-24T14:43:47.833",
       "sponsors": []
     },
     "77549": {

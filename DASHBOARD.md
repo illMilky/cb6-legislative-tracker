@@ -2,27 +2,20 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Nov 23, 2026 at 08:42 PM EST
+**Last verified:** Nov 24, 2026 at 10:02 AM EST
 
-**CHANGED — 8 change(s) since previous scan**
+**CHANGED — 1 change(s) since previous scan**
 
-Newly tracked: 1, Status changes: 4, Sponsorship changes: 3
+Newly tracked: 1
 
 
-**Active:** 567 · **New this week:** 12 · **Upcoming agenda actions:** 23
+**Active:** 568 · **New this week:** 9 · **Upcoming agenda actions:** 23
 
 > Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
 
 ## Changes since previous scan
 
-- [Int 0590-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77148): Newly matched bill or resolution
-- [Int 0533-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78060): Local sponsor or sponsor role changed
-- [Int 0786-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78508): Status: Enacted (Mayor's Desk for Signature) → Enacted
-- [Int 0853-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78617): Status: Enacted (Mayor's Desk for Signature) → Enacted
-- [Int 0927-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79042): Status: Enacted (Mayor's Desk for Signature) → Enacted
-- [Int 0978-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79122): Status: Enacted (Mayor's Desk for Signature) → Enacted
-- [Int 0968-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79176): Local sponsor or sponsor role changed
-- [Int 1098-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79528): Local sponsor or sponsor role changed
+- [Res 0321-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78255): Newly matched bill or resolution
 
 ## Upcoming agenda actions
 
@@ -132,18 +125,6 @@ Newly tracked: 1, Status changes: 4, Sponsorship changes: 3
 
 - **[Int 1197-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79791) — Prohibiting the use of stationary transport refrigeration units within applicable facilities.**
   - Lynn C. Schulman (Co-sponsor) · Committee
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1098-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79528) — Price disclosures by veterinary care facilities and publication of veterinary care facility price information.**
-  - Phil Wong (Co-sponsor); Lynn C. Schulman (Co-sponsor); Shanel Thomas-Henry (Co-sponsor) · Committee
-  - Next confirmed agenda item: Dec 10, 2026 — Committee on Consumer and Worker Protection
-
-- **[Int 0968-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79176) — Digital map of licensed animal boarding establishments and an awareness campaign about the dangers of using unlicensed boarding establishments.**
-  - Phil Wong (Co-sponsor); Lynn C. Schulman (Co-sponsor) · Committee
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 0533-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78060) — Creating a good food purchasing program.**
-  - Phil Wong (Co-sponsor); Shanel Thomas-Henry (Co-sponsor) · Committee
   - Next confirmed agenda item: Not scheduled
 
 
@@ -337,7 +318,7 @@ Newly tracked: 1, Status changes: 4, Sponsorship changes: 3
   - Next confirmed agenda item: Not scheduled
 
 
-_Showing 16 active bills with scheduled agenda items and 30 other active bills out of 567 active total._
+_Showing 16 active bills with scheduled agenda items and 30 other active bills out of 568 active total._
 
 **[View full machine-readable report](output/daily_report.json)**
 
