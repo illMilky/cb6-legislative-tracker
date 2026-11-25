@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "tracker_id": "cb6-legislative",
   "tracker_name": "Forest Hills / Rego Park Legislative Tracker",
-  "last_checked_at": "2026-11-24T23:30:00.890191Z",
+  "last_checked_at": "2026-11-25T17:04:10.667283Z",
   "last_successful_update": "2026-11-24T23:29:43.907071Z",
-  "status": "healthy",
+  "status": "failed",
   "sources": [
     {
       "id": "nyc_council",
@@ -22,7 +22,7 @@
       "delta": -5,
       "observation_date": "2026-11-24",
       "source_id": "nyc_council",
-      "status": "current"
+      "status": "stale"
     },
     {
       "id": "new_this_week_count",
@@ -33,7 +33,7 @@
       "delta": 0,
       "observation_date": "2026-11-24",
       "source_id": "nyc_council",
-      "status": "current"
+      "status": "stale"
     },
     {
       "id": "upcoming_actions_count",
@@ -44,67 +44,10 @@
       "delta": 2,
       "observation_date": "2026-11-24",
       "source_id": "nyc_council",
-      "status": "current"
+      "status": "stale"
     }
   ],
-  "changes": [
-    {
-      "id": "0e891b3d107b78488d61b73f94bc506d623f9b51c79f2b3e93ac145bba2af7cd",
-      "title": "Res 0028-2026: Status: Reported from Committee → Adopted",
-      "kind": "modified",
-      "detected_at": "2026-11-24T23:29:43.907071Z",
-      "source_id": "nyc_council",
-      "record_id": "Res 0028-2026"
-    },
-    {
-      "id": "3437f80afefb8c75cc9026f5dec891804e3249a0f40dc8c7005657246b92fcf3",
-      "title": "Res 0108-2026: Status: Reported from Committee → Adopted",
-      "kind": "modified",
-      "detected_at": "2026-11-24T23:29:43.907071Z",
-      "source_id": "nyc_council",
-      "record_id": "Res 0108-2026"
-    },
-    {
-      "id": "ac661e0381504e9a1d54223a6e209b8c49bfd6dc180b136eb3fbad7fea31a255",
-      "title": "Res 0089-2026: Status: Reported from Committee → Adopted",
-      "kind": "modified",
-      "detected_at": "2026-11-24T23:29:43.907071Z",
-      "source_id": "nyc_council",
-      "record_id": "Res 0089-2026"
-    },
-    {
-      "id": "17576a1b826fd0081d84e037772f26f97cde48d227045588a6c23ed8d1119ebe",
-      "title": "Res 0494-2026: Status: Reported from Committee → Adopted",
-      "kind": "modified",
-      "detected_at": "2026-11-24T23:29:43.907071Z",
-      "source_id": "nyc_council",
-      "record_id": "Res 0494-2026"
-    },
-    {
-      "id": "f796027bb6ef9b66fc6f55bf83a6fb08e12402cbafd396a3395bd0172a121523",
-      "title": "Res 0626-2026: Status: Reported from Committee → Adopted",
-      "kind": "modified",
-      "detected_at": "2026-11-24T23:29:43.907071Z",
-      "source_id": "nyc_council",
-      "record_id": "Res 0626-2026"
-    },
-    {
-      "id": "7ad4d7371f280685bb6cfa851c56b9801d6c50ceb5336ca78d7e44a6e8a2d2bf",
-      "title": "Int 1198-2026: Added: James F. Gennaro (Co-sponsor)",
-      "kind": "modified",
-      "detected_at": "2026-11-24T23:29:43.907071Z",
-      "source_id": "nyc_council",
-      "record_id": "Int 1198-2026"
-    },
-    {
-      "id": "974477f3b565ee288ee8695d8c504a1cee491b7ae48100450cf25a2b47c8bddb",
-      "title": "Int 1177-2026: Status: Committee → Laid Over in Committee",
-      "kind": "modified",
-      "detected_at": "2026-11-24T23:29:43.907071Z",
-      "source_id": "nyc_council",
-      "record_id": "Int 1177-2026"
-    }
-  ],
+  "changes": [],
   "events": [
     {
       "id": "bcc78e104b4031983328820822c03aa5e37961feb92ce0081daf1c461f95bacd",
@@ -24173,5 +24116,12 @@
       }
     ]
   },
-  "errors": []
+  "errors": [
+    {
+      "code": "refresh_failed",
+      "message": "Legislative refresh failed; retained previous report.",
+      "source_id": "nyc_council",
+      "occurred_at": "2026-11-25T17:04:10.667283Z"
+    }
+  ]
 }
