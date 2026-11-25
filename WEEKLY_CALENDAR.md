@@ -4,27 +4,17 @@
 
 **Week:** November 23 – November 29, 2026 (Monday–Sunday, Eastern Time)
 
-**Last scan:** Nov 24, 2026 at 06:29 PM ET
+**Last scan:** Nov 25, 2026 at 06:08 PM ET
 
-**Latest scan comparison:** CHANGED — 7 legislative update(s) since the previous scan
+**Latest scan comparison:** CHANGED — 5 legislative update(s) since the previous scan
 
-**Officially scheduled agenda matches this week:** 2
+**Officially scheduled agenda matches this week:** 0
 
 > Includes only this week's future NYC Council agenda items linked to legislation sponsored/co-sponsored by the configured local Council roster. An agenda listing does not necessarily mean a hearing or vote. Check the official meeting link before attending.
 
-## Tuesday, November 24
+## No confirmed agenda matches this week
 
-**[Committee on Disabilities](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22829&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)**
-
-- **Bill:** [Int 1177-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79743) — Requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities.
-- **Local sponsor(s):** Lynn C. Schulman — Prime sponsor
-- **Time:** Not supplied in this tracker; check official meeting notice
-
-**[Committee on Parks and Recreation](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22830&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)**
-
-- **Bill:** [Int 1177-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79743) — Requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities.
-- **Local sponsor(s):** Lynn C. Schulman — Prime sponsor
-- **Time:** Not supplied in this tracker; check official meeting notice
+No tracked bills or resolutions currently appear on an upcoming official Council agenda during this Monday–Sunday period.
 
 ---
 
