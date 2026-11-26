@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-25T23:08:09.868506+00:00",
+  "generated_at_utc": "2026-11-26T05:08:07.387669+00:00",
   "records": {
     "79674": {
       "id": 79674,
@@ -1084,7 +1084,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79542": {
       "id": 79542,
@@ -1559,7 +1559,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79315": {
       "id": 79315,
@@ -2001,7 +2001,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78391": {
       "id": 78391,
@@ -4256,7 +4256,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79252": {
       "id": 79252,
@@ -7288,7 +7288,7 @@
       },
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79042": {
       "id": 79042,

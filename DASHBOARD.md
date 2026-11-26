@@ -2,29 +2,15 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Nov 25, 2026 at 06:08 PM EST
+**Last verified:** Nov 26, 2026 at 12:08 AM EST
 
-**CHANGED — 5 change(s) since previous scan**
-
-Status changes: 2, Sponsorship changes: 2, Agenda items added: 1
+**NO CHANGES since previous scan**
 
 
 **Active:** 563 · **New this week:** 11 · **Scheduled bills:** 16 · **Agenda actions:** 22
 
 > Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
 
-## Changes since previous scan
-
-- **NEW CHANGE** — [Int 1078-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77143): Status: Reported from Committee → Laid Over in Committee · Official change date unavailable
-  - Shanel Thomas-Henry (District 21, Co-sponsor)
-- **NEW CHANGE** — [Int 0953-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79041): Agenda added: 2026-12-03 · Committee on Health · Official change date unavailable
-  - Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
-- **NEW CHANGE** — [Int 1012-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250): Added: James F. Gennaro (Co-sponsor) · Official change date unavailable
-  - James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor)
-- **NEW CHANGE** — [Int 1110-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79314): Status: Committee → Laid Over in Committee · Official change date unavailable
-  - James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor)
-- **NEW CHANGE** — [Res 0694-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79442): Added: James F. Gennaro (Co-sponsor) · Official change date unavailable
-  - James F. Gennaro (District 24, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
 
 ## Upcoming agenda actions
 
@@ -57,7 +43,7 @@ Status changes: 2, Sponsorship changes: 2, Agenda items added: 1
 
 ### Dec 03, 2026
 
-- **[Int 0953-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79041) — Requiring the department of health and mental hygiene to make medication abortion available at no cost to a patient at all of its sexual health clinics.** — NEW CHANGE
+- **[Int 0953-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79041) — Requiring the department of health and mental hygiene to make medication abortion available at no cost to a patient at all of its sexual health clinics.**
   - Introduced: Jun 11, 2026 · Status: Laid Over in Committee
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
   - Meeting: [Committee on Health](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22910&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
@@ -171,12 +157,12 @@ Status changes: 2, Sponsorship changes: 2, Agenda items added: 1
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
-- **[Res 0694-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79442) — MTA to include “good jobs” standards in its Request for Proposal for new subway cars and encourage rolling stock manufacturers receiving high-dollar value MTA contracts to enter into Community Benefits Agreements with impacted communities.** — NEW CHANGE
+- **[Res 0694-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79442) — MTA to include “good jobs” standards in its Request for Proposal for new subway cars and encourage rolling stock manufacturers receiving high-dollar value MTA contracts to enter into Community Benefits Agreements with impacted communities.**
   - Introduced: Oct 22, 2026 · Status: Committee
   - Council member(s): James F. Gennaro (District 24, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
-- **[Int 1012-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250) — Establishing a 9/11 week of service.** — NEW CHANGE
+- **[Int 1012-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250) — Establishing a 9/11 week of service.**
   - Introduced: Aug 13, 2026 · Status: Committee
   - Council member(s): James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
@@ -314,7 +300,7 @@ Status changes: 2, Sponsorship changes: 2, Agenda items added: 1
   - Council member(s): Shanel Thomas-Henry (District 21, Prime sponsor)
   - Next confirmed agenda item: Not scheduled
 
-- **[Int 1110-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79314) — Prohibiting the operation of class three bicycles with electric assist.** — NEW CHANGE
+- **[Int 1110-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79314) — Prohibiting the operation of class three bicycles with electric assist.**
   - Introduced: Oct 08, 2026 · Status: Laid Over in Committee
   - Council member(s): James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
