@@ -2,9 +2,9 @@
 
 ### [📱 Open the mobile dashboard](DASHBOARD.md)
 
-### [🖨️ Weekly printable legislative calendar](WEEKLY_CALENDAR.md)
+### [🖨️ Two-week printable legislative calendar](WEEKLY_CALENDAR.md)
 
-Only this week's Monday–Sunday future officially scheduled agenda items linked to tracked bills are included; no unrelated active bills. Opens in GitHub Mobile and can be printed from a browser. It refreshes automatically after each successful scan.
+Every Friday at noon Eastern Time, the tracker performs an additional fresh scan and publishes a printable briefing for the following two Monday–Friday workweeks. Weekends are excluded. Manual refreshes also regenerate the briefing. The regular morning and evening scans continue updating the main dashboard; the printable briefing remains a Friday snapshot between manual refreshes.
 
 Open **DASHBOARD.md** in the GitHub iPhone app. This private dashboard shows active legislation, new sponsorships and confirmed upcoming agenda dates. It regenerates after a successful daily or manual workflow run.
 
@@ -50,7 +50,7 @@ The API token must be stored as the GitHub Actions repository secret `NYC_LEGIST
 
 ## Run it
 
-Open **Actions → Legislative Tracker → Run workflow** for a manual data refresh. It also runs daily on the configured schedule.
+Open **Actions → Legislative Tracker → Run workflow** for a manual data refresh. It also runs at 9:15 AM and 6:15 PM Eastern daily, plus Friday at noon for the printable two-week calendar.
 
 The separate **CB6 Full Session Scan** is now manual-only historical research infrastructure; it is not required for the daily dashboard.
 
