@@ -5,6 +5,8 @@ on:
   schedule:
     - cron: '15 9,18 * * *' # Twice daily: 9:15 AM and 6:15 PM Eastern
       timezone: 'America/New_York'
+    - cron: '0 12 * * 5' # Friday noon Eastern: two-week calendar briefing
+      timezone: 'America/New_York'
 
 permissions:
   contents: write
@@ -48,7 +50,8 @@ jobs:
           if ! git diff --cached --quiet; then git commit -m 'Record failed legislative refresh'; git push; fi
       - name: Generate GitHub Mobile dashboard
         run: python render_dashboard.py
-      - name: Generate printable weekly calendar
+      - name: Generate printable two-week calendar
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 12 * * 5'
         run: python render_weekly_calendar.py
       - name: Save verified dashboard data
         run: |
