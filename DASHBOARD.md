@@ -2,12 +2,12 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Nov 26, 2026 at 06:01 PM EST
+**Last verified:** Nov 27, 2026 at 12:05 AM EST
 
 **NO CHANGES since previous scan**
 
 
-**Active:** 563 · **New this week:** 11 · **Scheduled bills:** 16 · **Agenda actions:** 22
+**Active:** 563 · **New this week:** 3 · **Scheduled bills:** 16 · **Agenda actions:** 22
 
 > Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
 
@@ -115,6 +115,24 @@
 
 ## New or newly sponsored this week
 
+- **[Int 1198-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79732) — Notifying local elected officials of certain stop work orders.**
+  - Introduced: Nov 19, 2026 · Status: Committee
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); Shanel Thomas-Henry (District 21, Prime sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Res 0694-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79442) — MTA to include “good jobs” standards in its Request for Proposal for new subway cars and encourage rolling stock manufacturers receiving high-dollar value MTA contracts to enter into Community Benefits Agreements with impacted communities.**
+  - Introduced: Oct 22, 2026 · Status: Committee
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1012-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250) — Establishing a 9/11 week of service.**
+  - Introduced: Aug 13, 2026 · Status: Committee
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+
+## Other active bills — most recently introduced
+
 - **[Int 1202-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79674) — Department of consumer and worker protection and fire department authority to seal the premises of retailers of powered bicycles, powered mobility devices, or storage batteries.**
   - Introduced: Nov 19, 2026 · Status: Laid Over in Committee
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
@@ -124,13 +142,6 @@
   - Introduced: Nov 19, 2026 · Status: Committee
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
-
-- **[Int 1198-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79732) — Notifying local elected officials of certain stop work orders.**
-  - Introduced: Nov 19, 2026 · Status: Committee
-  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); Shanel Thomas-Henry (District 21, Prime sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1186-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79749)** — Introduced: Nov 19, 2026 · See Upcoming agenda actions
 
 - **[Int 1183-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79757) — Verification of compliant delivery devices operated by contracted delivery workers, and to repeal section 20-1526 of such code, relating to powered mobility devices of contracted delivery workers.**
   - Introduced: Nov 19, 2026 · Status: Committee
@@ -156,19 +167,6 @@
   - Introduced: Nov 19, 2026 · Status: Committee
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
-
-- **[Res 0694-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79442) — MTA to include “good jobs” standards in its Request for Proposal for new subway cars and encourage rolling stock manufacturers receiving high-dollar value MTA contracts to enter into Community Benefits Agreements with impacted communities.**
-  - Introduced: Oct 22, 2026 · Status: Committee
-  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1012-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250) — Establishing a 9/11 week of service.**
-  - Introduced: Aug 13, 2026 · Status: Committee
-  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-
-## Other active bills — most recently introduced
 
 - **[Int 1176-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78637) — Enhancing the pre-arraignment physical and behavioral health screenings of arrestees held at the central booking facility of a criminal court in the city of New York.**
   - Introduced: Nov 12, 2026 · Status: Committee
@@ -283,41 +281,6 @@
 - **[Int 1154-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79650) — Issuing credits and refunds for department of parks and recreation permits.**
   - Introduced: Oct 22, 2026 · Status: Committee
   - Council member(s): Shanel Thomas-Henry (District 21, Prime sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1153-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79662) — Establishing a demonstration program for the installation and maintenance of intelligent speed assistance devices.**
-  - Introduced: Oct 22, 2026 · Status: Laid Over in Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1108-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78626) — Prohibiting new smoking paraphernalia retailer dealers near schools.**
-  - Introduced: Oct 08, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1125-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78639) — Creation of a residential parking permit system in East Elmhurst.**
-  - Introduced: Oct 08, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Prime sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1110-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79314) — Prohibiting the operation of class three bicycles with electric assist.**
-  - Introduced: Oct 08, 2026 · Status: Laid Over in Committee
-  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1113-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79362) — Developing and conducting trainings for health care providers about uterine fibroids.**
-  - Introduced: Oct 08, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1122-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79428) — Facilitating the organization of employee resource groups at city agencies and mayoral offices.**
-  - Introduced: Oct 08, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1105-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79544) — Providing an enforcement mechanism against unfair methods of competition, and unfair, deceptive, abusive, or unlawful acts or practices in business, trade, or commerce, and to deter the continuing use of such practices.**
-  - Introduced: Oct 08, 2026 · Status: Committee
-  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
 

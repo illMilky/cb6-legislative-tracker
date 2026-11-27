@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "tracker_id": "cb6-legislative",
   "tracker_name": "Forest Hills / Rego Park Legislative Tracker",
-  "last_checked_at": "2026-11-26T23:02:03.587699Z",
-  "last_successful_update": "2026-11-26T23:01:55.394222Z",
+  "last_checked_at": "2026-11-27T05:05:56.871558Z",
+  "last_successful_update": "2026-11-27T05:05:49.529828Z",
   "status": "healthy",
   "sources": [
     {
@@ -20,18 +20,18 @@
       "unit": "count",
       "previous_value": 563,
       "delta": 0,
-      "observation_date": "2026-11-26",
+      "observation_date": "2026-11-27",
       "source_id": "nyc_council",
       "status": "current"
     },
     {
       "id": "new_this_week_count",
       "label": "New this week",
-      "value": 11,
+      "value": 3,
       "unit": "count",
       "previous_value": 11,
-      "delta": 0,
-      "observation_date": "2026-11-26",
+      "delta": -8,
+      "observation_date": "2026-11-27",
       "source_id": "nyc_council",
       "status": "current"
     },
@@ -42,7 +42,7 @@
       "unit": "count",
       "previous_value": 22,
       "delta": 0,
-      "observation_date": "2026-11-26",
+      "observation_date": "2026-11-27",
       "source_id": "nyc_council",
       "status": "current"
     }
@@ -718,7 +718,7 @@
     ],
     "change_summary": {
       "state": "no_changes",
-      "previous_scan": "2026-11-26T05:08:07.387669+00:00",
+      "previous_scan": "2026-11-26T23:01:55.394222+00:00",
       "total": 0,
       "counts": {
         "newly_tracked": 0,
@@ -731,7 +731,7 @@
       "details": [],
       "details_truncated": 0
     },
-    "generated_at_utc": "2026-11-26T23:01:55.394222+00:00",
+    "generated_at_utc": "2026-11-27T05:05:49.529828+00:00",
     "source": "NYC Council Legistar API",
     "scope": "Current-year 2026 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
     "roster_as_of": "2026-11-21",
@@ -741,14 +741,14 @@
     },
     "data_health": {
       "matters_scanned": 1952,
-      "sponsor_records_refreshed": 45,
+      "sponsor_records_refreshed": 0,
       "local_sponsored_matters": 682,
       "events_scanned": 58,
       "upcoming_actions_linked": 22,
       "historical_roster_verified": false
     },
     "active_count": 563,
-    "new_this_week_count": 11,
+    "new_this_week_count": 3,
     "upcoming_actions_count": 22,
     "active": [
       {
@@ -22747,102 +22747,6 @@
     ],
     "new_this_week": [
       {
-        "id": 79674,
-        "number": "Int 1202-2026",
-        "title": "Department of consumer and worker protection and fire department authority to seal the premises of retailers of powered bicycles, powered mobility devices, or storage batteries.",
-        "status": "Laid Over in Committee",
-        "introduced": "2026-11-19T00:00:00",
-        "passed": null,
-        "enacted": null,
-        "last_modified": "2026-11-25T17:28:25.11",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 5,
-            "sponsor_record_modified_utc": "2026-11-20T13:39:11.807",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 2,
-            "sponsor_record_modified_utc": "2026-11-20T13:39:11.813",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79674",
-        "active": true,
-        "upcoming_actions": [],
-        "next_action": null,
-        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-        "first_seen_is_baseline": true,
-        "changed_this_scan": false
-      },
-      {
-        "id": 79723,
-        "number": "Int 1187-2026",
-        "title": "Requiring large private businesses to enable their customers to connect to a human customer service agent.",
-        "status": "Committee",
-        "introduced": "2026-11-19T00:00:00",
-        "passed": null,
-        "enacted": null,
-        "last_modified": "2026-11-24T15:00:40.6",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 10,
-            "sponsor_record_modified_utc": "2026-11-24T14:59:46.14",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 4,
-            "sponsor_record_modified_utc": "2026-11-24T14:59:46.153",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79723",
-        "active": true,
-        "upcoming_actions": [],
-        "next_action": null,
-        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-        "first_seen_is_baseline": true,
-        "changed_this_scan": false
-      },
-      {
         "id": 79732,
         "number": "Int 1198-2026",
         "title": "Notifying local elected officials of certain stop work orders.",
@@ -22912,224 +22816,6 @@
           }
         ],
         "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79732",
-        "active": true,
-        "upcoming_actions": [],
-        "next_action": null,
-        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-        "first_seen_is_baseline": true,
-        "changed_this_scan": false
-      },
-      {
-        "id": 79749,
-        "number": "Int 1186-2026",
-        "title": "Human staffing at health clubs and certain non-food retail stores.",
-        "status": "Committee",
-        "introduced": "2026-11-19T00:00:00",
-        "passed": null,
-        "enacted": null,
-        "last_modified": "2026-11-24T21:58:36.05",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 5,
-            "sponsor_record_modified_utc": "2026-11-24T21:57:40.66",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79749",
-        "active": true,
-        "upcoming_actions": [
-          {
-            "date": "2026-12-10T00:00:00",
-            "event": "Committee on Consumer and Worker Protection",
-            "event_name": null,
-            "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to human staffing at health clubs and certain non-food retail stores",
-            "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
-          }
-        ],
-        "next_action": {
-          "date": "2026-12-10T00:00:00",
-          "event": "Committee on Consumer and Worker Protection",
-          "event_name": null,
-          "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to human staffing at health clubs and certain non-food retail stores",
-          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
-        },
-        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-        "first_seen_is_baseline": true,
-        "changed_this_scan": false
-      },
-      {
-        "id": 79757,
-        "number": "Int 1183-2026",
-        "title": "Verification of compliant delivery devices operated by contracted delivery workers, and to repeal section 20-1526 of such code, relating to powered mobility devices of contracted delivery workers.",
-        "status": "Committee",
-        "introduced": "2026-11-19T00:00:00",
-        "passed": null,
-        "enacted": null,
-        "last_modified": "2026-11-25T21:27:23.38",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-11-20T18:33:10.32",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79757",
-        "active": true,
-        "upcoming_actions": [],
-        "next_action": null,
-        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-        "first_seen_is_baseline": true,
-        "changed_this_scan": false
-      },
-      {
-        "id": 79759,
-        "number": "Res 0739-2026",
-        "title": "Opposing the practice of federal immigration authorities using parking facilities as staging locations for enforcement actions anywhere in the five boroughs and calling on private operators to refuse participation",
-        "status": "Committee",
-        "introduced": "2026-11-19T00:00:00",
-        "passed": null,
-        "enacted": null,
-        "last_modified": "2026-11-23T19:22:13.093",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 10,
-            "sponsor_record_modified_utc": "2026-11-23T19:21:34.003",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79759",
-        "active": true,
-        "upcoming_actions": [],
-        "next_action": null,
-        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-        "first_seen_is_baseline": true,
-        "changed_this_scan": false
-      },
-      {
-        "id": 79773,
-        "number": "Int 1190-2026",
-        "title": "Buildings required to be benchmarked for energy and water efficiency.",
-        "status": "Committee",
-        "introduced": "2026-11-19T00:00:00",
-        "passed": null,
-        "enacted": null,
-        "last_modified": "2026-11-20T16:07:28.237",
-        "sponsors": [
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-11-10T17:40:56.07",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79773",
-        "active": true,
-        "upcoming_actions": [],
-        "next_action": null,
-        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-        "first_seen_is_baseline": true,
-        "changed_this_scan": false
-      },
-      {
-        "id": 79785,
-        "number": "Int 1189-2026",
-        "title": "Penalties for the possession, sale, lease, or rental of unsafe powered bicycles, powered mobility devices, and storage batteries and the assembly or sale of second-use lithium-ion batteries.",
-        "status": "Laid Over in Committee",
-        "introduced": "2026-11-19T00:00:00",
-        "passed": null,
-        "enacted": null,
-        "last_modified": "2026-11-25T17:28:09.41",
-        "sponsors": [
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-11-23T11:26:03.36",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79785",
-        "active": true,
-        "upcoming_actions": [],
-        "next_action": null,
-        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-        "first_seen_is_baseline": true,
-        "changed_this_scan": false
-      },
-      {
-        "id": 79791,
-        "number": "Int 1197-2026",
-        "title": "Prohibiting the use of stationary transport refrigeration units within applicable facilities.",
-        "status": "Committee",
-        "introduced": "2026-11-19T00:00:00",
-        "passed": null,
-        "enacted": null,
-        "last_modified": "2026-11-23T19:17:32.043",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 4,
-            "sponsor_record_modified_utc": "2026-11-23T19:16:58.23",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79791",
         "active": true,
         "upcoming_actions": [],
         "next_action": null,
