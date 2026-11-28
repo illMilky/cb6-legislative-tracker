@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-27T22:45:15.065343+00:00",
+  "generated_at_utc": "2026-11-28T04:45:36.229094+00:00",
   "records": {
     "79674": {
       "id": 79674,
@@ -1326,7 +1326,7 @@
       "introduced": "2026-10-08T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-23T12:57:36.52",
+      "last_modified": "2026-11-28T00:01:06.393",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1359,7 +1359,7 @@
       "introduced": "2026-10-08T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-23T13:02:56.71",
+      "last_modified": "2026-11-27T23:57:29.147",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1458,7 +1458,7 @@
       "introduced": "2026-10-08T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-23T12:57:05.03",
+      "last_modified": "2026-11-27T23:59:01.413",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -2873,7 +2873,7 @@
       "introduced": "2026-09-10T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-23T12:55:48.18",
+      "last_modified": "2026-11-28T00:19:17.1",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -6381,7 +6381,7 @@
       "introduced": "2026-06-11T00:00:00",
       "passed": "2026-11-19T00:00:00",
       "enacted": null,
-      "last_modified": "2026-11-24T18:08:04.13",
+      "last_modified": "2026-11-28T00:57:55.847",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -13887,7 +13887,7 @@
       "introduced": "2026-02-24T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-23T12:52:44.48",
+      "last_modified": "2026-11-28T00:15:02.81",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -18836,7 +18836,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-23T12:51:16.627",
+      "last_modified": "2026-11-28T00:06:06.627",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -20812,7 +20812,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": "2026-11-19T00:00:00",
       "enacted": null,
-      "last_modified": "2026-11-24T18:07:25.79",
+      "last_modified": "2026-11-28T00:48:49.993",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -22754,7 +22754,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-23T12:51:44.463",
+      "last_modified": "2026-11-27T23:43:05.56",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -23672,7 +23672,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": "2026-11-19T00:00:00",
       "enacted": null,
-      "last_modified": "2026-11-24T18:07:43.153",
+      "last_modified": "2026-11-28T00:53:25.61",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -26005,7 +26005,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-23T12:50:31.77",
+      "last_modified": "2026-11-28T00:03:05.287",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -26088,7 +26088,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": "2026-11-19T00:00:00",
       "enacted": null,
-      "last_modified": "2026-11-24T18:07:34.34",
+      "last_modified": "2026-11-28T00:51:06.89",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
