@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "tracker_id": "cb6-legislative",
   "tracker_name": "Forest Hills / Rego Park Legislative Tracker",
-  "last_checked_at": "2026-11-28T15:37:55.840173Z",
-  "last_successful_update": "2026-11-28T04:45:36.229094Z",
-  "status": "failed",
+  "last_checked_at": "2026-11-28T15:47:12.440308Z",
+  "last_successful_update": "2026-11-28T15:47:07.174730Z",
+  "status": "healthy",
   "sources": [
     {
       "id": "nyc_council",
@@ -20,9 +20,9 @@
       "unit": "count",
       "previous_value": 563,
       "delta": 0,
-      "observation_date": "2026-11-27",
+      "observation_date": "2026-11-28",
       "source_id": "nyc_council",
-      "status": "stale"
+      "status": "current"
     },
     {
       "id": "new_this_week_count",
@@ -31,9 +31,9 @@
       "unit": "count",
       "previous_value": 3,
       "delta": 0,
-      "observation_date": "2026-11-27",
+      "observation_date": "2026-11-28",
       "source_id": "nyc_council",
-      "status": "stale"
+      "status": "current"
     },
     {
       "id": "upcoming_actions_count",
@@ -42,9 +42,9 @@
       "unit": "count",
       "previous_value": 22,
       "delta": 0,
-      "observation_date": "2026-11-27",
+      "observation_date": "2026-11-28",
       "source_id": "nyc_council",
-      "status": "stale"
+      "status": "current"
     }
   ],
   "changes": [],
@@ -718,7 +718,7 @@
     ],
     "change_summary": {
       "state": "no_changes",
-      "previous_scan": "2026-11-27T22:45:15.065343+00:00",
+      "previous_scan": "2026-11-28T04:45:36.229094+00:00",
       "total": 0,
       "counts": {
         "newly_tracked": 0,
@@ -731,7 +731,7 @@
       "details": [],
       "details_truncated": 0
     },
-    "generated_at_utc": "2026-11-28T04:45:36.229094+00:00",
+    "generated_at_utc": "2026-11-28T15:47:07.174730+00:00",
     "source": "NYC Council Legistar API",
     "scope": "Current-year 2026 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
     "roster_as_of": "2026-11-21",
@@ -741,7 +741,7 @@
     },
     "data_health": {
       "matters_scanned": 1952,
-      "sponsor_records_refreshed": 16,
+      "sponsor_records_refreshed": 0,
       "local_sponsored_matters": 682,
       "events_scanned": 58,
       "upcoming_actions_linked": 22,
@@ -23769,12 +23769,5 @@
       }
     ]
   },
-  "errors": [
-    {
-      "code": "refresh_failed",
-      "message": "Legislative refresh failed; retained previous report.",
-      "source_id": "nyc_council",
-      "occurred_at": "2026-11-28T15:37:55.840173Z"
-    }
-  ]
+  "errors": []
 }

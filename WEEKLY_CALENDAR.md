@@ -4,7 +4,7 @@
 
 **Coverage:** Nov 30, 2026 – Dec 11, 2026 (Monday–Friday only, Eastern Time)
 
-**Last scan:** Nov 27, 2026, 12:05 AM ET
+**Last scan:** Nov 28, 2026 at 10:47 AM ET
 
 **Latest scan comparison:** NO CHANGES since the previous scan
 
