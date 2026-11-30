@@ -468,7 +468,7 @@
   ],
   "change_summary": {
     "state": "no_changes",
-    "previous_scan": "2026-11-29T03:46:01.242045+00:00",
+    "previous_scan": "2026-11-29T21:47:51.572874+00:00",
     "total": 0,
     "counts": {
       "newly_tracked": 0,
@@ -481,7 +481,7 @@
     "details": [],
     "details_truncated": 0
   },
-  "generated_at_utc": "2026-11-29T21:47:51.572874+00:00",
+  "generated_at_utc": "2026-11-30T04:17:47.716148+00:00",
   "source": "NYC Council Legistar API",
   "scope": "Current-year 2026 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
   "roster_as_of": "2026-11-21",
@@ -491,7 +491,7 @@
   },
   "data_health": {
     "matters_scanned": 1952,
-    "sponsor_records_refreshed": 0,
+    "sponsor_records_refreshed": 3,
     "local_sponsored_matters": 682,
     "events_scanned": 58,
     "upcoming_actions_linked": 22,
@@ -21017,7 +21017,7 @@
       "introduced": "2026-10-08T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-19T22:43:17.247",
+      "last_modified": "2026-11-30T01:10:48.647",
       "sponsors": [
         {
           "member": "James F. Gennaro",

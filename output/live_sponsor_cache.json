@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T21:47:51.572874+00:00",
+  "generated_at_utc": "2026-11-30T04:17:47.716148+00:00",
   "records": {
     "76096": {
       "last_modified": "2026-11-20T16:07:32.533",
@@ -563,7 +563,7 @@
       "date_schema": 1
     },
     "79541": {
-      "last_modified": "2026-11-19T14:19:06.49",
+      "last_modified": "2026-11-30T01:10:54.197",
       "sponsors": [],
       "date_schema": 1
     },
@@ -1720,7 +1720,7 @@
       "date_schema": 1
     },
     "79544": {
-      "last_modified": "2026-11-19T22:43:17.247",
+      "last_modified": "2026-11-30T01:10:48.647",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -2743,7 +2743,7 @@
       "date_schema": 1
     },
     "78731": {
-      "last_modified": "2026-11-28T00:19:17.1",
+      "last_modified": "2026-11-30T04:03:34.38",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
