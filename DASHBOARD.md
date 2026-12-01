@@ -2,15 +2,39 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Nov 29, 2026 at 11:17 PM EST
+**Last verified:** Nov 30, 2026 at 11:45 PM EST
 
-**NO CHANGES since previous scan**
+**CHANGED — 10 change(s) since previous scan**
+
+Newly tracked: 3, Agenda items added: 7
 
 
-**Active:** 563 · **New this week:** 3 · **Scheduled bills:** 16 · **Agenda actions:** 22
+**Active:** 566 · **New this week:** 6 · **Scheduled bills:** 23 · **Agenda actions:** 29
 
 > Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
 
+## Changes since previous scan
+
+- **NEW CHANGE** — [Int 0140-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77431): Newly matched bill or resolution · Official introduction: Jan 29, 2026
+  - Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Int 1029-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79407): Newly matched bill or resolution · Official introduction: Sep 10, 2026
+  - Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Int 1194-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79657): Newly matched bill or resolution · Official introduction: Nov 19, 2026
+  - Phil Wong (District 30, Co-sponsor)
+- **NEW CHANGE** — [Res 0044-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77343): Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure · Official change date unavailable
+  - James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Int 0124-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77393): Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure · Official change date unavailable
+  - Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
+- **NEW CHANGE** — [Int 0244-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77806): Agenda added: 2026-12-02 · Committee on Consumer and Worker Protection · Official change date unavailable
+  - Shanel Thomas-Henry (District 21, Co-sponsor); James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Int 0389-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77855): Agenda added: 2026-12-02 · Committee on Consumer and Worker Protection · Official change date unavailable
+  - James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Int 0988-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79300): Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure · Official change date unavailable
+  - James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Int 0985-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79301): Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure · Official change date unavailable
+  - Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Int 1110-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79314): Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure · Official change date unavailable
+  - James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor)
 
 ## Upcoming agenda actions
 
@@ -23,11 +47,21 @@
 
 ### Dec 02, 2026
 
+- **[Int 0244-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77806) — Requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist.** — NEW CHANGE
+  - Introduced: Jan 29, 2026 · Status: Laid Over in Committee
+  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
+  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22912&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
+
 - **[Int 0309-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77565) — Discounted bike share rate for seniors.**
   - Introduced: Jan 29, 2026 · Status: Committee
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
   - Meeting: [Committee on Contracts](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22815&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
   - Meeting: [Committee on Transportation and Infrastructure](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22816&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
+
+- **[Int 0389-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77855) — Requiring delivery services to verify the use of compliant mopeds by contracted delivery workers.** — NEW CHANGE
+  - Introduced: Jan 29, 2026 · Status: Laid Over in Committee
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
+  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22912&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
 
 - **[Int 0656-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78123) — Setting maximum amounts for certain member usage fees charged by a bike share operator.**
   - Introduced: Feb 12, 2026 · Status: Committee
@@ -43,10 +77,35 @@
 
 ### Dec 03, 2026
 
+- **[Int 0124-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77393) — Establishment of a task force to study options for legislation and policy relating to making street design and infrastructure safer in consideration of the increased use of, and number of collisions involving, electric bicycles and electric scooters.** — NEW CHANGE
+  - Introduced: Jan 29, 2026 · Status: Laid Over in Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Meeting: [Committee on Transportation and Infrastructure](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22911&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
+
 - **[Int 0953-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79041) — Requiring the department of health and mental hygiene to make medication abortion available at no cost to a patient at all of its sexual health clinics.**
   - Introduced: Jun 11, 2026 · Status: Laid Over in Committee
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
   - Meeting: [Committee on Health](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22910&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
+
+- **[Int 0985-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79301) — Establishment of a trade-in program concerning powered bicycles.** — NEW CHANGE
+  - Introduced: Aug 13, 2026 · Status: Laid Over in Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
+  - Meeting: [Committee on Transportation and Infrastructure](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22911&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
+
+- **[Int 0988-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79300) — Prohibiting the advertisement of limited use motorcycles, motorcycles, and motorized scooters as powered bicycles or powered mobility devices and related outreach.** — NEW CHANGE
+  - Introduced: Aug 13, 2026 · Status: Laid Over in Committee
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
+  - Meeting: [Committee on Transportation and Infrastructure](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22911&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
+
+- **[Int 1110-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79314) — Prohibiting the operation of class three bicycles with electric assist.** — NEW CHANGE
+  - Introduced: Oct 08, 2026 · Status: Laid Over in Committee
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor)
+  - Meeting: [Committee on Transportation and Infrastructure](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22911&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
+
+- **[Res 0044-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77343) — Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1679/S.561)** — NEW CHANGE
+  - Introduced: Jan 29, 2026 · Status: Laid Over in Committee
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
+  - Meeting: [Committee on Transportation and Infrastructure](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22911&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
 
 ### Dec 09, 2026
 
@@ -115,6 +174,11 @@
 
 ## New or newly sponsored this week
 
+- **[Int 1194-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79657) — Public disclosure for proposed construction or conversion of buildings operating as shelters.** — NEW CHANGE
+  - Introduced: Nov 19, 2026 · Status: Committee
+  - Council member(s): Phil Wong (District 30, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
 - **[Int 1198-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79732) — Notifying local elected officials of certain stop work orders.**
   - Introduced: Nov 19, 2026 · Status: Committee
   - Council member(s): James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); Shanel Thomas-Henry (District 21, Prime sponsor)
@@ -125,9 +189,19 @@
   - Council member(s): James F. Gennaro (District 24, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
+- **[Int 1029-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79407) — Establishing low-cost veterinary clinics.** — NEW CHANGE
+  - Introduced: Sep 10, 2026 · Status: Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
 - **[Int 1012-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250) — Establishing a 9/11 week of service.**
   - Introduced: Aug 13, 2026 · Status: Committee
   - Council member(s): James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 0140-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77431) — Requiring bird friendly materials in certain existing buildings and the development of a bird friendly materials workforce.** — NEW CHANGE
+  - Introduced: Jan 29, 2026 · Status: Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
 
@@ -286,6 +360,16 @@
 
 ## Recent change history (last 30 days of comparisons)
 
+- Int 1110-2026: Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure · Official change date unavailable
+- Int 0985-2026: Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure · Official change date unavailable
+- Int 0988-2026: Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure · Official change date unavailable
+- Int 0389-2026: Agenda added: 2026-12-02 · Committee on Consumer and Worker Protection · Official change date unavailable
+- Int 0244-2026: Agenda added: 2026-12-02 · Committee on Consumer and Worker Protection · Official change date unavailable
+- Int 0124-2026: Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure · Official change date unavailable
+- Res 0044-2026: Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure · Official change date unavailable
+- Int 1194-2026: Newly matched bill or resolution · Official introduction: Nov 19, 2026
+- Int 1029-2026: Newly matched bill or resolution · Official introduction: Sep 10, 2026
+- Int 0140-2026: Newly matched bill or resolution · Official introduction: Jan 29, 2026
 - Res 0694-2026: Added: James F. Gennaro (Co-sponsor) · Official change date unavailable
 - Int 1110-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
 - Int 1012-2026: Added: James F. Gennaro (Co-sponsor) · Official change date unavailable
@@ -299,7 +383,7 @@
 - Res 0108-2026: Status: Reported from Committee → Adopted · Official change date unavailable
 - Res 0028-2026: Status: Reported from Committee → Adopted · Official change date unavailable
 
-_Showing 16 scheduled bills and 30 other active bills; 563 active total._
+_Showing 23 scheduled bills and 30 other active bills; 566 active total._
 
 **[View full machine-readable report](output/daily_report.json)**
 
