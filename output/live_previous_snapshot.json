@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T04:45:05.468452+00:00",
+  "generated_at_utc": "2026-12-02T12:30:42.092515+00:00",
   "records": {
     "79657": {
       "id": 79657,
@@ -32,7 +32,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79674": {
       "id": 79674,
@@ -629,7 +629,7 @@
       "introduced": "2026-11-12T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-27T13:41:57.66",
+      "last_modified": "2026-12-01T20:26:39.963",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -640,7 +640,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 11,
-          "sponsor_record_modified_utc": "2026-11-27T13:41:13.897",
+          "sponsor_record_modified_utc": "2026-12-01T20:25:57.803",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -655,7 +655,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 4,
-          "sponsor_record_modified_utc": "2026-11-27T13:41:13.92",
+          "sponsor_record_modified_utc": "2026-12-01T20:25:57.84",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -743,7 +743,7 @@
       "introduced": "2026-11-12T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-19T14:19:08.423",
+      "last_modified": "2026-12-01T18:49:01.403",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -754,7 +754,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-11-13T17:19:13.407",
+          "sponsor_record_modified_utc": "2026-12-01T18:49:01.4",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -1392,7 +1392,7 @@
       "introduced": "2026-10-08T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-27T23:57:29.147",
+      "last_modified": "2026-12-01T05:59:21.25",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1491,7 +1491,7 @@
       "introduced": "2026-10-08T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-27T23:59:01.413",
+      "last_modified": "2026-12-01T05:19:22.51",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1539,7 +1539,7 @@
       "introduced": "2026-10-08T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-30T21:14:43.567",
+      "last_modified": "2026-12-01T18:36:38.143",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -1606,7 +1606,7 @@
       },
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79315": {
       "id": 79315,
@@ -1791,7 +1791,7 @@
       "introduced": "2026-10-08T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-10-29T19:43:25.573",
+      "last_modified": "2026-12-01T18:34:26.12",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -2222,7 +2222,7 @@
       "introduced": "2026-09-24T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-25T16:03:54.417",
+      "last_modified": "2026-12-01T18:45:05.327",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -2234,7 +2234,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-11-18T21:27:05.533",
+          "sponsor_record_modified_utc": "2026-12-01T18:45:05.31",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -2248,7 +2248,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 5,
-          "sponsor_record_modified_utc": "2026-11-18T21:27:05.54",
+          "sponsor_record_modified_utc": "2026-12-01T18:45:05.313",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -2537,7 +2537,7 @@
       "introduced": "2026-09-24T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-10T15:28:26.68",
+      "last_modified": "2026-12-01T18:34:10.777",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -2680,7 +2680,7 @@
       "introduced": "2026-09-10T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-24T19:20:56.153",
+      "last_modified": "2026-12-01T18:53:57.49",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -2691,7 +2691,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-11-24T19:20:03.373",
+          "sponsor_record_modified_utc": "2026-12-01T18:52:47.54",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -2706,7 +2706,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-11-24T19:20:03.39",
+          "sponsor_record_modified_utc": "2026-12-01T18:52:47.55",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -3737,7 +3737,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79412": {
       "id": 79412,
@@ -3781,7 +3781,7 @@
       "introduced": "2026-09-10T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-19T14:59:52.03",
+      "last_modified": "2026-12-01T07:18:31.323",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -4217,7 +4217,7 @@
       "introduced": "2026-08-13T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-24T19:46:59.26",
+      "last_modified": "2026-12-01T18:52:24.01",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -4229,7 +4229,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-11-24T19:46:04.89",
+          "sponsor_record_modified_utc": "2026-12-01T18:50:20.087",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -4299,7 +4299,7 @@
       "introduced": "2026-08-13T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-26T11:39:53.277",
+      "last_modified": "2026-12-01T15:42:20.257",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -4311,7 +4311,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 16,
-          "sponsor_record_modified_utc": "2026-11-26T11:38:47.867",
+          "sponsor_record_modified_utc": "2026-12-01T15:41:45.86",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-25T23:08:09.868506+00:00",
           "first_seen_is_baseline": false
@@ -4325,7 +4325,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 4,
-          "sponsor_record_modified_utc": "2026-11-26T11:38:47.887",
+          "sponsor_record_modified_utc": "2026-12-01T15:41:45.9",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -4620,7 +4620,7 @@
       "introduced": "2026-08-13T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-26T11:31:11.763",
+      "last_modified": "2026-12-01T18:36:29.183",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -4673,7 +4673,7 @@
       },
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79301": {
       "id": 79301,
@@ -4683,7 +4683,7 @@
       "introduced": "2026-08-13T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-25T22:45:06.18",
+      "last_modified": "2026-12-01T18:36:15.98",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -4721,7 +4721,7 @@
       },
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79302": {
       "id": 79302,
@@ -5362,7 +5362,7 @@
       "introduced": "2026-07-16T00:00:00",
       "passed": "2026-11-21T00:00:00",
       "enacted": "2026-11-21T00:00:00",
-      "last_modified": "2026-11-23T13:02:34.28",
+      "last_modified": "2026-12-01T18:57:50.81",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -5472,7 +5472,7 @@
       "introduced": "2026-07-16T00:00:00",
       "passed": "2026-11-12T00:00:00",
       "enacted": null,
-      "last_modified": "2026-11-19T14:24:13.97",
+      "last_modified": "2026-12-01T07:23:23.687",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -6402,7 +6402,7 @@
       "introduced": "2026-06-11T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-30T20:17:56.613",
+      "last_modified": "2026-12-01T23:02:55.967",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -6705,7 +6705,7 @@
       "introduced": "2026-06-11T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-10-29T19:42:56.497",
+      "last_modified": "2026-12-01T18:33:43.817",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -6753,7 +6753,7 @@
       "introduced": "2026-06-11T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-19T14:59:01.513",
+      "last_modified": "2026-12-01T07:19:57.48",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -6816,7 +6816,7 @@
       "introduced": "2026-06-11T00:00:00",
       "passed": "2026-11-19T00:00:00",
       "enacted": "2026-11-19T00:00:00",
-      "last_modified": "2026-11-30T20:44:28.417",
+      "last_modified": "2026-12-01T17:09:25.88",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -7311,7 +7311,7 @@
       "introduced": "2026-06-11T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-30T21:15:45.143",
+      "last_modified": "2026-12-01T15:17:15.03",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -7323,7 +7323,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 4,
-          "sponsor_record_modified_utc": "2026-11-30T21:14:49.43",
+          "sponsor_record_modified_utc": "2026-12-01T15:16:30.38",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -7345,7 +7345,7 @@
       "introduced": "2026-06-11T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-30T18:30:44.737",
+      "last_modified": "2026-12-01T18:46:43.063",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -7407,7 +7407,7 @@
       "introduced": "2026-06-11T00:00:00",
       "passed": "2026-11-21T00:00:00",
       "enacted": "2026-11-21T00:00:00",
-      "last_modified": "2026-11-30T13:42:30.33",
+      "last_modified": "2026-12-01T18:57:28.81",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -7505,11 +7505,11 @@
       "id": 79049,
       "number": "Int 0942-2026",
       "title": "Establishing a program to provide small businesses with technology literacy training.",
-      "status": "Committee",
+      "status": "Laid Over in Committee",
       "introduced": "2026-06-11T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-30T21:00:47.383",
+      "last_modified": "2026-12-01T22:46:57.997",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -7521,7 +7521,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 4,
-          "sponsor_record_modified_utc": "2026-07-14T21:32:30.953",
+          "sponsor_record_modified_utc": "2026-12-01T19:12:37.1",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -7529,25 +7529,11 @@
       ],
       "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79049",
       "active": true,
-      "upcoming_actions": [
-        {
-          "date": "2026-12-01T00:00:00",
-          "event": "Committee on Small Business",
-          "event_name": null,
-          "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to establishing a program to provide small businesses with technology literacy training",
-          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22831&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
-        }
-      ],
-      "next_action": {
-        "date": "2026-12-01T00:00:00",
-        "event": "Committee on Small Business",
-        "event_name": null,
-        "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to establishing a program to provide small businesses with technology literacy training",
-        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22831&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
-      },
+      "upcoming_actions": [],
+      "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": false
+      "changed_this_scan": true
     },
     "79050": {
       "id": 79050,
@@ -8911,7 +8897,7 @@
       "introduced": "2026-05-14T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-24T14:25:45.45",
+      "last_modified": "2026-12-01T06:57:11.287",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -9108,7 +9094,7 @@
       "introduced": "2026-04-30T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-24T19:14:21.757",
+      "last_modified": "2026-12-01T18:41:36.01",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -9119,7 +9105,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 13,
-          "sponsor_record_modified_utc": "2026-11-24T19:13:11.573",
+          "sponsor_record_modified_utc": "2026-12-01T18:39:44.57",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -10522,7 +10508,7 @@
       "introduced": "2026-04-16T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-24T20:36:00.493",
+      "last_modified": "2026-12-01T18:38:27.193",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -10533,7 +10519,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-11-24T20:35:12.767",
+          "sponsor_record_modified_utc": "2026-12-01T18:37:55.743",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -10671,7 +10657,7 @@
       "introduced": "2026-04-16T00:00:00",
       "passed": "2026-11-21T00:00:00",
       "enacted": "2026-11-21T00:00:00",
-      "last_modified": "2026-11-23T13:01:43.75",
+      "last_modified": "2026-12-01T18:57:04.94",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -11057,7 +11043,7 @@
       "introduced": "2026-04-16T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-05-27T20:06:50.95",
+      "last_modified": "2026-12-01T21:43:34.027",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -11076,11 +11062,25 @@
       ],
       "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78660",
       "active": true,
-      "upcoming_actions": [],
-      "next_action": null,
+      "upcoming_actions": [
+        {
+          "date": "2026-12-15T00:00:00",
+          "event": "Committee on Technology",
+          "event_name": null,
+          "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action",
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22921&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
+        }
+      ],
+      "next_action": {
+        "date": "2026-12-15T00:00:00",
+        "event": "Committee on Technology",
+        "event_name": null,
+        "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action",
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22921&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
+      },
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": false
+      "changed_this_scan": true
     },
     "78661": {
       "id": 78661,
@@ -11462,7 +11462,7 @@
       "introduced": "2026-03-26T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-24T19:19:50.747",
+      "last_modified": "2026-12-01T18:34:18.873",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -11473,7 +11473,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-11-24T19:18:45.347",
+          "sponsor_record_modified_utc": "2026-12-01T18:34:18.827",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -12311,7 +12311,7 @@
       "introduced": "2026-03-26T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-24T19:12:54.533",
+      "last_modified": "2026-12-01T18:43:03.48",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -12322,7 +12322,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 16,
-          "sponsor_record_modified_utc": "2026-11-24T19:11:45.39",
+          "sponsor_record_modified_utc": "2026-12-01T18:42:14.233",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -12337,7 +12337,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 9,
-          "sponsor_record_modified_utc": "2026-11-24T19:11:45.407",
+          "sponsor_record_modified_utc": "2026-12-01T18:42:14.247",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -12351,7 +12351,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 7,
-          "sponsor_record_modified_utc": "2026-11-24T19:11:45.41",
+          "sponsor_record_modified_utc": "2026-12-01T18:42:14.25",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -12366,7 +12366,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 3,
-          "sponsor_record_modified_utc": "2026-11-24T19:11:45.48",
+          "sponsor_record_modified_utc": "2026-12-01T18:42:14.257",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -12517,7 +12517,7 @@
       "introduced": "2026-03-26T00:00:00",
       "passed": "2026-11-21T00:00:00",
       "enacted": "2026-11-21T00:00:00",
-      "last_modified": "2026-11-23T13:00:48.95",
+      "last_modified": "2026-12-01T18:56:16.017",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -18033,7 +18033,7 @@
       "introduced": "2026-02-12T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-30T20:17:45.463",
+      "last_modified": "2026-12-01T23:03:38.183",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -19090,7 +19090,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-19T14:58:22.16",
+      "last_modified": "2026-12-01T07:15:29.78",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -19909,7 +19909,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-23T11:36:42.7",
+      "last_modified": "2026-12-01T18:25:58.947",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -19921,7 +19921,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 13,
-          "sponsor_record_modified_utc": "2026-11-23T11:35:56.923",
+          "sponsor_record_modified_utc": "2026-12-01T18:25:34.95",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -19936,7 +19936,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 10,
-          "sponsor_record_modified_utc": "2026-11-23T11:35:56.93",
+          "sponsor_record_modified_utc": "2026-12-01T18:25:34.957",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -21143,12 +21143,12 @@
     "77343": {
       "id": 77343,
       "number": "Res 0044-2026",
-      "title": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1679/S.561)",
+      "title": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1699A/S.9804)",
       "status": "Laid Over in Committee",
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-30T22:11:14.973",
+      "last_modified": "2026-12-01T19:51:11.44",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -21188,7 +21188,7 @@
           "date": "2026-12-03T00:00:00",
           "event": "Committee on Transportation and Infrastructure",
           "event_name": null,
-          "item_action": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, A.1679/S.561, in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation",
+          "item_action": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, A.1699A/S.9804, in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation",
           "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22911&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         }
       ],
@@ -21196,7 +21196,7 @@
         "date": "2026-12-03T00:00:00",
         "event": "Committee on Transportation and Infrastructure",
         "event_name": null,
-        "item_action": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, A.1679/S.561, in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation",
+        "item_action": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, A.1699A/S.9804, in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation",
         "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22911&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       },
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
@@ -22031,7 +22031,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-30T22:34:57.07",
+      "last_modified": "2026-12-01T18:36:08.387",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -22083,7 +22083,7 @@
       },
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77394": {
       "id": 77394,
@@ -22544,7 +22544,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77433": {
       "id": 77433,
@@ -23543,7 +23543,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-30T20:28:44.95",
+      "last_modified": "2026-12-01T23:02:28.387",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -24714,7 +24714,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-24T19:18:29.48",
+      "last_modified": "2026-12-01T18:35:57.93",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -24725,7 +24725,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 17,
-          "sponsor_record_modified_utc": "2026-11-24T19:17:14.98",
+          "sponsor_record_modified_utc": "2026-12-01T18:35:57.88",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -26979,7 +26979,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-30T21:37:12.103",
+      "last_modified": "2026-12-02T09:56:22.023",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -27046,7 +27046,7 @@
       },
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77807": {
       "id": 77807,
@@ -27438,7 +27438,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-30T15:08:13.98",
+      "last_modified": "2026-12-02T03:36:59.827",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -27491,7 +27491,7 @@
       },
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77869": {
       "id": 77869,

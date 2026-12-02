@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "tracker_id": "cb6-legislative",
   "tracker_name": "Forest Hills / Rego Park Legislative Tracker",
-  "last_checked_at": "2026-12-01T04:45:13.864274Z",
-  "last_successful_update": "2026-12-01T04:45:05.468452Z",
+  "last_checked_at": "2026-12-02T12:30:59.498282Z",
+  "last_successful_update": "2026-12-02T12:30:42.092515Z",
   "status": "healthy",
   "sources": [
     {
@@ -18,20 +18,20 @@
       "label": "Active bills",
       "value": 566,
       "unit": "count",
-      "previous_value": 563,
-      "delta": 3,
-      "observation_date": "2026-11-30",
+      "previous_value": 566,
+      "delta": 0,
+      "observation_date": "2026-12-02",
       "source_id": "nyc_council",
       "status": "current"
     },
     {
       "id": "new_this_week_count",
       "label": "New this week",
-      "value": 6,
+      "value": 5,
       "unit": "count",
-      "previous_value": 3,
-      "delta": 3,
-      "observation_date": "2026-11-30",
+      "previous_value": 6,
+      "delta": -1,
+      "observation_date": "2026-12-02",
       "source_id": "nyc_council",
       "status": "current"
     },
@@ -40,105 +40,48 @@
       "label": "Upcoming agenda actions",
       "value": 29,
       "unit": "count",
-      "previous_value": 22,
-      "delta": 7,
-      "observation_date": "2026-11-30",
+      "previous_value": 29,
+      "delta": 0,
+      "observation_date": "2026-12-02",
       "source_id": "nyc_council",
       "status": "current"
     }
   ],
   "changes": [
     {
-      "id": "44c0bddc108cbc9ca60ee4b507d958531c332a466b1cbfc9f51c13e096377f41",
-      "title": "Int 0140-2026: Newly matched bill or resolution",
-      "kind": "added",
-      "detected_at": "2026-12-01T04:45:05.468452Z",
-      "source_id": "nyc_council",
-      "record_id": "Int 0140-2026"
-    },
-    {
-      "id": "4178455cbf1982c4ae8ca36f685c39d07e2571521c869dee6402958008a23f8c",
-      "title": "Int 1029-2026: Newly matched bill or resolution",
-      "kind": "added",
-      "detected_at": "2026-12-01T04:45:05.468452Z",
-      "source_id": "nyc_council",
-      "record_id": "Int 1029-2026"
-    },
-    {
-      "id": "ddce73954d036246a77943ee3a80d66d52ba587d27af74a67b1a6724a145bc60",
-      "title": "Int 1194-2026: Newly matched bill or resolution",
-      "kind": "added",
-      "detected_at": "2026-12-01T04:45:05.468452Z",
-      "source_id": "nyc_council",
-      "record_id": "Int 1194-2026"
-    },
-    {
-      "id": "60c2fa75e1f51c3945fb5831ca411deb9026ebc76448a513b6c4b73de422a11d",
+      "id": "60313e8dc8d2bec750050f502c05884533e3cb11b9b268353b72ead36e4c5540",
       "title": "Res 0044-2026: Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure",
       "kind": "modified",
-      "detected_at": "2026-12-01T04:45:05.468452Z",
+      "detected_at": "2026-12-02T12:30:42.092515Z",
       "source_id": "nyc_council",
       "record_id": "Res 0044-2026"
     },
     {
-      "id": "1fec563bfe21e529582cca91117c0d2c069c2bde88c82d3dbe6c6550c048d84d",
-      "title": "Int 0124-2026: Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure",
+      "id": "ed8b4498554704bb296290fa81f1a3c42bb1c5be94f865571af471678fc3cd43",
+      "title": "Res 0044-2026: Future agenda item removed: 2026-12-03 · Committee on Transportation and Infrastructure",
       "kind": "modified",
-      "detected_at": "2026-12-01T04:45:05.468452Z",
+      "detected_at": "2026-12-02T12:30:42.092515Z",
       "source_id": "nyc_council",
-      "record_id": "Int 0124-2026"
+      "record_id": "Res 0044-2026"
     },
     {
-      "id": "d851e37aaa68198b2bf927c56b76993312eac8828678f0fd54cb73a9c5e0a291",
-      "title": "Int 0244-2026: Agenda added: 2026-12-02 · Committee on Consumer and Worker Protection",
+      "id": "8a19d225d55f4488b2baaa8cd8eea0e7a2bc00b13291d92ab45a78f405c89ca8",
+      "title": "Int 0852-2026: Agenda added: 2026-12-15 · Committee on Technology",
       "kind": "modified",
-      "detected_at": "2026-12-01T04:45:05.468452Z",
+      "detected_at": "2026-12-02T12:30:42.092515Z",
       "source_id": "nyc_council",
-      "record_id": "Int 0244-2026"
+      "record_id": "Int 0852-2026"
     },
     {
-      "id": "06e383cadf1ac8fb0318c57bf2364bc56ba7e71cb51f39925122fd0ee84a37ab",
-      "title": "Int 0389-2026: Agenda added: 2026-12-02 · Committee on Consumer and Worker Protection",
+      "id": "d1f884bf4cbcae20725b1dbfd43720cd87841a0020a2f7fb99b922f160b63ffa",
+      "title": "Int 0942-2026: Status: Committee → Laid Over in Committee",
       "kind": "modified",
-      "detected_at": "2026-12-01T04:45:05.468452Z",
+      "detected_at": "2026-12-02T12:30:42.092515Z",
       "source_id": "nyc_council",
-      "record_id": "Int 0389-2026"
-    },
-    {
-      "id": "233549c3e4c64a556b560142c36b6436583df3607b048cdbf967aefe570d7928",
-      "title": "Int 0988-2026: Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:45:05.468452Z",
-      "source_id": "nyc_council",
-      "record_id": "Int 0988-2026"
-    },
-    {
-      "id": "353044a7d6325bb02627975da9751adce3fd5aaac73d2a4e4eaeb6b5299a2d5b",
-      "title": "Int 0985-2026: Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:45:05.468452Z",
-      "source_id": "nyc_council",
-      "record_id": "Int 0985-2026"
-    },
-    {
-      "id": "ad6f07322cc200eac7e8fbe0c7a6c0779a270cfb1ac8b7743021ec1bfd750e69",
-      "title": "Int 1110-2026: Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure",
-      "kind": "modified",
-      "detected_at": "2026-12-01T04:45:05.468452Z",
-      "source_id": "nyc_council",
-      "record_id": "Int 1110-2026"
+      "record_id": "Int 0942-2026"
     }
   ],
   "events": [
-    {
-      "id": "035371b830c9d09890ff911b57627e6818c6d4e508d417b7024d65b88f5b2747",
-      "title": "Int 0942-2026 — Committee on Small Business",
-      "start": "2026-12-01",
-      "end": null,
-      "category": "legislative_agenda",
-      "source_id": "nyc_council",
-      "url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22831&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
-    },
     {
       "id": "8bfbb6f3c430cde0068dbea2fe4ef8ce4ffcae3928c6170c8ac373d34b941c9e",
       "title": "Int 0944-2026 — Committee on Contracts",
@@ -363,6 +306,15 @@
       "category": "legislative_agenda",
       "source_id": "nyc_council",
       "url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
+    },
+    {
+      "id": "6c9c2f6d165ad255154949cf5a1554b2ef5b60d80bd9878bdb72d1657981d831",
+      "title": "Int 0852-2026 — Committee on Technology",
+      "start": "2026-12-15",
+      "end": null,
+      "category": "legislative_agenda",
+      "source_id": "nyc_council",
+      "url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22921&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
     },
     {
       "id": "f3153a6cd6abb63d8640e585add5b577e3b0720eae1baa0bf4a25b7eb375d7fc",
@@ -1244,108 +1196,165 @@
           }
         ],
         "record_modified_utc": "2026-11-30T21:14:43.567"
+      },
+      {
+        "type": "agenda_added",
+        "number": "Res 0044-2026",
+        "title": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1699A/S.9804)",
+        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77343",
+        "description": "Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure",
+        "detected_at_utc": "2026-12-02T12:30:42.092515+00:00",
+        "introduced": "2026-01-29T00:00:00",
+        "sponsors": [
+          {
+            "member": "James F. Gennaro",
+            "district": 24,
+            "neighborhoods": [
+              "Forest Hills",
+              "Rego Park"
+            ],
+            "api_name": "James F. Gennaro",
+            "sponsor_id": 5273,
+            "sequence": 6,
+            "sponsor_record_modified_utc": "2026-11-17T20:43:24.747",
+            "role": "Co-sponsor",
+            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+            "first_seen_is_baseline": true
+          },
+          {
+            "member": "Lynn C. Schulman",
+            "district": 29,
+            "neighborhoods": [
+              "Forest Hills",
+              "Rego Park"
+            ],
+            "api_name": "Lynn C. Schulman",
+            "sponsor_id": 7818,
+            "sequence": 3,
+            "sponsor_record_modified_utc": "2026-11-17T20:43:24.763",
+            "role": "Co-sponsor",
+            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+            "first_seen_is_baseline": true
+          }
+        ],
+        "record_modified_utc": "2026-12-01T19:51:11.44"
+      },
+      {
+        "type": "agenda_removed",
+        "number": "Res 0044-2026",
+        "title": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1699A/S.9804)",
+        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77343",
+        "description": "Future agenda item removed: 2026-12-03 · Committee on Transportation and Infrastructure",
+        "detected_at_utc": "2026-12-02T12:30:42.092515+00:00",
+        "introduced": "2026-01-29T00:00:00",
+        "sponsors": [
+          {
+            "member": "James F. Gennaro",
+            "district": 24,
+            "neighborhoods": [
+              "Forest Hills",
+              "Rego Park"
+            ],
+            "api_name": "James F. Gennaro",
+            "sponsor_id": 5273,
+            "sequence": 6,
+            "sponsor_record_modified_utc": "2026-11-17T20:43:24.747",
+            "role": "Co-sponsor",
+            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+            "first_seen_is_baseline": true
+          },
+          {
+            "member": "Lynn C. Schulman",
+            "district": 29,
+            "neighborhoods": [
+              "Forest Hills",
+              "Rego Park"
+            ],
+            "api_name": "Lynn C. Schulman",
+            "sponsor_id": 7818,
+            "sequence": 3,
+            "sponsor_record_modified_utc": "2026-11-17T20:43:24.763",
+            "role": "Co-sponsor",
+            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+            "first_seen_is_baseline": true
+          }
+        ],
+        "record_modified_utc": "2026-12-01T19:51:11.44"
+      },
+      {
+        "type": "agenda_added",
+        "number": "Int 0852-2026",
+        "title": "Requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action.",
+        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78660",
+        "description": "Agenda added: 2026-12-15 · Committee on Technology",
+        "detected_at_utc": "2026-12-02T12:30:42.092515+00:00",
+        "introduced": "2026-04-16T00:00:00",
+        "sponsors": [
+          {
+            "member": "Phil Wong",
+            "district": 30,
+            "neighborhoods": [
+              "Rego Park"
+            ],
+            "api_name": "Phil Wong ",
+            "sponsor_id": 7900,
+            "sequence": 1,
+            "sponsor_record_modified_utc": "2026-04-24T19:06:48.82",
+            "role": "Co-sponsor",
+            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+            "first_seen_is_baseline": true
+          }
+        ],
+        "record_modified_utc": "2026-12-01T21:43:34.027"
+      },
+      {
+        "type": "status_changed",
+        "number": "Int 0942-2026",
+        "title": "Establishing a program to provide small businesses with technology literacy training.",
+        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79049",
+        "description": "Status: Committee → Laid Over in Committee",
+        "detected_at_utc": "2026-12-02T12:30:42.092515+00:00",
+        "introduced": "2026-06-11T00:00:00",
+        "sponsors": [
+          {
+            "member": "Lynn C. Schulman",
+            "district": 29,
+            "neighborhoods": [
+              "Forest Hills",
+              "Rego Park"
+            ],
+            "api_name": "Lynn C. Schulman",
+            "sponsor_id": 7818,
+            "sequence": 4,
+            "sponsor_record_modified_utc": "2026-12-01T19:12:37.1",
+            "role": "Co-sponsor",
+            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+            "first_seen_is_baseline": true
+          }
+        ],
+        "record_modified_utc": "2026-12-01T22:46:57.997"
       }
     ],
     "change_summary": {
       "state": "changed",
-      "previous_scan": "2026-11-30T04:17:47.716148+00:00",
-      "total": 10,
+      "previous_scan": "2026-12-01T04:45:05.468452+00:00",
+      "total": 4,
       "counts": {
-        "newly_tracked": 3,
+        "newly_tracked": 0,
         "no_longer_tracked": 0,
-        "status_changed": 0,
+        "status_changed": 1,
         "sponsorship_changed": 0,
-        "agenda_added": 7,
-        "agenda_removed": 0
+        "agenda_added": 2,
+        "agenda_removed": 1
       },
       "details": [
         {
-          "type": "newly_tracked",
-          "number": "Int 0140-2026",
-          "title": "Requiring bird friendly materials in certain existing buildings and the development of a bird friendly materials workforce.",
-          "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77431",
-          "description": "Newly matched bill or resolution",
-          "detected_at_utc": "2026-12-01T04:45:05.468452+00:00",
-          "introduced": "2026-01-29T00:00:00",
-          "sponsors": [
-            {
-              "member": "Lynn C. Schulman",
-              "district": 29,
-              "neighborhoods": [
-                "Forest Hills",
-                "Rego Park"
-              ],
-              "api_name": "Lynn C. Schulman",
-              "sponsor_id": 7818,
-              "sequence": 13,
-              "sponsor_record_modified_utc": "2026-11-30T18:49:30.26",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
-              "first_seen_is_baseline": false
-            }
-          ],
-          "record_modified_utc": "2026-11-30T18:50:50.177"
-        },
-        {
-          "type": "newly_tracked",
-          "number": "Int 1029-2026",
-          "title": "Establishing low-cost veterinary clinics.",
-          "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79407",
-          "description": "Newly matched bill or resolution",
-          "detected_at_utc": "2026-12-01T04:45:05.468452+00:00",
-          "introduced": "2026-09-10T00:00:00",
-          "sponsors": [
-            {
-              "member": "Lynn C. Schulman",
-              "district": 29,
-              "neighborhoods": [
-                "Forest Hills",
-                "Rego Park"
-              ],
-              "api_name": "Lynn C. Schulman",
-              "sponsor_id": 7818,
-              "sequence": 17,
-              "sponsor_record_modified_utc": "2026-11-30T18:51:14.71",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
-              "first_seen_is_baseline": false
-            }
-          ],
-          "record_modified_utc": "2026-11-30T19:22:26.35"
-        },
-        {
-          "type": "newly_tracked",
-          "number": "Int 1194-2026",
-          "title": "Public disclosure for proposed construction or conversion of buildings operating as shelters.",
-          "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79657",
-          "description": "Newly matched bill or resolution",
-          "detected_at_utc": "2026-12-01T04:45:05.468452+00:00",
-          "introduced": "2026-11-19T00:00:00",
-          "sponsors": [
-            {
-              "member": "Phil Wong",
-              "district": 30,
-              "neighborhoods": [
-                "Rego Park"
-              ],
-              "api_name": "Phil Wong ",
-              "sponsor_id": 7900,
-              "sequence": 4,
-              "sponsor_record_modified_utc": "2026-11-30T18:23:54.19",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
-              "first_seen_is_baseline": false
-            }
-          ],
-          "record_modified_utc": "2026-11-30T18:25:23.447"
-        },
-        {
           "type": "agenda_added",
           "number": "Res 0044-2026",
-          "title": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1679/S.561)",
+          "title": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1699A/S.9804)",
           "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77343",
           "description": "Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure",
-          "detected_at_utc": "2026-12-01T04:45:05.468452+00:00",
+          "detected_at_utc": "2026-12-02T12:30:42.092515+00:00",
           "introduced": "2026-01-29T00:00:00",
           "sponsors": [
             {
@@ -1379,112 +1388,15 @@
               "first_seen_is_baseline": true
             }
           ],
-          "record_modified_utc": "2026-11-30T22:11:14.973"
+          "record_modified_utc": "2026-12-01T19:51:11.44"
         },
         {
-          "type": "agenda_added",
-          "number": "Int 0124-2026",
-          "title": "Establishment of a task force to study options for legislation and policy relating to making street design and infrastructure safer in consideration of the increased use of, and number of collisions involving, electric bicycles and electric scooters.",
-          "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77393",
-          "description": "Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure",
-          "detected_at_utc": "2026-12-01T04:45:05.468452+00:00",
-          "introduced": "2026-01-29T00:00:00",
-          "sponsors": [
-            {
-              "member": "Lynn C. Schulman",
-              "district": 29,
-              "neighborhoods": [
-                "Forest Hills",
-                "Rego Park"
-              ],
-              "api_name": "Lynn C. Schulman",
-              "sponsor_id": 7818,
-              "sequence": 8,
-              "sponsor_record_modified_utc": "2026-11-10T20:48:30.913",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-              "first_seen_is_baseline": true
-            },
-            {
-              "member": "Shanel Thomas-Henry",
-              "district": 21,
-              "neighborhoods": [
-                "Rego Park"
-              ],
-              "api_name": "Shanel Thomas-Henry ",
-              "sponsor_id": 7898,
-              "sequence": 5,
-              "sponsor_record_modified_utc": "2026-11-10T20:48:30.923",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-              "first_seen_is_baseline": true
-            }
-          ],
-          "record_modified_utc": "2026-11-30T22:34:57.07"
-        },
-        {
-          "type": "agenda_added",
-          "number": "Int 0244-2026",
-          "title": "Requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist.",
-          "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77806",
-          "description": "Agenda added: 2026-12-02 · Committee on Consumer and Worker Protection",
-          "detected_at_utc": "2026-12-01T04:45:05.468452+00:00",
-          "introduced": "2026-01-29T00:00:00",
-          "sponsors": [
-            {
-              "member": "Shanel Thomas-Henry",
-              "district": 21,
-              "neighborhoods": [
-                "Rego Park"
-              ],
-              "api_name": "Shanel Thomas-Henry ",
-              "sponsor_id": 7898,
-              "sequence": 24,
-              "sponsor_record_modified_utc": "2026-11-10T20:30:33.263",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-              "first_seen_is_baseline": true
-            },
-            {
-              "member": "James F. Gennaro",
-              "district": 24,
-              "neighborhoods": [
-                "Forest Hills",
-                "Rego Park"
-              ],
-              "api_name": "James F. Gennaro",
-              "sponsor_id": 5273,
-              "sequence": 23,
-              "sponsor_record_modified_utc": "2026-11-10T20:30:33.267",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-              "first_seen_is_baseline": true
-            },
-            {
-              "member": "Lynn C. Schulman",
-              "district": 29,
-              "neighborhoods": [
-                "Forest Hills",
-                "Rego Park"
-              ],
-              "api_name": "Lynn C. Schulman",
-              "sponsor_id": 7818,
-              "sequence": 14,
-              "sponsor_record_modified_utc": "2026-11-10T20:30:33.283",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-              "first_seen_is_baseline": true
-            }
-          ],
-          "record_modified_utc": "2026-11-30T21:37:12.103"
-        },
-        {
-          "type": "agenda_added",
-          "number": "Int 0389-2026",
-          "title": "Requiring delivery services to verify the use of compliant mopeds by contracted delivery workers.",
-          "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77855",
-          "description": "Agenda added: 2026-12-02 · Committee on Consumer and Worker Protection",
-          "detected_at_utc": "2026-12-01T04:45:05.468452+00:00",
+          "type": "agenda_removed",
+          "number": "Res 0044-2026",
+          "title": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1699A/S.9804)",
+          "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77343",
+          "description": "Future agenda item removed: 2026-12-03 · Committee on Transportation and Infrastructure",
+          "detected_at_utc": "2026-12-02T12:30:42.092515+00:00",
           "introduced": "2026-01-29T00:00:00",
           "sponsors": [
             {
@@ -1497,11 +1409,64 @@
               "api_name": "James F. Gennaro",
               "sponsor_id": 5273,
               "sequence": 6,
-              "sponsor_record_modified_utc": "2026-11-17T20:45:03.75",
+              "sponsor_record_modified_utc": "2026-11-17T20:43:24.747",
               "role": "Co-sponsor",
               "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
               "first_seen_is_baseline": true
             },
+            {
+              "member": "Lynn C. Schulman",
+              "district": 29,
+              "neighborhoods": [
+                "Forest Hills",
+                "Rego Park"
+              ],
+              "api_name": "Lynn C. Schulman",
+              "sponsor_id": 7818,
+              "sequence": 3,
+              "sponsor_record_modified_utc": "2026-11-17T20:43:24.763",
+              "role": "Co-sponsor",
+              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+              "first_seen_is_baseline": true
+            }
+          ],
+          "record_modified_utc": "2026-12-01T19:51:11.44"
+        },
+        {
+          "type": "agenda_added",
+          "number": "Int 0852-2026",
+          "title": "Requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action.",
+          "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78660",
+          "description": "Agenda added: 2026-12-15 · Committee on Technology",
+          "detected_at_utc": "2026-12-02T12:30:42.092515+00:00",
+          "introduced": "2026-04-16T00:00:00",
+          "sponsors": [
+            {
+              "member": "Phil Wong",
+              "district": 30,
+              "neighborhoods": [
+                "Rego Park"
+              ],
+              "api_name": "Phil Wong ",
+              "sponsor_id": 7900,
+              "sequence": 1,
+              "sponsor_record_modified_utc": "2026-04-24T19:06:48.82",
+              "role": "Co-sponsor",
+              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+              "first_seen_is_baseline": true
+            }
+          ],
+          "record_modified_utc": "2026-12-01T21:43:34.027"
+        },
+        {
+          "type": "status_changed",
+          "number": "Int 0942-2026",
+          "title": "Establishing a program to provide small businesses with technology literacy training.",
+          "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79049",
+          "description": "Status: Committee → Laid Over in Committee",
+          "detected_at_utc": "2026-12-02T12:30:42.092515+00:00",
+          "introduced": "2026-06-11T00:00:00",
+          "sponsors": [
             {
               "member": "Lynn C. Schulman",
               "district": 29,
@@ -1512,143 +1477,18 @@
               "api_name": "Lynn C. Schulman",
               "sponsor_id": 7818,
               "sequence": 4,
-              "sponsor_record_modified_utc": "2026-11-17T20:45:03.757",
+              "sponsor_record_modified_utc": "2026-12-01T19:12:37.1",
               "role": "Co-sponsor",
               "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
               "first_seen_is_baseline": true
             }
           ],
-          "record_modified_utc": "2026-11-30T15:08:13.98"
-        },
-        {
-          "type": "agenda_added",
-          "number": "Int 0988-2026",
-          "title": "Prohibiting the advertisement of limited use motorcycles, motorcycles, and motorized scooters as powered bicycles or powered mobility devices and related outreach.",
-          "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79300",
-          "description": "Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure",
-          "detected_at_utc": "2026-12-01T04:45:05.468452+00:00",
-          "introduced": "2026-08-13T00:00:00",
-          "sponsors": [
-            {
-              "member": "James F. Gennaro",
-              "district": 24,
-              "neighborhoods": [
-                "Forest Hills",
-                "Rego Park"
-              ],
-              "api_name": "James F. Gennaro",
-              "sponsor_id": 5273,
-              "sequence": 7,
-              "sponsor_record_modified_utc": "2026-11-17T19:36:40.3",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-              "first_seen_is_baseline": true
-            },
-            {
-              "member": "Lynn C. Schulman",
-              "district": 29,
-              "neighborhoods": [
-                "Forest Hills",
-                "Rego Park"
-              ],
-              "api_name": "Lynn C. Schulman",
-              "sponsor_id": 7818,
-              "sequence": 3,
-              "sponsor_record_modified_utc": "2026-11-17T19:36:40.327",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-              "first_seen_is_baseline": true
-            }
-          ],
-          "record_modified_utc": "2026-11-26T11:31:11.763"
-        },
-        {
-          "type": "agenda_added",
-          "number": "Int 0985-2026",
-          "title": "Establishment of a trade-in program concerning powered bicycles.",
-          "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79301",
-          "description": "Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure",
-          "detected_at_utc": "2026-12-01T04:45:05.468452+00:00",
-          "introduced": "2026-08-13T00:00:00",
-          "sponsors": [
-            {
-              "member": "Lynn C. Schulman",
-              "district": 29,
-              "neighborhoods": [
-                "Forest Hills",
-                "Rego Park"
-              ],
-              "api_name": "Lynn C. Schulman",
-              "sponsor_id": 7818,
-              "sequence": 3,
-              "sponsor_record_modified_utc": "2026-09-15T19:40:45.613",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-              "first_seen_is_baseline": true
-            }
-          ],
-          "record_modified_utc": "2026-11-25T22:45:06.18"
-        },
-        {
-          "type": "agenda_added",
-          "number": "Int 1110-2026",
-          "title": "Prohibiting the operation of class three bicycles with electric assist.",
-          "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79314",
-          "description": "Agenda added: 2026-12-03 · Committee on Transportation and Infrastructure",
-          "detected_at_utc": "2026-12-01T04:45:05.468452+00:00",
-          "introduced": "2026-10-08T00:00:00",
-          "sponsors": [
-            {
-              "member": "James F. Gennaro",
-              "district": 24,
-              "neighborhoods": [
-                "Forest Hills",
-                "Rego Park"
-              ],
-              "api_name": "James F. Gennaro",
-              "sponsor_id": 5273,
-              "sequence": 11,
-              "sponsor_record_modified_utc": "2026-11-17T19:38:47.673",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-              "first_seen_is_baseline": true
-            },
-            {
-              "member": "Lynn C. Schulman",
-              "district": 29,
-              "neighborhoods": [
-                "Forest Hills",
-                "Rego Park"
-              ],
-              "api_name": "Lynn C. Schulman",
-              "sponsor_id": 7818,
-              "sequence": 7,
-              "sponsor_record_modified_utc": "2026-11-17T19:38:47.683",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-              "first_seen_is_baseline": true
-            },
-            {
-              "member": "Phil Wong",
-              "district": 30,
-              "neighborhoods": [
-                "Rego Park"
-              ],
-              "api_name": "Phil Wong ",
-              "sponsor_id": 7900,
-              "sequence": 2,
-              "sponsor_record_modified_utc": "2026-11-17T19:38:47.7",
-              "role": "Co-sponsor",
-              "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-              "first_seen_is_baseline": true
-            }
-          ],
-          "record_modified_utc": "2026-11-30T21:14:43.567"
+          "record_modified_utc": "2026-12-01T22:46:57.997"
         }
       ],
       "details_truncated": 0
     },
-    "generated_at_utc": "2026-12-01T04:45:05.468452+00:00",
+    "generated_at_utc": "2026-12-02T12:30:42.092515+00:00",
     "source": "NYC Council Legistar API",
     "scope": "Current-year 2026 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
     "roster_as_of": "2026-11-21",
@@ -1658,64 +1498,16 @@
     },
     "data_health": {
       "matters_scanned": 1952,
-      "sponsor_records_refreshed": 129,
+      "sponsor_records_refreshed": 77,
       "local_sponsored_matters": 685,
-      "events_scanned": 61,
+      "events_scanned": 57,
       "upcoming_actions_linked": 29,
       "historical_roster_verified": false
     },
     "active_count": 566,
-    "new_this_week_count": 6,
+    "new_this_week_count": 5,
     "upcoming_actions_count": 29,
     "active": [
-      {
-        "id": 79049,
-        "number": "Int 0942-2026",
-        "title": "Establishing a program to provide small businesses with technology literacy training.",
-        "status": "Committee",
-        "introduced": "2026-06-11T00:00:00",
-        "passed": null,
-        "enacted": null,
-        "last_modified": "2026-11-30T21:00:47.383",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 4,
-            "sponsor_record_modified_utc": "2026-07-14T21:32:30.953",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79049",
-        "active": true,
-        "upcoming_actions": [
-          {
-            "date": "2026-12-01T00:00:00",
-            "event": "Committee on Small Business",
-            "event_name": null,
-            "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to establishing a program to provide small businesses with technology literacy training",
-            "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22831&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
-          }
-        ],
-        "next_action": {
-          "date": "2026-12-01T00:00:00",
-          "event": "Committee on Small Business",
-          "event_name": null,
-          "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to establishing a program to provide small businesses with technology literacy training",
-          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22831&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
-        },
-        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-        "first_seen_is_baseline": true,
-        "changed_this_scan": false
-      },
       {
         "id": 77565,
         "number": "Int 0309-2026",
@@ -1724,7 +1516,7 @@
         "introduced": "2026-01-29T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-30T20:28:44.95",
+        "last_modified": "2026-12-01T23:02:28.387",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -1779,7 +1571,7 @@
         "introduced": "2026-01-29T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-30T21:37:12.103",
+        "last_modified": "2026-12-02T09:56:22.023",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -1846,7 +1638,7 @@
         },
         "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
         "first_seen_is_baseline": true,
-        "changed_this_scan": true
+        "changed_this_scan": false
       },
       {
         "id": 77855,
@@ -1856,7 +1648,7 @@
         "introduced": "2026-01-29T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-30T15:08:13.98",
+        "last_modified": "2026-12-02T03:36:59.827",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -1909,7 +1701,7 @@
         },
         "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
         "first_seen_is_baseline": true,
-        "changed_this_scan": true
+        "changed_this_scan": false
       },
       {
         "id": 78123,
@@ -1919,7 +1711,7 @@
         "introduced": "2026-02-12T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-30T20:17:45.463",
+        "last_modified": "2026-12-01T23:03:38.183",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -1973,7 +1765,7 @@
         "introduced": "2026-06-11T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-30T20:17:56.613",
+        "last_modified": "2026-12-01T23:02:55.967",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -2023,12 +1815,12 @@
       {
         "id": 77343,
         "number": "Res 0044-2026",
-        "title": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1679/S.561)",
+        "title": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1699A/S.9804)",
         "status": "Laid Over in Committee",
         "introduced": "2026-01-29T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-30T22:11:14.973",
+        "last_modified": "2026-12-01T19:51:11.44",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -2068,7 +1860,7 @@
             "date": "2026-12-03T00:00:00",
             "event": "Committee on Transportation and Infrastructure",
             "event_name": null,
-            "item_action": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, A.1679/S.561, in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation",
+            "item_action": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, A.1699A/S.9804, in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation",
             "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22911&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
           }
         ],
@@ -2076,7 +1868,7 @@
           "date": "2026-12-03T00:00:00",
           "event": "Committee on Transportation and Infrastructure",
           "event_name": null,
-          "item_action": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, A.1679/S.561, in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation",
+          "item_action": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, A.1699A/S.9804, in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation",
           "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22911&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
         },
         "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
@@ -2091,7 +1883,7 @@
         "introduced": "2026-01-29T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-30T22:34:57.07",
+        "last_modified": "2026-12-01T18:36:08.387",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -2143,7 +1935,7 @@
         },
         "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
         "first_seen_is_baseline": true,
-        "changed_this_scan": true
+        "changed_this_scan": false
       },
       {
         "id": 79041,
@@ -2153,7 +1945,7 @@
         "introduced": "2026-06-11T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-30T18:30:44.737",
+        "last_modified": "2026-12-01T18:46:43.063",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -2215,7 +2007,7 @@
         "introduced": "2026-08-13T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-26T11:31:11.763",
+        "last_modified": "2026-12-01T18:36:29.183",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -2268,7 +2060,7 @@
         },
         "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
         "first_seen_is_baseline": true,
-        "changed_this_scan": true
+        "changed_this_scan": false
       },
       {
         "id": 79301,
@@ -2278,7 +2070,7 @@
         "introduced": "2026-08-13T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-25T22:45:06.18",
+        "last_modified": "2026-12-01T18:36:15.98",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -2316,7 +2108,7 @@
         },
         "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
         "first_seen_is_baseline": true,
-        "changed_this_scan": true
+        "changed_this_scan": false
       },
       {
         "id": 79314,
@@ -2326,7 +2118,7 @@
         "introduced": "2026-10-08T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-30T21:14:43.567",
+        "last_modified": "2026-12-01T18:36:38.143",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -2393,7 +2185,7 @@
         },
         "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
         "first_seen_is_baseline": true,
-        "changed_this_scan": true
+        "changed_this_scan": false
       },
       {
         "id": 77992,
@@ -2883,6 +2675,53 @@
         "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
         "first_seen_is_baseline": true,
         "changed_this_scan": false
+      },
+      {
+        "id": 78660,
+        "number": "Int 0852-2026",
+        "title": "Requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action.",
+        "status": "Committee",
+        "introduced": "2026-04-16T00:00:00",
+        "passed": null,
+        "enacted": null,
+        "last_modified": "2026-12-01T21:43:34.027",
+        "sponsors": [
+          {
+            "member": "Phil Wong",
+            "district": 30,
+            "neighborhoods": [
+              "Rego Park"
+            ],
+            "api_name": "Phil Wong ",
+            "sponsor_id": 7900,
+            "sequence": 1,
+            "sponsor_record_modified_utc": "2026-04-24T19:06:48.82",
+            "role": "Co-sponsor",
+            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+            "first_seen_is_baseline": true
+          }
+        ],
+        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78660",
+        "active": true,
+        "upcoming_actions": [
+          {
+            "date": "2026-12-15T00:00:00",
+            "event": "Committee on Technology",
+            "event_name": null,
+            "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action",
+            "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22921&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
+          }
+        ],
+        "next_action": {
+          "date": "2026-12-15T00:00:00",
+          "event": "Committee on Technology",
+          "event_name": null,
+          "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action",
+          "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22921&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
+        },
+        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+        "first_seen_is_baseline": true,
+        "changed_this_scan": true
       },
       {
         "id": 78361,
@@ -4067,7 +3906,7 @@
         "introduced": "2026-01-29T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-23T11:36:42.7",
+        "last_modified": "2026-12-01T18:25:58.947",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -4079,7 +3918,7 @@
             "api_name": "James F. Gennaro",
             "sponsor_id": 5273,
             "sequence": 13,
-            "sponsor_record_modified_utc": "2026-11-23T11:35:56.923",
+            "sponsor_record_modified_utc": "2026-12-01T18:25:34.95",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -4094,7 +3933,7 @@
             "api_name": "Lynn C. Schulman",
             "sponsor_id": 7818,
             "sequence": 10,
-            "sponsor_record_modified_utc": "2026-11-23T11:35:56.93",
+            "sponsor_record_modified_utc": "2026-12-01T18:25:34.957",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -6281,7 +6120,7 @@
         "next_action": null,
         "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
         "first_seen_is_baseline": false,
-        "changed_this_scan": true
+        "changed_this_scan": false
       },
       {
         "id": 77433,
@@ -8150,7 +7989,7 @@
         "introduced": "2026-01-29T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-24T19:18:29.48",
+        "last_modified": "2026-12-01T18:35:57.93",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -8161,7 +8000,7 @@
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
             "sequence": 17,
-            "sponsor_record_modified_utc": "2026-11-24T19:17:14.98",
+            "sponsor_record_modified_utc": "2026-12-01T18:35:57.88",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -14683,7 +14522,7 @@
         "introduced": "2026-03-26T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-24T19:19:50.747",
+        "last_modified": "2026-12-01T18:34:18.873",
         "sponsors": [
           {
             "member": "Phil Wong",
@@ -14694,7 +14533,7 @@
             "api_name": "Phil Wong ",
             "sponsor_id": 7900,
             "sequence": 6,
-            "sponsor_record_modified_utc": "2026-11-24T19:18:45.347",
+            "sponsor_record_modified_utc": "2026-12-01T18:34:18.827",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -15196,7 +15035,7 @@
         "introduced": "2026-03-26T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-24T19:12:54.533",
+        "last_modified": "2026-12-01T18:43:03.48",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -15207,7 +15046,7 @@
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
             "sequence": 16,
-            "sponsor_record_modified_utc": "2026-11-24T19:11:45.39",
+            "sponsor_record_modified_utc": "2026-12-01T18:42:14.233",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -15222,7 +15061,7 @@
             "api_name": "Lynn C. Schulman",
             "sponsor_id": 7818,
             "sequence": 9,
-            "sponsor_record_modified_utc": "2026-11-24T19:11:45.407",
+            "sponsor_record_modified_utc": "2026-12-01T18:42:14.247",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -15236,7 +15075,7 @@
             "api_name": "Phil Wong ",
             "sponsor_id": 7900,
             "sequence": 7,
-            "sponsor_record_modified_utc": "2026-11-24T19:11:45.41",
+            "sponsor_record_modified_utc": "2026-12-01T18:42:14.25",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -15251,7 +15090,7 @@
             "api_name": "James F. Gennaro",
             "sponsor_id": 5273,
             "sequence": 3,
-            "sponsor_record_modified_utc": "2026-11-24T19:11:45.48",
+            "sponsor_record_modified_utc": "2026-12-01T18:42:14.257",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -15910,7 +15749,7 @@
         "introduced": "2026-04-16T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-24T20:36:00.493",
+        "last_modified": "2026-12-01T18:38:27.193",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -15921,7 +15760,7 @@
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
             "sequence": 6,
-            "sponsor_record_modified_utc": "2026-11-24T20:35:12.767",
+            "sponsor_record_modified_utc": "2026-12-01T18:37:55.743",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -16138,39 +15977,6 @@
           }
         ],
         "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78655",
-        "active": true,
-        "upcoming_actions": [],
-        "next_action": null,
-        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-        "first_seen_is_baseline": true,
-        "changed_this_scan": false
-      },
-      {
-        "id": 78660,
-        "number": "Int 0852-2026",
-        "title": "Requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action.",
-        "status": "Committee",
-        "introduced": "2026-04-16T00:00:00",
-        "passed": null,
-        "enacted": null,
-        "last_modified": "2026-05-27T20:06:50.95",
-        "sponsors": [
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-04-24T19:06:48.82",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78660",
         "active": true,
         "upcoming_actions": [],
         "next_action": null,
@@ -16559,7 +16365,7 @@
         "introduced": "2026-04-30T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-24T19:14:21.757",
+        "last_modified": "2026-12-01T18:41:36.01",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -16570,7 +16376,7 @@
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
             "sequence": 13,
-            "sponsor_record_modified_utc": "2026-11-24T19:13:11.573",
+            "sponsor_record_modified_utc": "2026-12-01T18:39:44.57",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -18549,7 +18355,7 @@
         "introduced": "2026-06-11T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-10-29T19:42:56.497",
+        "last_modified": "2026-12-01T18:33:43.817",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -18814,7 +18620,7 @@
         "introduced": "2026-06-11T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-30T21:15:45.143",
+        "last_modified": "2026-12-01T15:17:15.03",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -18826,7 +18632,7 @@
             "api_name": "Lynn C. Schulman",
             "sponsor_id": 7818,
             "sequence": 4,
-            "sponsor_record_modified_utc": "2026-11-30T21:14:49.43",
+            "sponsor_record_modified_utc": "2026-12-01T15:16:30.38",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -18907,6 +18713,40 @@
         "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
         "first_seen_is_baseline": true,
         "changed_this_scan": false
+      },
+      {
+        "id": 79049,
+        "number": "Int 0942-2026",
+        "title": "Establishing a program to provide small businesses with technology literacy training.",
+        "status": "Laid Over in Committee",
+        "introduced": "2026-06-11T00:00:00",
+        "passed": null,
+        "enacted": null,
+        "last_modified": "2026-12-01T22:46:57.997",
+        "sponsors": [
+          {
+            "member": "Lynn C. Schulman",
+            "district": 29,
+            "neighborhoods": [
+              "Forest Hills",
+              "Rego Park"
+            ],
+            "api_name": "Lynn C. Schulman",
+            "sponsor_id": 7818,
+            "sequence": 4,
+            "sponsor_record_modified_utc": "2026-12-01T19:12:37.1",
+            "role": "Co-sponsor",
+            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+            "first_seen_is_baseline": true
+          }
+        ],
+        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79049",
+        "active": true,
+        "upcoming_actions": [],
+        "next_action": null,
+        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+        "first_seen_is_baseline": true,
+        "changed_this_scan": true
       },
       {
         "id": 79050,
@@ -19944,7 +19784,7 @@
         "introduced": "2026-08-13T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-24T19:46:59.26",
+        "last_modified": "2026-12-01T18:52:24.01",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -19956,7 +19796,7 @@
             "api_name": "James F. Gennaro",
             "sponsor_id": 5273,
             "sequence": 0,
-            "sponsor_record_modified_utc": "2026-11-24T19:46:04.89",
+            "sponsor_record_modified_utc": "2026-12-01T18:50:20.087",
             "role": "Prime sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -20026,7 +19866,7 @@
         "introduced": "2026-08-13T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-26T11:39:53.277",
+        "last_modified": "2026-12-01T15:42:20.257",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -20038,7 +19878,7 @@
             "api_name": "James F. Gennaro",
             "sponsor_id": 5273,
             "sequence": 16,
-            "sponsor_record_modified_utc": "2026-11-26T11:38:47.867",
+            "sponsor_record_modified_utc": "2026-12-01T15:41:45.86",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-25T23:08:09.868506+00:00",
             "first_seen_is_baseline": false
@@ -20052,7 +19892,7 @@
             "api_name": "Phil Wong ",
             "sponsor_id": 7900,
             "sequence": 4,
-            "sponsor_record_modified_utc": "2026-11-26T11:38:47.887",
+            "sponsor_record_modified_utc": "2026-12-01T15:41:45.9",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -20646,7 +20486,7 @@
         "introduced": "2026-09-10T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-24T19:20:56.153",
+        "last_modified": "2026-12-01T18:53:57.49",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -20657,7 +20497,7 @@
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
             "sequence": 6,
-            "sponsor_record_modified_utc": "2026-11-24T19:20:03.373",
+            "sponsor_record_modified_utc": "2026-12-01T18:52:47.54",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -20672,7 +20512,7 @@
             "api_name": "James F. Gennaro",
             "sponsor_id": 5273,
             "sequence": 0,
-            "sponsor_record_modified_utc": "2026-11-24T19:20:03.39",
+            "sponsor_record_modified_utc": "2026-12-01T18:52:47.55",
             "role": "Prime sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -21530,7 +21370,7 @@
         "next_action": null,
         "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
         "first_seen_is_baseline": false,
-        "changed_this_scan": true
+        "changed_this_scan": false
       },
       {
         "id": 79412,
@@ -21836,7 +21676,7 @@
         "introduced": "2026-09-24T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-25T16:03:54.417",
+        "last_modified": "2026-12-01T18:45:05.327",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -21848,7 +21688,7 @@
             "api_name": "Lynn C. Schulman",
             "sponsor_id": 7818,
             "sequence": 6,
-            "sponsor_record_modified_utc": "2026-11-18T21:27:05.533",
+            "sponsor_record_modified_utc": "2026-12-01T18:45:05.31",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -21862,7 +21702,7 @@
             "api_name": "Phil Wong ",
             "sponsor_id": 7900,
             "sequence": 5,
-            "sponsor_record_modified_utc": "2026-11-18T21:27:05.54",
+            "sponsor_record_modified_utc": "2026-12-01T18:45:05.313",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -22151,7 +21991,7 @@
         "introduced": "2026-09-24T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-10T15:28:26.68",
+        "last_modified": "2026-12-01T18:34:10.777",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -22398,7 +22238,7 @@
         "introduced": "2026-10-08T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-10-29T19:43:25.573",
+        "last_modified": "2026-12-01T18:34:26.12",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -23210,7 +23050,7 @@
         "introduced": "2026-11-12T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-27T13:41:57.66",
+        "last_modified": "2026-12-01T20:26:39.963",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -23221,7 +23061,7 @@
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
             "sequence": 11,
-            "sponsor_record_modified_utc": "2026-11-27T13:41:13.897",
+            "sponsor_record_modified_utc": "2026-12-01T20:25:57.803",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -23236,7 +23076,7 @@
             "api_name": "Lynn C. Schulman",
             "sponsor_id": 7818,
             "sequence": 4,
-            "sponsor_record_modified_utc": "2026-11-27T13:41:13.92",
+            "sponsor_record_modified_utc": "2026-12-01T20:25:57.84",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -23324,7 +23164,7 @@
         "introduced": "2026-11-12T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-19T14:19:08.423",
+        "last_modified": "2026-12-01T18:49:01.403",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -23335,7 +23175,7 @@
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
             "sequence": 1,
-            "sponsor_record_modified_utc": "2026-11-13T17:19:13.407",
+            "sponsor_record_modified_utc": "2026-12-01T18:49:01.4",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -23515,7 +23355,7 @@
         "next_action": null,
         "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
         "first_seen_is_baseline": false,
-        "changed_this_scan": true
+        "changed_this_scan": false
       },
       {
         "id": 79674,
@@ -23893,83 +23733,6 @@
         "next_action": null,
         "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
         "first_seen_is_baseline": false,
-        "changed_this_scan": true
-      },
-      {
-        "id": 79732,
-        "number": "Int 1198-2026",
-        "title": "Notifying local elected officials of certain stop work orders.",
-        "status": "Committee",
-        "introduced": "2026-11-19T00:00:00",
-        "passed": null,
-        "enacted": null,
-        "last_modified": "2026-11-25T14:17:12.553",
-        "sponsors": [
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 22,
-            "sponsor_record_modified_utc": "2026-11-25T14:08:20.933",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T23:29:43.907071+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 10,
-            "sponsor_record_modified_utc": "2026-11-25T14:08:21.01",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-11-25T14:08:21.08",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-11-25T14:08:21.09",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79732",
-        "active": true,
-        "upcoming_actions": [],
-        "next_action": null,
-        "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-        "first_seen_is_baseline": true,
         "changed_this_scan": false
       },
       {
@@ -24052,7 +23815,7 @@
         "next_action": null,
         "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
         "first_seen_is_baseline": false,
-        "changed_this_scan": true
+        "changed_this_scan": false
       },
       {
         "id": 79250,
@@ -24062,7 +23825,7 @@
         "introduced": "2026-08-13T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-11-26T11:39:53.277",
+        "last_modified": "2026-12-01T15:42:20.257",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -24074,7 +23837,7 @@
             "api_name": "James F. Gennaro",
             "sponsor_id": 5273,
             "sequence": 16,
-            "sponsor_record_modified_utc": "2026-11-26T11:38:47.867",
+            "sponsor_record_modified_utc": "2026-12-01T15:41:45.86",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-25T23:08:09.868506+00:00",
             "first_seen_is_baseline": false
@@ -24088,7 +23851,7 @@
             "api_name": "Phil Wong ",
             "sponsor_id": 7900,
             "sequence": 4,
-            "sponsor_record_modified_utc": "2026-11-26T11:38:47.887",
+            "sponsor_record_modified_utc": "2026-12-01T15:41:45.9",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -24134,39 +23897,10 @@
         "next_action": null,
         "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
         "first_seen_is_baseline": false,
-        "changed_this_scan": true
+        "changed_this_scan": false
       }
     ],
     "upcoming_actions": [
-      {
-        "bill": "Int 0942-2026",
-        "title": "Establishing a program to provide small businesses with technology literacy training.",
-        "bill_url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79049",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 4,
-            "sponsor_record_modified_utc": "2026-07-14T21:32:30.953",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "introduced": "2026-06-11T00:00:00",
-        "changed_this_scan": false,
-        "date": "2026-12-01T00:00:00",
-        "event": "Committee on Small Business",
-        "event_name": null,
-        "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to establishing a program to provide small businesses with technology literacy training",
-        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22831&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
-      },
       {
         "bill": "Int 0944-2026",
         "title": "Discounted bike share rate for CUNY students.",
@@ -24390,7 +24124,7 @@
           }
         ],
         "introduced": "2026-01-29T00:00:00",
-        "changed_this_scan": true,
+        "changed_this_scan": false,
         "date": "2026-12-02T00:00:00",
         "event": "Committee on Consumer and Worker Protection",
         "event_name": null,
@@ -24434,7 +24168,7 @@
           }
         ],
         "introduced": "2026-01-29T00:00:00",
-        "changed_this_scan": true,
+        "changed_this_scan": false,
         "date": "2026-12-02T00:00:00",
         "event": "Committee on Consumer and Worker Protection",
         "event_name": null,
@@ -24492,7 +24226,7 @@
           }
         ],
         "introduced": "2026-10-08T00:00:00",
-        "changed_this_scan": true,
+        "changed_this_scan": false,
         "date": "2026-12-03T00:00:00",
         "event": "Committee on Transportation and Infrastructure",
         "event_name": null,
@@ -24536,7 +24270,7 @@
           }
         ],
         "introduced": "2026-08-13T00:00:00",
-        "changed_this_scan": true,
+        "changed_this_scan": false,
         "date": "2026-12-03T00:00:00",
         "event": "Committee on Transportation and Infrastructure",
         "event_name": null,
@@ -24565,7 +24299,7 @@
           }
         ],
         "introduced": "2026-08-13T00:00:00",
-        "changed_this_scan": true,
+        "changed_this_scan": false,
         "date": "2026-12-03T00:00:00",
         "event": "Committee on Transportation and Infrastructure",
         "event_name": null,
@@ -24617,7 +24351,7 @@
       },
       {
         "bill": "Res 0044-2026",
-        "title": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1679/S.561)",
+        "title": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1699A/S.9804)",
         "bill_url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77343",
         "sponsors": [
           {
@@ -24656,7 +24390,7 @@
         "date": "2026-12-03T00:00:00",
         "event": "Committee on Transportation and Infrastructure",
         "event_name": null,
-        "item_action": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, A.1679/S.561, in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation",
+        "item_action": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, A.1699A/S.9804, in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation",
         "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22911&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       },
       {
@@ -24695,7 +24429,7 @@
           }
         ],
         "introduced": "2026-01-29T00:00:00",
-        "changed_this_scan": true,
+        "changed_this_scan": false,
         "date": "2026-12-03T00:00:00",
         "event": "Committee on Transportation and Infrastructure",
         "event_name": null,
@@ -25116,6 +24850,34 @@
         "event_name": null,
         "item_action": "A Local Law to amend the New York city charter, in relation to records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities",
         "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
+      },
+      {
+        "bill": "Int 0852-2026",
+        "title": "Requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action.",
+        "bill_url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78660",
+        "sponsors": [
+          {
+            "member": "Phil Wong",
+            "district": 30,
+            "neighborhoods": [
+              "Rego Park"
+            ],
+            "api_name": "Phil Wong ",
+            "sponsor_id": 7900,
+            "sequence": 1,
+            "sponsor_record_modified_utc": "2026-04-24T19:06:48.82",
+            "role": "Co-sponsor",
+            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+            "first_seen_is_baseline": true
+          }
+        ],
+        "introduced": "2026-04-16T00:00:00",
+        "changed_this_scan": true,
+        "date": "2026-12-15T00:00:00",
+        "event": "Committee on Technology",
+        "event_name": null,
+        "item_action": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action",
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22921&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
       },
       {
         "bill": "Int 1047-2026",
