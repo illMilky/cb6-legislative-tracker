@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T22:01:55.729552+00:00",
+  "generated_at_utc": "2026-12-04T23:37:46.772616+00:00",
   "records": {
     "76096": {
       "last_modified": "2026-11-20T16:07:32.533",
@@ -1675,7 +1675,7 @@
       "date_schema": 1
     },
     "79449": {
-      "last_modified": "2026-11-20T15:56:54.5",
+      "last_modified": "2026-12-04T22:04:51.983",
       "sponsors": [],
       "date_schema": 1
     },
@@ -2235,7 +2235,7 @@
       "date_schema": 1
     },
     "79387": {
-      "last_modified": "2026-11-10T15:28:28.077",
+      "last_modified": "2026-12-04T22:05:05.29",
       "sponsors": [],
       "date_schema": 1
     },

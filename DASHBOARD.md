@@ -2,27 +2,15 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Dec 04, 2026 at 05:01 PM EST
+**Last verified:** Dec 04, 2026 at 06:37 PM EST
 
-**CHANGED — 4 change(s) since previous scan**
-
-Newly tracked: 1, Sponsorship changes: 3
+**NO CHANGES since previous scan**
 
 
 **Active:** 577 · **New this week:** 28 · **Scheduled bills:** 14 · **Agenda actions:** 22
 
 > Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
 
-## Changes since previous scan
-
-- **NEW CHANGE** — [Int 0460-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77771): Newly matched bill or resolution · Official introduction: Jan 29, 2026
-  - Shanel Thomas-Henry (District 21, Co-sponsor)
-- **NEW CHANGE** — [Res 0593-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79241): Added: Shanel Thomas-Henry (Co-sponsor) · Official change date unavailable
-  - Shanel Thomas-Henry (District 21, Co-sponsor); James F. Gennaro (District 24, Prime sponsor)
-- **NEW CHANGE** — [Int 1012-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250): Added: Shanel Thomas-Henry (Co-sponsor) · Official change date unavailable
-  - Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor)
-- **NEW CHANGE** — [Int 1209-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79877): Added: Shanel Thomas-Henry (Co-sponsor) · Official change date unavailable
-  - Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor)
 
 ## Upcoming agenda actions
 
@@ -207,7 +195,7 @@ Newly tracked: 1, Sponsorship changes: 3
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
-- **[Int 1209-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79877) — Daily testing of 911 emergency assistance systems and requiring public notification of 911 outages and alternative methods of contacting public safety personnel in the event of a 911 outage.** — NEW CHANGE
+- **[Int 1209-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79877) — Daily testing of 911 emergency assistance systems and requiring public notification of 911 outages and alternative methods of contacting public safety personnel in the event of a 911 outage.**
   - Introduced: Dec 03, 2026 · Status: Committee
   - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
@@ -242,12 +230,12 @@ Newly tracked: 1, Sponsorship changes: 3
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
-- **[Res 0593-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79241) — Expand authorizing language for the Commercial Property Assessed Clean Energy (“C-PACE”) Program (S.1335-B/A.5404-B).** — NEW CHANGE
+- **[Res 0593-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79241) — Expand authorizing language for the Commercial Property Assessed Clean Energy (“C-PACE”) Program (S.1335-B/A.5404-B).**
   - Introduced: Aug 13, 2026 · Status: Committee
   - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); James F. Gennaro (District 24, Prime sponsor)
   - Next confirmed agenda item: Not scheduled
 
-- **[Int 1012-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250) — Establishing a 9/11 week of service.** — NEW CHANGE
+- **[Int 1012-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250) — Establishing a 9/11 week of service.**
   - Introduced: Aug 13, 2026 · Status: Committee
   - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
@@ -272,7 +260,7 @@ Newly tracked: 1, Sponsorship changes: 3
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
-- **[Int 0460-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77771) — Abolishing the criminal group database and prohibiting the establishment of a successor database.** — NEW CHANGE
+- **[Int 0460-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77771) — Abolishing the criminal group database and prohibiting the establishment of a successor database.**
   - Introduced: Jan 29, 2026 · Status: Committee
   - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
   - Next confirmed agenda item: Not scheduled

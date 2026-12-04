@@ -3704,214 +3704,21 @@
     }
   ],
   "change_summary": {
-    "state": "changed",
-    "previous_scan": "2026-12-04T11:33:50.474366+00:00",
-    "total": 4,
+    "state": "no_changes",
+    "previous_scan": "2026-12-04T22:01:55.729552+00:00",
+    "total": 0,
     "counts": {
-      "newly_tracked": 1,
+      "newly_tracked": 0,
       "no_longer_tracked": 0,
       "status_changed": 0,
-      "sponsorship_changed": 3,
+      "sponsorship_changed": 0,
       "agenda_added": 0,
       "agenda_removed": 0
     },
-    "details": [
-      {
-        "type": "newly_tracked",
-        "number": "Int 0460-2026",
-        "title": "Abolishing the criminal group database and prohibiting the establishment of a successor database.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77771",
-        "description": "Newly matched bill or resolution",
-        "detected_at_utc": "2026-12-04T22:01:55.729552+00:00",
-        "introduced": "2026-01-29T00:00:00",
-        "sponsors": [
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 27,
-            "sponsor_record_modified_utc": "2026-12-04T14:11:21.4",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-04T14:12:02.62"
-      },
-      {
-        "type": "sponsorship_changed",
-        "number": "Res 0593-2026",
-        "title": "Expand authorizing language for the Commercial Property Assessed Clean Energy (\u201cC-PACE\u201d) Program (S.1335-B/A.5404-B).",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79241",
-        "description": "Added: Shanel Thomas-Henry (Co-sponsor)",
-        "detected_at_utc": "2026-12-04T22:01:55.729552+00:00",
-        "introduced": "2026-08-13T00:00:00",
-        "sponsors": [
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 20,
-            "sponsor_record_modified_utc": "2026-12-04T21:08:23.017",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-12-04T21:08:23.067",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-04T21:09:54.203"
-      },
-      {
-        "type": "sponsorship_changed",
-        "number": "Int 1012-2026",
-        "title": "Establishing a 9/11 week of service.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250",
-        "description": "Added: Shanel Thomas-Henry (Co-sponsor)",
-        "detected_at_utc": "2026-12-04T22:01:55.729552+00:00",
-        "introduced": "2026-08-13T00:00:00",
-        "sponsors": [
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 26,
-            "sponsor_record_modified_utc": "2026-12-04T21:17:10.687",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 22,
-            "sponsor_record_modified_utc": "2026-12-04T21:17:10.697",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 16,
-            "sponsor_record_modified_utc": "2026-12-04T21:17:10.707",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-25T23:08:09.868506+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 4,
-            "sponsor_record_modified_utc": "2026-12-04T21:17:10.727",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-04T21:18:35.76"
-      },
-      {
-        "type": "sponsorship_changed",
-        "number": "Int 1209-2026",
-        "title": "Daily testing of 911 emergency assistance systems and requiring public notification of 911 outages and alternative methods of contacting public safety personnel in the event of a 911 outage.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79877",
-        "description": "Added: Shanel Thomas-Henry (Co-sponsor)",
-        "detected_at_utc": "2026-12-04T22:01:55.729552+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 7,
-            "sponsor_record_modified_utc": "2026-12-04T21:15:31.25",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 5,
-            "sponsor_record_modified_utc": "2026-12-04T21:15:31.253",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 3,
-            "sponsor_record_modified_utc": "2026-12-04T21:15:31.257",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-04T21:16:52.997"
-      }
-    ],
+    "details": [],
     "details_truncated": 0
   },
-  "generated_at_utc": "2026-12-04T22:01:55.729552+00:00",
+  "generated_at_utc": "2026-12-04T23:37:46.772616+00:00",
   "source": "NYC Council Legistar API",
   "scope": "Current-year 2026 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
   "roster_as_of": "2026-11-21",
@@ -3921,7 +3728,7 @@
   },
   "data_health": {
     "matters_scanned": 1988,
-    "sponsor_records_refreshed": 51,
+    "sponsor_records_refreshed": 2,
     "local_sponsored_matters": 706,
     "events_scanned": 52,
     "upcoming_actions_linked": 22,
@@ -11064,7 +10871,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 77775,
@@ -21859,7 +21666,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79247,
@@ -21984,7 +21791,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79259,
@@ -26281,7 +26088,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79886,
@@ -26945,7 +26752,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79886,
@@ -27223,7 +27030,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79250,
@@ -27300,7 +27107,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79301,
@@ -27513,7 +27320,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     }
   ],
   "upcoming_actions": [
