@@ -3509,384 +3509,222 @@
         }
       ],
       "record_modified_utc": "2026-12-03T17:11:27.68"
+    },
+    {
+      "type": "newly_tracked",
+      "number": "Int 0460-2026",
+      "title": "Abolishing the criminal group database and prohibiting the establishment of a successor database.",
+      "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77771",
+      "description": "Newly matched bill or resolution",
+      "detected_at_utc": "2026-12-04T22:01:55.729552+00:00",
+      "introduced": "2026-01-29T00:00:00",
+      "sponsors": [
+        {
+          "member": "Shanel Thomas-Henry",
+          "district": 21,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Shanel Thomas-Henry ",
+          "sponsor_id": 7898,
+          "sequence": 27,
+          "sponsor_record_modified_utc": "2026-12-04T14:11:21.4",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+          "first_seen_is_baseline": false
+        }
+      ],
+      "record_modified_utc": "2026-12-04T14:12:02.62"
+    },
+    {
+      "type": "sponsorship_changed",
+      "number": "Res 0593-2026",
+      "title": "Expand authorizing language for the Commercial Property Assessed Clean Energy (\u201cC-PACE\u201d) Program (S.1335-B/A.5404-B).",
+      "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79241",
+      "description": "Added: Shanel Thomas-Henry (Co-sponsor)",
+      "detected_at_utc": "2026-12-04T22:01:55.729552+00:00",
+      "introduced": "2026-08-13T00:00:00",
+      "sponsors": [
+        {
+          "member": "Shanel Thomas-Henry",
+          "district": 21,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Shanel Thomas-Henry ",
+          "sponsor_id": 7898,
+          "sequence": 20,
+          "sponsor_record_modified_utc": "2026-12-04T21:08:23.017",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+          "first_seen_is_baseline": false
+        },
+        {
+          "member": "James F. Gennaro",
+          "district": 24,
+          "neighborhoods": [
+            "Forest Hills",
+            "Rego Park"
+          ],
+          "api_name": "James F. Gennaro",
+          "sponsor_id": 5273,
+          "sequence": 0,
+          "sponsor_record_modified_utc": "2026-12-04T21:08:23.067",
+          "role": "Prime sponsor",
+          "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+          "first_seen_is_baseline": true
+        }
+      ],
+      "record_modified_utc": "2026-12-04T21:09:54.203"
+    },
+    {
+      "type": "sponsorship_changed",
+      "number": "Int 1012-2026",
+      "title": "Establishing a 9/11 week of service.",
+      "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250",
+      "description": "Added: Shanel Thomas-Henry (Co-sponsor)",
+      "detected_at_utc": "2026-12-04T22:01:55.729552+00:00",
+      "introduced": "2026-08-13T00:00:00",
+      "sponsors": [
+        {
+          "member": "Shanel Thomas-Henry",
+          "district": 21,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Shanel Thomas-Henry ",
+          "sponsor_id": 7898,
+          "sequence": 26,
+          "sponsor_record_modified_utc": "2026-12-04T21:17:10.687",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+          "first_seen_is_baseline": false
+        },
+        {
+          "member": "Lynn C. Schulman",
+          "district": 29,
+          "neighborhoods": [
+            "Forest Hills",
+            "Rego Park"
+          ],
+          "api_name": "Lynn C. Schulman",
+          "sponsor_id": 7818,
+          "sequence": 22,
+          "sponsor_record_modified_utc": "2026-12-04T21:17:10.697",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
+          "first_seen_is_baseline": false
+        },
+        {
+          "member": "James F. Gennaro",
+          "district": 24,
+          "neighborhoods": [
+            "Forest Hills",
+            "Rego Park"
+          ],
+          "api_name": "James F. Gennaro",
+          "sponsor_id": 5273,
+          "sequence": 16,
+          "sponsor_record_modified_utc": "2026-12-04T21:17:10.707",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-11-25T23:08:09.868506+00:00",
+          "first_seen_is_baseline": false
+        },
+        {
+          "member": "Phil Wong",
+          "district": 30,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Phil Wong ",
+          "sponsor_id": 7900,
+          "sequence": 4,
+          "sponsor_record_modified_utc": "2026-12-04T21:17:10.727",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+          "first_seen_is_baseline": true
+        }
+      ],
+      "record_modified_utc": "2026-12-04T21:18:35.76"
+    },
+    {
+      "type": "sponsorship_changed",
+      "number": "Int 1209-2026",
+      "title": "Daily testing of 911 emergency assistance systems and requiring public notification of 911 outages and alternative methods of contacting public safety personnel in the event of a 911 outage.",
+      "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79877",
+      "description": "Added: Shanel Thomas-Henry (Co-sponsor)",
+      "detected_at_utc": "2026-12-04T22:01:55.729552+00:00",
+      "introduced": "2026-12-03T00:00:00",
+      "sponsors": [
+        {
+          "member": "Shanel Thomas-Henry",
+          "district": 21,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Shanel Thomas-Henry ",
+          "sponsor_id": 7898,
+          "sequence": 7,
+          "sponsor_record_modified_utc": "2026-12-04T21:15:31.25",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+          "first_seen_is_baseline": false
+        },
+        {
+          "member": "Lynn C. Schulman",
+          "district": 29,
+          "neighborhoods": [
+            "Forest Hills",
+            "Rego Park"
+          ],
+          "api_name": "Lynn C. Schulman",
+          "sponsor_id": 7818,
+          "sequence": 5,
+          "sponsor_record_modified_utc": "2026-12-04T21:15:31.253",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
+          "first_seen_is_baseline": false
+        },
+        {
+          "member": "Phil Wong",
+          "district": 30,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Phil Wong ",
+          "sponsor_id": 7900,
+          "sequence": 3,
+          "sponsor_record_modified_utc": "2026-12-04T21:15:31.257",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
+          "first_seen_is_baseline": false
+        }
+      ],
+      "record_modified_utc": "2026-12-04T21:16:52.997"
     }
   ],
   "change_summary": {
     "state": "changed",
-    "previous_scan": "2026-12-03T16:38:39.147669+00:00",
-    "total": 41,
+    "previous_scan": "2026-12-04T11:33:50.474366+00:00",
+    "total": 4,
     "counts": {
-      "newly_tracked": 9,
+      "newly_tracked": 1,
       "no_longer_tracked": 0,
-      "status_changed": 26,
-      "sponsorship_changed": 6,
+      "status_changed": 0,
+      "sponsorship_changed": 3,
       "agenda_added": 0,
       "agenda_removed": 0
     },
     "details": [
       {
         "type": "newly_tracked",
-        "number": "Int 1218-2026",
-        "title": "Installation of traffic calming devices during roadway resurfacing.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=76049",
+        "number": "Int 0460-2026",
+        "title": "Abolishing the criminal group database and prohibiting the establishment of a successor database.",
+        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77771",
         "description": "Newly matched bill or resolution",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 7,
-            "sponsor_record_modified_utc": "2026-12-03T20:56:55.34",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T20:57:45.72"
-      },
-      {
-        "type": "newly_tracked",
-        "number": "Int 0884-2026",
-        "title": "Reporting on efforts to combat sexual harassment and equal employment opportunity violations at city agencies, and to repeal local law number 101 for the year 2018.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78712",
-        "description": "Newly matched bill or resolution",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-04-30T00:00:00",
-        "sponsors": [
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 7,
-            "sponsor_record_modified_utc": "2026-12-03T21:22:30.78",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T22:36:36.91"
-      },
-      {
-        "type": "newly_tracked",
-        "number": "Int 1079-2026",
-        "title": "Reporting on a hotline for survivors of gender-based violence.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79536",
-        "description": "Newly matched bill or resolution",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-09-24T00:00:00",
-        "sponsors": [
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 9,
-            "sponsor_record_modified_utc": "2026-12-03T21:23:49.603",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T22:36:49.66"
-      },
-      {
-        "type": "newly_tracked",
-        "number": "Res 0761-2026",
-        "title": "Requires companies to disclose when they use copyrighted works to build and train generative artificial intelligence models (S.3813).",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79649",
-        "description": "Newly matched bill or resolution",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-12-03T21:01:23.197",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T21:02:25.97"
-      },
-      {
-        "type": "newly_tracked",
-        "number": "Int 1211-2026",
-        "title": "Increasing the inspection frequency of privately owned public spaces.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79656",
-        "description": "Newly matched bill or resolution",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-12-03T20:52:49.51",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T20:53:50.96"
-      },
-      {
-        "type": "newly_tracked",
-        "number": "Int 1213-2026",
-        "title": "Providing tree planting notices via mail to owners and occupants of residential buildings.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79807",
-        "description": "Newly matched bill or resolution",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 3,
-            "sponsor_record_modified_utc": "2026-12-03T20:55:10.44",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T20:56:07.39"
-      },
-      {
-        "type": "newly_tracked",
-        "number": "Int 1225-2026",
-        "title": "A study, report, and informational campaign on preventing surrender of companion animals.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79846",
-        "description": "Newly matched bill or resolution",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 7,
-            "sponsor_record_modified_utc": "2026-12-03T20:57:59.223",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T20:58:51.313"
-      },
-      {
-        "type": "newly_tracked",
-        "number": "Int 1204-2026",
-        "title": "Planning for city technology projects.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79849",
-        "description": "Newly matched bill or resolution",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-12-03T22:26:30.163",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T22:27:10.36"
-      },
-      {
-        "type": "newly_tracked",
-        "number": "Res 0756-2026",
-        "title": "Ensure access to medically necessary specialty care for individuals living with rare diseases, life-threatening conditions or diseases, degenerative and disabling conditions, and for medically fragile children (S.965/A.2384A).",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79863",
-        "description": "Newly matched bill or resolution",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-12-03T20:59:02.58",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T20:59:52.043"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1215-2026",
-        "title": "Establishing a supportive housing advisory board and interagency task force.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=76458",
-        "description": "Status: Introduced \u2192 Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 6,
-            "sponsor_record_modified_utc": "2026-11-25T18:20:12.133",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T17:05:46.427"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1216-2026",
-        "title": "Inspection of supportive housing units.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=76635",
-        "description": "Status: Introduced \u2192 Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 5,
-            "sponsor_record_modified_utc": "2026-11-25T18:19:49.19",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T17:07:39.07"
-      },
-      {
-        "type": "status_changed",
-        "number": "Res 0044-2026",
-        "title": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1699A/S.9804)",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77343",
-        "description": "Status: Reported from Committee \u2192 Adopted",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
+        "detected_at_utc": "2026-12-04T22:01:55.729552+00:00",
         "introduced": "2026-01-29T00:00:00",
         "sponsors": [
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 6,
-            "sponsor_record_modified_utc": "2026-11-17T20:43:24.747",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 3,
-            "sponsor_record_modified_utc": "2026-11-17T20:43:24.763",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T21:41:37.25"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 0124-2026",
-        "title": "Establishment of a task force to study options for legislation and policy relating to making street design and infrastructure safer in consideration of the increased use of, and number of collisions involving, electric bicycles and electric scooters.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77393",
-        "description": "Status: Reported from Committee \u2192 Enacted (Mayor's Desk for Signature)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-01-29T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 8,
-            "sponsor_record_modified_utc": "2026-11-10T20:48:30.913",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
           {
             "member": "Shanel Thomas-Henry",
             "district": 21,
@@ -3895,54 +3733,24 @@
             ],
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
-            "sequence": 5,
-            "sponsor_record_modified_utc": "2026-11-10T20:48:30.923",
+            "sequence": 27,
+            "sponsor_record_modified_utc": "2026-12-04T14:11:21.4",
             "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 17,
-            "sponsor_record_modified_utc": "2026-12-03T21:25:11.21",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
+            "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
             "first_seen_is_baseline": false
           }
         ],
-        "record_modified_utc": "2026-12-03T21:29:38.927"
+        "record_modified_utc": "2026-12-04T14:12:02.62"
       },
       {
         "type": "sponsorship_changed",
-        "number": "Int 0124-2026",
-        "title": "Establishment of a task force to study options for legislation and policy relating to making street design and infrastructure safer in consideration of the increased use of, and number of collisions involving, electric bicycles and electric scooters.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77393",
-        "description": "Added: James F. Gennaro (Co-sponsor)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-01-29T00:00:00",
+        "number": "Res 0593-2026",
+        "title": "Expand authorizing language for the Commercial Property Assessed Clean Energy (\u201cC-PACE\u201d) Program (S.1335-B/A.5404-B).",
+        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79241",
+        "description": "Added: Shanel Thomas-Henry (Co-sponsor)",
+        "detected_at_utc": "2026-12-04T22:01:55.729552+00:00",
+        "introduced": "2026-08-13T00:00:00",
         "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 8,
-            "sponsor_record_modified_utc": "2026-11-10T20:48:30.913",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
           {
             "member": "Shanel Thomas-Henry",
             "district": 21,
@@ -3951,38 +3759,38 @@
             ],
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
-            "sequence": 5,
-            "sponsor_record_modified_utc": "2026-11-10T20:48:30.923",
+            "sequence": 20,
+            "sponsor_record_modified_utc": "2026-12-04T21:08:23.017",
             "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 17,
-            "sponsor_record_modified_utc": "2026-12-03T21:25:11.21",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
+            "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
             "first_seen_is_baseline": false
+          },
+          {
+            "member": "James F. Gennaro",
+            "district": 24,
+            "neighborhoods": [
+              "Forest Hills",
+              "Rego Park"
+            ],
+            "api_name": "James F. Gennaro",
+            "sponsor_id": 5273,
+            "sequence": 0,
+            "sponsor_record_modified_utc": "2026-12-04T21:08:23.067",
+            "role": "Prime sponsor",
+            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+            "first_seen_is_baseline": true
           }
         ],
-        "record_modified_utc": "2026-12-03T21:29:38.927"
+        "record_modified_utc": "2026-12-04T21:09:54.203"
       },
       {
-        "type": "status_changed",
-        "number": "Int 0244-2026",
-        "title": "Requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77806",
-        "description": "Status: Reported from Committee \u2192 Enacted (Mayor's Desk for Signature)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-01-29T00:00:00",
+        "type": "sponsorship_changed",
+        "number": "Int 1012-2026",
+        "title": "Establishing a 9/11 week of service.",
+        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250",
+        "description": "Added: Shanel Thomas-Henry (Co-sponsor)",
+        "detected_at_utc": "2026-12-04T22:01:55.729552+00:00",
+        "introduced": "2026-08-13T00:00:00",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -3992,26 +3800,11 @@
             ],
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
-            "sequence": 24,
-            "sponsor_record_modified_utc": "2026-11-10T20:30:33.263",
+            "sequence": 26,
+            "sponsor_record_modified_utc": "2026-12-04T21:17:10.687",
             "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 23,
-            "sponsor_record_modified_utc": "2026-11-10T20:30:33.267",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
+            "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+            "first_seen_is_baseline": false
           },
           {
             "member": "Lynn C. Schulman",
@@ -4022,24 +3815,12 @@
             ],
             "api_name": "Lynn C. Schulman",
             "sponsor_id": 7818,
-            "sequence": 14,
-            "sponsor_record_modified_utc": "2026-11-10T20:30:33.283",
+            "sequence": 22,
+            "sponsor_record_modified_utc": "2026-12-04T21:17:10.697",
             "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T21:30:47.697"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 0389-2026",
-        "title": "Requiring delivery services to verify the use of compliant mopeds by contracted delivery workers.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77855",
-        "description": "Status: Reported from Committee \u2192 Enacted (Mayor's Desk for Signature)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-01-29T00:00:00",
-        "sponsors": [
+            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
+            "first_seen_is_baseline": false
+          },
           {
             "member": "James F. Gennaro",
             "district": 24,
@@ -4049,716 +3830,52 @@
             ],
             "api_name": "James F. Gennaro",
             "sponsor_id": 5273,
-            "sequence": 6,
-            "sponsor_record_modified_utc": "2026-12-02T20:47:42.93",
+            "sequence": 16,
+            "sponsor_record_modified_utc": "2026-12-04T21:17:10.707",
             "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
+            "first_seen_at_utc": "2026-11-25T23:08:09.868506+00:00",
+            "first_seen_is_baseline": false
           },
           {
-            "member": "Lynn C. Schulman",
-            "district": 29,
+            "member": "Phil Wong",
+            "district": 30,
             "neighborhoods": [
-              "Forest Hills",
               "Rego Park"
             ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
+            "api_name": "Phil Wong ",
+            "sponsor_id": 7900,
             "sequence": 4,
-            "sponsor_record_modified_utc": "2026-12-02T20:47:42.94",
+            "sponsor_record_modified_utc": "2026-12-04T21:17:10.727",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
           }
         ],
-        "record_modified_utc": "2026-12-03T21:21:26.73"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1076-2026",
-        "title": "Reporting on third-party public communications.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78391",
-        "description": "Status: Committee \u2192 Laid Over in Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-09-24T00:00:00",
-        "sponsors": [
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-09-23T22:42:26.503",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T18:39:56.543"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 0953-2026",
-        "title": "Requiring the department of health and mental hygiene to make medication abortion available at no cost to a patient at all of its sexual health clinics.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79041",
-        "description": "Status: Reported from Committee \u2192 Enacted (Mayor's Desk for Signature)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-06-11T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 13,
-            "sponsor_record_modified_utc": "2026-11-10T20:53:52.383",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 28,
-            "sponsor_record_modified_utc": "2026-11-13T20:02:17.473",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T21:26:21.507"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 0959-2026",
-        "title": "Annual reporting on algorithmic tools approved for use in schools.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79082",
-        "description": "Status: Committee \u2192 Laid Over in Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-06-30T00:00:00",
-        "sponsors": [
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 2,
-            "sponsor_record_modified_utc": "2026-07-06T13:25:32.553",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T18:56:22.263"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 0960-2026",
-        "title": "Quarterly reporting on data breaches of algorithmic tools in schools.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79083",
-        "description": "Status: Committee \u2192 Laid Over in Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-06-30T00:00:00",
-        "sponsors": [
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 2,
-            "sponsor_record_modified_utc": "2026-07-06T13:27:52.213",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T18:56:12.38"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 0988-2026",
-        "title": "Prohibiting the advertisement of limited use motorcycles, motorcycles, and motorized scooters as powered bicycles or powered mobility devices and related outreach.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79300",
-        "description": "Status: Reported from Committee \u2192 Enacted (Mayor's Desk for Signature)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-08-13T00:00:00",
-        "sponsors": [
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 7,
-            "sponsor_record_modified_utc": "2026-11-17T19:36:40.3",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 3,
-            "sponsor_record_modified_utc": "2026-11-17T19:36:40.327",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T21:29:38.943"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 0985-2026",
-        "title": "Establishment of a trade-in program concerning powered bicycles.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79301",
-        "description": "Status: Reported from Committee \u2192 Enacted (Mayor's Desk for Signature)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-08-13T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 3,
-            "sponsor_record_modified_utc": "2026-09-15T19:40:45.613",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 12,
-            "sponsor_record_modified_utc": "2026-12-03T21:30:54.01",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T21:31:43.813"
+        "record_modified_utc": "2026-12-04T21:18:35.76"
       },
       {
         "type": "sponsorship_changed",
-        "number": "Int 0985-2026",
-        "title": "Establishment of a trade-in program concerning powered bicycles.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79301",
-        "description": "Added: James F. Gennaro (Co-sponsor)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-08-13T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 3,
-            "sponsor_record_modified_utc": "2026-09-15T19:40:45.613",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 12,
-            "sponsor_record_modified_utc": "2026-12-03T21:30:54.01",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T21:31:43.813"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1016-2026",
-        "title": "Establishing a Legionnaires\u2019 disease hotline.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79313",
-        "description": "Status: Committee \u2192 Laid Over in Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-08-13T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-08-31T14:29:08.597",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T18:51:09.02"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1110-2026",
-        "title": "Prohibiting the operation of class three bicycles with electric assist.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79314",
-        "description": "Status: Reported from Committee \u2192 Enacted (Mayor's Desk for Signature)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-10-08T00:00:00",
-        "sponsors": [
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 11,
-            "sponsor_record_modified_utc": "2026-11-17T19:38:47.673",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 7,
-            "sponsor_record_modified_utc": "2026-11-17T19:38:47.683",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 2,
-            "sponsor_record_modified_utc": "2026-11-17T19:38:47.7",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T21:25:13.92"
-      },
-      {
-        "type": "status_changed",
-        "number": "Res 0760-2026",
-        "title": "Declaring the week of April 11-17 as Black Maternal Health Week.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79341",
-        "description": "Status: Introduced \u2192 Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-12-03T21:00:05.147",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-12-03T21:00:05.15",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T21:01:02.893"
-      },
-      {
-        "type": "sponsorship_changed",
-        "number": "Res 0760-2026",
-        "title": "Declaring the week of April 11-17 as Black Maternal Health Week.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79341",
-        "description": "Added: Lynn C. Schulman (Co-sponsor)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-12-03T21:00:05.147",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-12-03T21:00:05.15",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T21:01:02.893"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1062-2026",
-        "title": "Requiring the commissioner of health and mental hygiene to maintain a public database of locations impacted by legionella.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79375",
-        "description": "Status: Committee \u2192 Laid Over in Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-09-10T00:00:00",
-        "sponsors": [
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-11-26T12:07:12.93",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T18:43:15.973"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1214-2026",
-        "title": "Fees charged by delivery services.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79389",
-        "description": "Status: Introduced \u2192 Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 6,
-            "sponsor_record_modified_utc": "2026-11-18T21:34:17.73",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T17:05:35.753"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1099-2026",
-        "title": "Requiring campaign finance disclosures in content posted on internet websites, digital applications, and social media platforms.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79506",
-        "description": "Status: Committee \u2192 Laid Over in Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-09-24T00:00:00",
-        "sponsors": [
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-09-14T21:08:19.413",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T18:38:26.903"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1080-2026",
-        "title": "Requiring disclosures on third-party public communications paid for with government resources.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79507",
-        "description": "Status: Committee \u2192 Laid Over in Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-09-24T00:00:00",
-        "sponsors": [
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 3,
-            "sponsor_record_modified_utc": "2026-09-15T13:48:12.893",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T18:39:33.133"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1075-2026",
-        "title": "Prohibiting candidates from appearing in certain government-funded third-party communications during an election campaign.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79508",
-        "description": "Status: Committee \u2192 Introduced",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-09-24T00:00:00",
-        "sponsors": [
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-09-23T22:44:20.43",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-03T18:41:00.22"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1212-2026",
-        "title": "Requiring interagency communication about tow truck enforcement.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79811",
-        "description": "Status: Introduced \u2192 Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 2,
-            "sponsor_record_modified_utc": "2026-12-03T20:54:03.653",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-12-03T20:54:03.66",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T20:54:57.41"
-      },
-      {
-        "type": "sponsorship_changed",
-        "number": "Int 1212-2026",
-        "title": "Requiring interagency communication about tow truck enforcement.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79811",
-        "description": "Added: Lynn C. Schulman (Co-sponsor)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 2,
-            "sponsor_record_modified_utc": "2026-12-03T20:54:03.653",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-12-03T20:54:03.66",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T20:54:57.41"
-      },
-      {
-        "type": "status_changed",
-        "number": "Res 0759-2026",
-        "title": "Pharmacy and Medically Underserved Areas Enhancement Act (S.2800,S.10218, A.1321).",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79845",
-        "description": "Status: Introduced \u2192 Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-11-19T20:11:36.65",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T17:11:49.36"
-      },
-      {
-        "type": "status_changed",
-        "number": "Res 0758-2026",
-        "title": "Legionnaires' Disease Prevention Act (S.8499-A/A.9095).",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79862",
-        "description": "Status: Introduced \u2192 Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-11-23T14:39:44.463",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T17:11:38.783"
-      },
-      {
-        "type": "status_changed",
         "number": "Int 1209-2026",
         "title": "Daily testing of 911 emergency assistance systems and requiring public notification of 911 outages and alternative methods of contacting public safety personnel in the event of a 911 outage.",
         "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79877",
-        "description": "Status: Introduced \u2192 Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
+        "description": "Added: Shanel Thomas-Henry (Co-sponsor)",
+        "detected_at_utc": "2026-12-04T22:01:55.729552+00:00",
         "introduced": "2026-12-03T00:00:00",
         "sponsors": [
+          {
+            "member": "Shanel Thomas-Henry",
+            "district": 21,
+            "neighborhoods": [
+              "Rego Park"
+            ],
+            "api_name": "Shanel Thomas-Henry ",
+            "sponsor_id": 7898,
+            "sequence": 7,
+            "sponsor_record_modified_utc": "2026-12-04T21:15:31.25",
+            "role": "Co-sponsor",
+            "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+            "first_seen_is_baseline": false
+          },
           {
             "member": "Lynn C. Schulman",
             "district": 29,
@@ -4769,7 +3886,7 @@
             "api_name": "Lynn C. Schulman",
             "sponsor_id": 7818,
             "sequence": 5,
-            "sponsor_record_modified_utc": "2026-12-03T20:51:42.627",
+            "sponsor_record_modified_utc": "2026-12-04T21:15:31.253",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
             "first_seen_is_baseline": false
@@ -4783,196 +3900,18 @@
             "api_name": "Phil Wong ",
             "sponsor_id": 7900,
             "sequence": 3,
-            "sponsor_record_modified_utc": "2026-12-03T20:51:42.63",
+            "sponsor_record_modified_utc": "2026-12-04T21:15:31.257",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
             "first_seen_is_baseline": false
           }
         ],
-        "record_modified_utc": "2026-12-03T20:52:36.807"
-      },
-      {
-        "type": "sponsorship_changed",
-        "number": "Int 1209-2026",
-        "title": "Daily testing of 911 emergency assistance systems and requiring public notification of 911 outages and alternative methods of contacting public safety personnel in the event of a 911 outage.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79877",
-        "description": "Added: Lynn C. Schulman (Co-sponsor)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 5,
-            "sponsor_record_modified_utc": "2026-12-03T20:51:42.627",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 3,
-            "sponsor_record_modified_utc": "2026-12-03T20:51:42.63",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T20:52:36.807"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1208-2026",
-        "title": "Authorizing council members to inspect and visit shelters.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79886",
-        "description": "Status: Introduced \u2192 Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 22,
-            "sponsor_record_modified_utc": "2026-12-03T20:50:21.413",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 11,
-            "sponsor_record_modified_utc": "2026-12-03T20:50:21.45",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-12-03T20:50:21.473",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T20:51:30.343"
-      },
-      {
-        "type": "sponsorship_changed",
-        "number": "Int 1208-2026",
-        "title": "Authorizing council members to inspect and visit shelters.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79886",
-        "description": "Added: Lynn C. Schulman (Co-sponsor)",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 22,
-            "sponsor_record_modified_utc": "2026-12-03T20:50:21.413",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 11,
-            "sponsor_record_modified_utc": "2026-12-03T20:50:21.45",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-12-03T20:50:21.473",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T20:51:30.343"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1223-2026",
-        "title": "Police commissioner providing district attorneys with access to electronic materials for discovery purposes.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79887",
-        "description": "Status: Introduced \u2192 Committee",
-        "detected_at_utc": "2026-12-04T11:33:50.474366+00:00",
-        "introduced": "2026-12-03T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-11-30T15:27:21.937",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
-            "first_seen_is_baseline": false
-          }
-        ],
-        "record_modified_utc": "2026-12-03T17:11:27.68"
+        "record_modified_utc": "2026-12-04T21:16:52.997"
       }
     ],
     "details_truncated": 0
   },
-  "generated_at_utc": "2026-12-04T11:33:50.474366+00:00",
+  "generated_at_utc": "2026-12-04T22:01:55.729552+00:00",
   "source": "NYC Council Legistar API",
   "scope": "Current-year 2026 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
   "roster_as_of": "2026-11-21",
@@ -4982,14 +3921,14 @@
   },
   "data_health": {
     "matters_scanned": 1988,
-    "sponsor_records_refreshed": 88,
-    "local_sponsored_matters": 705,
-    "events_scanned": 51,
+    "sponsor_records_refreshed": 51,
+    "local_sponsored_matters": 706,
+    "events_scanned": 52,
     "upcoming_actions_linked": 22,
     "historical_roster_verified": false
   },
-  "active_count": 576,
-  "new_this_week_count": 26,
+  "active_count": 577,
+  "new_this_week_count": 28,
   "upcoming_actions_count": 22,
   "active": [
     {
@@ -5048,7 +3987,7 @@
       "introduced": "2026-05-20T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-18T18:40:22.463",
+      "last_modified": "2026-12-04T21:50:28.79",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -5988,7 +4927,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-23T19:05:40.41",
+      "last_modified": "2026-12-04T15:28:20.21",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -6769,7 +5708,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-02T20:16:13.82",
+      "last_modified": "2026-12-04T21:08:08.03",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -6780,7 +5719,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 5,
-          "sponsor_record_modified_utc": "2026-12-02T20:14:44",
+          "sponsor_record_modified_utc": "2026-12-04T21:06:33.143",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -6836,7 +5775,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-10-26T17:25:43.827",
+      "last_modified": "2026-12-04T15:36:23.71",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -10987,7 +9926,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-02T20:20:21.833",
+      "last_modified": "2026-12-04T13:55:43.44",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -10998,7 +9937,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 17,
-          "sponsor_record_modified_utc": "2026-12-02T20:18:45.823",
+          "sponsor_record_modified_utc": "2026-12-04T13:55:07.753",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -11166,7 +10105,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-02T20:18:22.777",
+      "last_modified": "2026-12-04T13:52:27.663",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -11177,7 +10116,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 25,
-          "sponsor_record_modified_utc": "2026-12-02T20:16:34.54",
+          "sponsor_record_modified_utc": "2026-12-04T13:51:52.89",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -11192,7 +10131,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 7,
-          "sponsor_record_modified_utc": "2026-12-02T20:16:34.577",
+          "sponsor_record_modified_utc": "2026-12-04T13:51:52.923",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -11207,7 +10146,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-02T20:16:34.59",
+          "sponsor_record_modified_utc": "2026-12-04T13:51:52.937",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -12093,6 +11032,39 @@
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
       "changed_this_scan": false
+    },
+    {
+      "id": 77771,
+      "number": "Int 0460-2026",
+      "title": "Abolishing the criminal group database and prohibiting the establishment of a successor database.",
+      "status": "Committee",
+      "introduced": "2026-01-29T00:00:00",
+      "passed": null,
+      "enacted": null,
+      "last_modified": "2026-12-04T14:12:02.62",
+      "sponsors": [
+        {
+          "member": "Shanel Thomas-Henry",
+          "district": 21,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Shanel Thomas-Henry ",
+          "sponsor_id": 7898,
+          "sequence": 27,
+          "sponsor_record_modified_utc": "2026-12-04T14:11:21.4",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+          "first_seen_is_baseline": false
+        }
+      ],
+      "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77771",
+      "active": true,
+      "upcoming_actions": [],
+      "next_action": null,
+      "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+      "first_seen_is_baseline": false,
+      "changed_this_scan": true
     },
     {
       "id": 77775,
@@ -13475,7 +12447,7 @@
       "introduced": "2026-02-12T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-02T20:54:11.337",
+      "last_modified": "2026-12-04T13:58:31.807",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -13486,7 +12458,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 10,
-          "sponsor_record_modified_utc": "2026-12-02T20:53:00.393",
+          "sponsor_record_modified_utc": "2026-12-04T13:57:57.84",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -17553,7 +16525,7 @@
       "introduced": "2026-03-26T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-01T18:34:18.873",
+      "last_modified": "2026-12-04T13:53:59.58",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -17564,7 +16536,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-12-01T18:34:18.827",
+          "sponsor_record_modified_utc": "2026-12-04T13:53:16.24",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -18066,7 +17038,7 @@
       "introduced": "2026-03-26T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-02T20:56:09.753",
+      "last_modified": "2026-12-04T21:03:59.383",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -18077,7 +17049,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 16,
-          "sponsor_record_modified_utc": "2026-12-02T20:54:25.97",
+          "sponsor_record_modified_utc": "2026-12-04T21:01:50.263",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -18092,7 +17064,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 9,
-          "sponsor_record_modified_utc": "2026-12-02T20:54:25.983",
+          "sponsor_record_modified_utc": "2026-12-04T21:01:50.28",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -18106,7 +17078,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 7,
-          "sponsor_record_modified_utc": "2026-12-02T20:54:25.99",
+          "sponsor_record_modified_utc": "2026-12-04T21:01:50.283",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -18121,7 +17093,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 3,
-          "sponsor_record_modified_utc": "2026-12-02T20:54:25.997",
+          "sponsor_record_modified_utc": "2026-12-04T21:01:50.293",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -18780,7 +17752,7 @@
       "introduced": "2026-04-16T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-02T20:25:00.013",
+      "last_modified": "2026-12-04T21:01:30.473",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -18791,7 +17763,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-12-02T20:20:39.43",
+          "sponsor_record_modified_utc": "2026-12-04T20:59:30.783",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -19396,7 +18368,7 @@
       "introduced": "2026-04-30T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-01T18:41:36.01",
+      "last_modified": "2026-12-04T14:01:07.02",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -19407,7 +18379,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 13,
-          "sponsor_record_modified_utc": "2026-12-01T18:39:44.57",
+          "sponsor_record_modified_utc": "2026-12-04T14:00:31.01",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -21387,7 +20359,7 @@
       "introduced": "2026-06-11T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-09-30T14:24:24.013",
+      "last_modified": "2026-12-04T21:15:11.46",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -21398,7 +20370,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-08-21T20:05:18.073",
+          "sponsor_record_modified_utc": "2026-12-04T21:13:12.817",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -22085,7 +21057,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79083,
@@ -22118,7 +21090,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79090,
@@ -22700,7 +21672,7 @@
       "introduced": "2026-08-13T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-10-14T20:02:55.533",
+      "last_modified": "2026-12-04T15:37:28.61",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -22849,8 +21821,22 @@
       "introduced": "2026-08-13T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-02T20:57:18.507",
+      "last_modified": "2026-12-04T21:09:54.203",
       "sponsors": [
+        {
+          "member": "Shanel Thomas-Henry",
+          "district": 21,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Shanel Thomas-Henry ",
+          "sponsor_id": 7898,
+          "sequence": 20,
+          "sponsor_record_modified_utc": "2026-12-04T21:08:23.017",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+          "first_seen_is_baseline": false
+        },
         {
           "member": "James F. Gennaro",
           "district": 24,
@@ -22861,7 +21847,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-12-02T20:56:25.953",
+          "sponsor_record_modified_utc": "2026-12-04T21:08:23.067",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -22873,7 +21859,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": false
+      "changed_this_scan": true
     },
     {
       "id": 79247,
@@ -22931,8 +21917,22 @@
       "introduced": "2026-08-13T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T15:11:46.137",
+      "last_modified": "2026-12-04T21:18:35.76",
       "sponsors": [
+        {
+          "member": "Shanel Thomas-Henry",
+          "district": 21,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Shanel Thomas-Henry ",
+          "sponsor_id": 7898,
+          "sequence": 26,
+          "sponsor_record_modified_utc": "2026-12-04T21:17:10.687",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+          "first_seen_is_baseline": false
+        },
         {
           "member": "Lynn C. Schulman",
           "district": 29,
@@ -22943,7 +21943,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 22,
-          "sponsor_record_modified_utc": "2026-12-03T15:11:07.563",
+          "sponsor_record_modified_utc": "2026-12-04T21:17:10.697",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -22958,7 +21958,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 16,
-          "sponsor_record_modified_utc": "2026-12-03T15:11:07.577",
+          "sponsor_record_modified_utc": "2026-12-04T21:17:10.707",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-25T23:08:09.868506+00:00",
           "first_seen_is_baseline": false
@@ -22972,7 +21972,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 4,
-          "sponsor_record_modified_utc": "2026-12-03T15:11:07.6",
+          "sponsor_record_modified_utc": "2026-12-04T21:17:10.727",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -22984,7 +21984,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": false
+      "changed_this_scan": true
     },
     {
       "id": 79259,
@@ -22994,7 +21994,7 @@
       "introduced": "2026-08-13T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-24T21:44:46.073",
+      "last_modified": "2026-12-04T21:11:41.79",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -23006,7 +22006,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 23,
-          "sponsor_record_modified_utc": "2026-11-24T21:19:10.203",
+          "sponsor_record_modified_utc": "2026-12-04T21:10:12",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -23020,7 +22020,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 22,
-          "sponsor_record_modified_utc": "2026-11-24T21:19:10.207",
+          "sponsor_record_modified_utc": "2026-12-04T21:10:12.003",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -23324,7 +22324,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79316,
@@ -23566,7 +22566,7 @@
       "introduced": "2026-09-10T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-02T20:58:37.013",
+      "last_modified": "2026-12-04T14:08:28.437",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -23577,7 +22577,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-12-02T20:57:51.447",
+          "sponsor_record_modified_utc": "2026-12-04T14:07:54.347",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -23592,7 +22592,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-12-02T20:57:51.46",
+          "sponsor_record_modified_utc": "2026-12-04T14:07:54.36",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -24368,7 +23368,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79407,
@@ -24494,7 +23494,7 @@
       "introduced": "2026-09-10T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-10-14T20:04:45.43",
+      "last_modified": "2026-12-04T15:37:40.05",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -24527,7 +23527,7 @@
       "introduced": "2026-09-24T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T22:22:31.673",
+      "last_modified": "2026-12-04T19:11:24.82",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -24538,7 +23538,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 21,
-          "sponsor_record_modified_utc": "2026-12-03T22:21:47.95",
+          "sponsor_record_modified_utc": "2026-12-04T19:09:20.963",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -24560,7 +23560,7 @@
       "introduced": "2026-09-24T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T22:24:37.237",
+      "last_modified": "2026-12-04T19:13:11.36",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -24571,7 +23571,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 22,
-          "sponsor_record_modified_utc": "2026-12-03T22:23:39.003",
+          "sponsor_record_modified_utc": "2026-12-04T19:11:40.607",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -24616,7 +23616,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 78522,
@@ -24947,7 +23947,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79507,
@@ -24980,7 +23980,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79508,
@@ -25013,7 +24013,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79516,
@@ -26082,7 +25082,7 @@
       "introduced": "2026-11-12T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-01T20:26:39.963",
+      "last_modified": "2026-12-04T19:15:33.557",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -26093,7 +25093,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 11,
-          "sponsor_record_modified_utc": "2026-12-01T20:25:57.803",
+          "sponsor_record_modified_utc": "2026-12-04T19:14:45.93",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -26108,7 +25108,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 4,
-          "sponsor_record_modified_utc": "2026-12-01T20:25:57.84",
+          "sponsor_record_modified_utc": "2026-12-04T19:14:45.957",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -26749,7 +25749,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 76458,
@@ -26783,7 +25783,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 76635,
@@ -26793,7 +25793,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T17:07:39.07",
+      "last_modified": "2026-12-04T13:48:39.76",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -26805,7 +25805,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 5,
-          "sponsor_record_modified_utc": "2026-11-25T18:19:49.19",
+          "sponsor_record_modified_utc": "2026-12-04T13:48:03.78",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -26817,7 +25817,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79341,
@@ -26827,7 +25827,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T21:01:02.893",
+      "last_modified": "2026-12-04T13:38:16.89",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -26839,7 +25839,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-03T21:00:05.147",
+          "sponsor_record_modified_utc": "2026-12-04T13:37:37.16",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -26853,7 +25853,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-12-03T21:00:05.15",
+          "sponsor_record_modified_utc": "2026-12-04T13:37:37.16",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -26865,7 +25865,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79389,
@@ -26899,7 +25899,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79649,
@@ -26933,7 +25933,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79656,
@@ -26943,7 +25943,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T20:53:50.96",
+      "last_modified": "2026-12-04T13:46:07.47",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -26955,7 +25955,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-03T20:52:49.51",
+          "sponsor_record_modified_utc": "2026-12-04T13:45:35.153",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -26967,7 +25967,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79807,
@@ -26977,7 +25977,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T20:56:07.39",
+      "last_modified": "2026-12-04T17:09:06.437",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -26989,7 +25989,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 3,
-          "sponsor_record_modified_utc": "2026-12-03T20:55:10.44",
+          "sponsor_record_modified_utc": "2026-12-04T17:07:56.853",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27001,7 +26001,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79811,
@@ -27011,7 +26011,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T20:54:57.41",
+      "last_modified": "2026-12-04T13:46:52.897",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27023,7 +26023,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 2,
-          "sponsor_record_modified_utc": "2026-12-03T20:54:03.653",
+          "sponsor_record_modified_utc": "2026-12-04T13:46:22.923",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27037,7 +26037,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-03T20:54:03.66",
+          "sponsor_record_modified_utc": "2026-12-04T13:46:22.923",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27049,7 +26049,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79845,
@@ -27083,7 +26083,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79846,
@@ -27093,7 +26093,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T20:58:51.313",
+      "last_modified": "2026-12-04T13:42:10.71",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27105,7 +26105,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 7,
-          "sponsor_record_modified_utc": "2026-12-03T20:57:59.223",
+          "sponsor_record_modified_utc": "2026-12-04T13:41:22.683",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27117,7 +26117,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79849,
@@ -27127,7 +26127,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T22:27:10.36",
+      "last_modified": "2026-12-04T17:06:41.58",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27139,7 +26139,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-03T22:26:30.163",
+          "sponsor_record_modified_utc": "2026-12-04T17:05:43.93",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27151,7 +26151,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79862,
@@ -27161,7 +26161,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T17:11:38.783",
+      "last_modified": "2026-12-04T17:12:31.153",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27173,7 +26173,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-11-23T14:39:44.463",
+          "sponsor_record_modified_utc": "2026-12-04T17:11:34.487",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27185,7 +26185,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79863,
@@ -27219,7 +26219,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79877,
@@ -27229,8 +26229,22 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T20:52:36.807",
+      "last_modified": "2026-12-04T21:16:52.997",
       "sponsors": [
+        {
+          "member": "Shanel Thomas-Henry",
+          "district": 21,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Shanel Thomas-Henry ",
+          "sponsor_id": 7898,
+          "sequence": 7,
+          "sponsor_record_modified_utc": "2026-12-04T21:15:31.25",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+          "first_seen_is_baseline": false
+        },
         {
           "member": "Lynn C. Schulman",
           "district": 29,
@@ -27241,7 +26255,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 5,
-          "sponsor_record_modified_utc": "2026-12-03T20:51:42.627",
+          "sponsor_record_modified_utc": "2026-12-04T21:15:31.253",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27255,7 +26269,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 3,
-          "sponsor_record_modified_utc": "2026-12-03T20:51:42.63",
+          "sponsor_record_modified_utc": "2026-12-04T21:15:31.257",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27277,7 +26291,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T20:51:30.343",
+      "last_modified": "2026-12-04T13:32:58.357",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27289,7 +26303,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 22,
-          "sponsor_record_modified_utc": "2026-12-03T20:50:21.413",
+          "sponsor_record_modified_utc": "2026-12-04T13:32:22.943",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27303,7 +26317,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 11,
-          "sponsor_record_modified_utc": "2026-12-03T20:50:21.45",
+          "sponsor_record_modified_utc": "2026-12-04T13:32:22.96",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27317,7 +26331,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-03T20:50:21.473",
+          "sponsor_record_modified_utc": "2026-12-04T13:32:22.983",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27329,7 +26343,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79887,
@@ -27339,7 +26353,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T17:11:27.68",
+      "last_modified": "2026-12-04T17:10:24.74",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27351,7 +26365,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-11-30T15:27:21.937",
+          "sponsor_record_modified_utc": "2026-12-04T17:09:24.143",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27363,7 +26377,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     }
   ],
   "new_this_week": [
@@ -27399,7 +26413,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 76458,
@@ -27433,7 +26447,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 76635,
@@ -27443,7 +26457,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T17:07:39.07",
+      "last_modified": "2026-12-04T13:48:39.76",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27455,7 +26469,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 5,
-          "sponsor_record_modified_utc": "2026-11-25T18:19:49.19",
+          "sponsor_record_modified_utc": "2026-12-04T13:48:03.78",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27467,7 +26481,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79341,
@@ -27477,7 +26491,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T21:01:02.893",
+      "last_modified": "2026-12-04T13:38:16.89",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27489,7 +26503,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-03T21:00:05.147",
+          "sponsor_record_modified_utc": "2026-12-04T13:37:37.16",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27503,7 +26517,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-12-03T21:00:05.15",
+          "sponsor_record_modified_utc": "2026-12-04T13:37:37.16",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27515,7 +26529,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79389,
@@ -27549,7 +26563,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79649,
@@ -27583,7 +26597,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79656,
@@ -27593,7 +26607,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T20:53:50.96",
+      "last_modified": "2026-12-04T13:46:07.47",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27605,7 +26619,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-03T20:52:49.51",
+          "sponsor_record_modified_utc": "2026-12-04T13:45:35.153",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27617,7 +26631,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79807,
@@ -27627,7 +26641,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T20:56:07.39",
+      "last_modified": "2026-12-04T17:09:06.437",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27639,7 +26653,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 3,
-          "sponsor_record_modified_utc": "2026-12-03T20:55:10.44",
+          "sponsor_record_modified_utc": "2026-12-04T17:07:56.853",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27651,7 +26665,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79811,
@@ -27661,7 +26675,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T20:54:57.41",
+      "last_modified": "2026-12-04T13:46:52.897",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27673,7 +26687,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 2,
-          "sponsor_record_modified_utc": "2026-12-03T20:54:03.653",
+          "sponsor_record_modified_utc": "2026-12-04T13:46:22.923",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27687,7 +26701,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-03T20:54:03.66",
+          "sponsor_record_modified_utc": "2026-12-04T13:46:22.923",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27699,7 +26713,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79845,
@@ -27733,7 +26747,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79846,
@@ -27743,7 +26757,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T20:58:51.313",
+      "last_modified": "2026-12-04T13:42:10.71",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27755,7 +26769,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 7,
-          "sponsor_record_modified_utc": "2026-12-03T20:57:59.223",
+          "sponsor_record_modified_utc": "2026-12-04T13:41:22.683",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27767,7 +26781,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79849,
@@ -27777,7 +26791,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T22:27:10.36",
+      "last_modified": "2026-12-04T17:06:41.58",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27789,7 +26803,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-03T22:26:30.163",
+          "sponsor_record_modified_utc": "2026-12-04T17:05:43.93",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27801,7 +26815,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79862,
@@ -27811,7 +26825,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T17:11:38.783",
+      "last_modified": "2026-12-04T17:12:31.153",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27823,7 +26837,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-11-23T14:39:44.463",
+          "sponsor_record_modified_utc": "2026-12-04T17:11:34.487",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27835,7 +26849,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79863,
@@ -27869,7 +26883,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79877,
@@ -27879,8 +26893,22 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T20:52:36.807",
+      "last_modified": "2026-12-04T21:16:52.997",
       "sponsors": [
+        {
+          "member": "Shanel Thomas-Henry",
+          "district": 21,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Shanel Thomas-Henry ",
+          "sponsor_id": 7898,
+          "sequence": 7,
+          "sponsor_record_modified_utc": "2026-12-04T21:15:31.25",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+          "first_seen_is_baseline": false
+        },
         {
           "member": "Lynn C. Schulman",
           "district": 29,
@@ -27891,7 +26919,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 5,
-          "sponsor_record_modified_utc": "2026-12-03T20:51:42.627",
+          "sponsor_record_modified_utc": "2026-12-04T21:15:31.253",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27905,7 +26933,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 3,
-          "sponsor_record_modified_utc": "2026-12-03T20:51:42.63",
+          "sponsor_record_modified_utc": "2026-12-04T21:15:31.257",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27927,7 +26955,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T20:51:30.343",
+      "last_modified": "2026-12-04T13:32:58.357",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -27939,7 +26967,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 22,
-          "sponsor_record_modified_utc": "2026-12-03T20:50:21.413",
+          "sponsor_record_modified_utc": "2026-12-04T13:32:22.943",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -27953,7 +26981,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 11,
-          "sponsor_record_modified_utc": "2026-12-03T20:50:21.45",
+          "sponsor_record_modified_utc": "2026-12-04T13:32:22.96",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27967,7 +26995,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-03T20:50:21.473",
+          "sponsor_record_modified_utc": "2026-12-04T13:32:22.983",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -27979,7 +27007,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79887,
@@ -27989,7 +27017,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T17:11:27.68",
+      "last_modified": "2026-12-04T17:10:24.74",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -28001,7 +27029,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-11-30T15:27:21.937",
+          "sponsor_record_modified_utc": "2026-12-04T17:09:24.143",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -28013,7 +27041,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79657,
@@ -28113,7 +27141,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 79407,
@@ -28150,6 +27178,54 @@
       "changed_this_scan": false
     },
     {
+      "id": 79241,
+      "number": "Res 0593-2026",
+      "title": "Expand authorizing language for the Commercial Property Assessed Clean Energy (\u201cC-PACE\u201d) Program (S.1335-B/A.5404-B).",
+      "status": "Committee",
+      "introduced": "2026-08-13T00:00:00",
+      "passed": null,
+      "enacted": null,
+      "last_modified": "2026-12-04T21:09:54.203",
+      "sponsors": [
+        {
+          "member": "Shanel Thomas-Henry",
+          "district": 21,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Shanel Thomas-Henry ",
+          "sponsor_id": 7898,
+          "sequence": 20,
+          "sponsor_record_modified_utc": "2026-12-04T21:08:23.017",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+          "first_seen_is_baseline": false
+        },
+        {
+          "member": "James F. Gennaro",
+          "district": 24,
+          "neighborhoods": [
+            "Forest Hills",
+            "Rego Park"
+          ],
+          "api_name": "James F. Gennaro",
+          "sponsor_id": 5273,
+          "sequence": 0,
+          "sponsor_record_modified_utc": "2026-12-04T21:08:23.067",
+          "role": "Prime sponsor",
+          "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+          "first_seen_is_baseline": true
+        }
+      ],
+      "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79241",
+      "active": true,
+      "upcoming_actions": [],
+      "next_action": null,
+      "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+      "first_seen_is_baseline": true,
+      "changed_this_scan": true
+    },
+    {
       "id": 79250,
       "number": "Int 1012-2026",
       "title": "Establishing a 9/11 week of service.",
@@ -28157,8 +27233,22 @@
       "introduced": "2026-08-13T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-03T15:11:46.137",
+      "last_modified": "2026-12-04T21:18:35.76",
       "sponsors": [
+        {
+          "member": "Shanel Thomas-Henry",
+          "district": 21,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Shanel Thomas-Henry ",
+          "sponsor_id": 7898,
+          "sequence": 26,
+          "sponsor_record_modified_utc": "2026-12-04T21:17:10.687",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+          "first_seen_is_baseline": false
+        },
         {
           "member": "Lynn C. Schulman",
           "district": 29,
@@ -28169,7 +27259,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 22,
-          "sponsor_record_modified_utc": "2026-12-03T15:11:07.563",
+          "sponsor_record_modified_utc": "2026-12-04T21:17:10.697",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -28184,7 +27274,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 16,
-          "sponsor_record_modified_utc": "2026-12-03T15:11:07.577",
+          "sponsor_record_modified_utc": "2026-12-04T21:17:10.707",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-25T23:08:09.868506+00:00",
           "first_seen_is_baseline": false
@@ -28198,7 +27288,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 4,
-          "sponsor_record_modified_utc": "2026-12-03T15:11:07.6",
+          "sponsor_record_modified_utc": "2026-12-04T21:17:10.727",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -28210,7 +27300,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": false
+      "changed_this_scan": true
     },
     {
       "id": 79301,
@@ -28259,7 +27349,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 78712,
@@ -28293,7 +27383,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 77393,
@@ -28356,7 +27446,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 77431,
@@ -28391,6 +27481,39 @@
       "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
       "first_seen_is_baseline": false,
       "changed_this_scan": false
+    },
+    {
+      "id": 77771,
+      "number": "Int 0460-2026",
+      "title": "Abolishing the criminal group database and prohibiting the establishment of a successor database.",
+      "status": "Committee",
+      "introduced": "2026-01-29T00:00:00",
+      "passed": null,
+      "enacted": null,
+      "last_modified": "2026-12-04T14:12:02.62",
+      "sponsors": [
+        {
+          "member": "Shanel Thomas-Henry",
+          "district": 21,
+          "neighborhoods": [
+            "Rego Park"
+          ],
+          "api_name": "Shanel Thomas-Henry ",
+          "sponsor_id": 7898,
+          "sequence": 27,
+          "sponsor_record_modified_utc": "2026-12-04T14:11:21.4",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+          "first_seen_is_baseline": false
+        }
+      ],
+      "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77771",
+      "active": true,
+      "upcoming_actions": [],
+      "next_action": null,
+      "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
+      "first_seen_is_baseline": false,
+      "changed_this_scan": true
     }
   ],
   "upcoming_actions": [
