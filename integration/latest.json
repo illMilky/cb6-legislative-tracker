@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "tracker_id": "cb6-legislative",
   "tracker_name": "Forest Hills / Rego Park Legislative Tracker",
-  "last_checked_at": "2026-12-06T03:59:51.545964Z",
+  "last_checked_at": "2026-12-06T21:55:34.836262Z",
   "last_successful_update": "2026-12-06T03:59:41.583123Z",
-  "status": "healthy",
+  "status": "failed",
   "sources": [
     {
       "id": "nyc_council",
@@ -22,7 +22,7 @@
       "delta": 0,
       "observation_date": "2026-12-05",
       "source_id": "nyc_council",
-      "status": "current"
+      "status": "stale"
     },
     {
       "id": "new_this_week_count",
@@ -33,7 +33,7 @@
       "delta": 0,
       "observation_date": "2026-12-05",
       "source_id": "nyc_council",
-      "status": "current"
+      "status": "stale"
     },
     {
       "id": "upcoming_actions_count",
@@ -44,7 +44,7 @@
       "delta": 0,
       "observation_date": "2026-12-05",
       "source_id": "nyc_council",
-      "status": "current"
+      "status": "stale"
     }
   ],
   "changes": [],
@@ -28508,5 +28508,12 @@
       }
     ]
   },
-  "errors": []
+  "errors": [
+    {
+      "code": "refresh_failed",
+      "message": "Legislative refresh failed; retained previous report.",
+      "source_id": "nyc_council",
+      "occurred_at": "2026-12-06T21:55:34.836262Z"
+    }
+  ]
 }
