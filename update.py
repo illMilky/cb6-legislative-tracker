@@ -5,7 +5,7 @@ from zoneinfo import ZoneInfo
 ROOT="https://webapi.legistar.com/v1/nyc"; OUT=Path("output"); OUT.mkdir(exist_ok=True)
 CACHE=OUT/"live_sponsor_cache.json"; SNAP=OUT/"live_previous_snapshot.json"; REPORT=OUT/"daily_report.json"
 ROSTER=json.loads(Path("config/cb6_council_roster.json").read_text())
-HEADERS={"User-Agent":"ForestHills-RegoPark-Legislative-Monitor/1.0"}
+HEADERS={"User-Agent":"ForestHills-RegoPark-Legislative-Monitor/1.0","Accept":"application/json"}
 TERMINAL=("enacted","adopted","filed (end of session)","withdrawn","vetoed","failed","rejected","law")
 def norm(x): return re.sub(r"[^a-z0-9]","",str(x or "").casefold())
 def api(path,token,params=None):
@@ -16,10 +16,23 @@ def api(path,token,params=None):
             if not isinstance(data,list): raise RuntimeError(f"Unexpected collection response: {path}")
             return data
         except urllib.error.HTTPError as e:
-            if e.code not in (429,500,502,503,504) or n==4: raise
+            if e.code in (401,403):
+                # Never log the request URL, token, or raw response body.
+                try:
+                    body=e.read(4096).decode("utf-8",errors="replace").casefold()
+                except Exception:
+                    body=""
+                if any(s in body for s in ("invalid token","token is invalid","expired token","token has expired","invalid api key","invalid access token")):
+                    hint="response indicates an invalid or expired credential"
+                elif any(s in body for s in ("access denied","request blocked","web application firewall","cloudflare","akamai")):
+                    hint="response indicates an access denial or gateway block; credential validity unconfirmed"
+                else:
+                    hint="provider rejected the request; credential validity unconfirmed"
+                raise RuntimeError(f"Legistar {path}: HTTP {e.code}; {hint}. Check the NYC Council API credential and provider availability.") from None
+            if e.code not in (429,500,502,503,504) or n==4: raise RuntimeError(f"Legistar {path}: HTTP {e.code}") from None
             time.sleep(min(2**n,20))
         except (urllib.error.URLError,TimeoutError):
-            if n==4: raise
+            if n==4: raise RuntimeError(f"Legistar {path}: network request failed after 5 attempts") from None
             time.sleep(min(2**n,20))
 def paged(path,token,params,size=500):
     out=[]; skip=0
@@ -79,7 +92,7 @@ def change_summary(current, previous, today, prior_stamp, stamp):
             "details_truncated": 0}
 
 def main():
-    token=os.environ.get("NYC_LEGISTAR_TOKEN")
+    token=os.environ.get("NYC_LEGISTAR_TOKEN","").strip()
     if not token: raise RuntimeError("NYC_LEGISTAR_TOKEN secret is missing")
     now=dt.datetime.now(dt.timezone.utc); today=now.astimezone(ZoneInfo('America/New_York')).date(); start=f"{today.year}-01-01"; end=f"{today.year+1}-01-01"
     aliases={norm(a):m for m in ROSTER["members"] for a in m["aliases"]}
