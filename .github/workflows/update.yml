@@ -2,9 +2,6 @@ name: Legislative Tracker
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/update.yml'] # one-time live verification
   schedule:
     - cron: '15 9,18 * * *' # Twice daily: 9:15 AM and 6:15 PM Eastern
       timezone: 'America/New_York'
@@ -54,7 +51,7 @@ jobs:
       - name: Generate GitHub Mobile dashboard
         run: python render_dashboard.py
       - name: Generate printable two-week calendar
-        if: github.event_name == 'workflow_dispatch' || github.event_name == 'push' || github.event.schedule == '0 12 * * 5'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 12 * * 5'
         run: python render_weekly_calendar.py
       - name: Save verified dashboard data
         run: |
