@@ -5,7 +5,7 @@ from zoneinfo import ZoneInfo
 ROOT="https://webapi.legistar.com/v1/nyc"; OUT=Path("output"); OUT.mkdir(exist_ok=True)
 CACHE=OUT/"live_sponsor_cache.json"; SNAP=OUT/"live_previous_snapshot.json"; REPORT=OUT/"daily_report.json"
 ROSTER=json.loads(Path("config/cb6_council_roster.json").read_text())
-HEADERS={"User-Agent":"ForestHills-RegoPark-Legislative-Monitor/1.0","Accept":"application/json"}
+HEADERS={"User-Agent":"GovMeetingsLegistarAPI","Accept":"application/json"}
 TERMINAL=("enacted","adopted","filed (end of session)","withdrawn","vetoed","failed","rejected","law")
 def norm(x): return re.sub(r"[^a-z0-9]","",str(x or "").casefold())
 def api(path,token,params=None):
