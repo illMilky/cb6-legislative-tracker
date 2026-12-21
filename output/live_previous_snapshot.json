@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T16:17:36.756294+00:00",
+  "generated_at_utc": "2026-12-21T22:06:31.212257+00:00",
   "records": {
     "74050": {
       "id": 74050,
@@ -9,7 +9,7 @@
       "introduced": "2026-12-17T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-19T10:57:20.31",
+      "last_modified": "2026-12-21T16:31:23.33",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -33,7 +33,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78445": {
       "id": 78445,
@@ -67,7 +67,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79790": {
       "id": 79790,
@@ -101,7 +101,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79891": {
       "id": 79891,
@@ -134,7 +134,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79914": {
       "id": 79914,
@@ -167,7 +167,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79928": {
       "id": 79928,
@@ -200,7 +200,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79929": {
       "id": 79929,
@@ -210,7 +210,7 @@
       "introduced": "2026-12-17T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-19T10:57:16.353",
+      "last_modified": "2026-12-21T21:25:50.617",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -234,7 +234,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79930": {
       "id": 79930,
@@ -244,7 +244,7 @@
       "introduced": "2026-12-17T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-19T10:57:27.46",
+      "last_modified": "2026-12-21T21:26:04.977",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -282,7 +282,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79934": {
       "id": 79934,
@@ -292,7 +292,7 @@
       "introduced": "2026-12-17T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-19T10:57:30.707",
+      "last_modified": "2026-12-21T21:26:18.08",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -316,7 +316,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79935": {
       "id": 79935,
@@ -350,7 +350,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79948": {
       "id": 79948,
@@ -384,7 +384,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79949": {
       "id": 79949,
@@ -461,7 +461,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79951": {
       "id": 79951,
@@ -494,7 +494,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79952": {
       "id": 79952,
@@ -528,7 +528,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79961": {
       "id": 79961,
@@ -562,7 +562,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79971": {
       "id": 79971,
@@ -595,7 +595,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "76049": {
       "id": 76049,
@@ -1419,7 +1419,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79732": {
       "id": 79732,
@@ -1530,7 +1530,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79757": {
       "id": 79757,
@@ -1676,7 +1676,7 @@
       "introduced": "2026-11-19T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-17T03:25:48.827",
+      "last_modified": "2026-12-21T16:39:22.077",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1687,7 +1687,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 10,
-          "sponsor_record_modified_utc": "2026-12-15T22:45:09.827",
+          "sponsor_record_modified_utc": "2026-12-21T16:37:44.383",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
           "first_seen_is_baseline": false
@@ -1699,7 +1699,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79791": {
       "id": 79791,
@@ -1939,7 +1939,7 @@
       "introduced": "2026-11-12T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-21T16:17:08.257",
+      "last_modified": "2026-12-21T16:17:51.283",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -2178,7 +2178,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79743": {
       "id": 79743,
@@ -2721,7 +2721,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78228": {
       "id": 78228,
@@ -2754,7 +2754,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78280": {
       "id": 78280,
@@ -2787,7 +2787,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78626": {
       "id": 78626,
@@ -2901,7 +2901,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79314": {
       "id": 79314,
@@ -2997,7 +2997,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79362": {
       "id": 79362,
@@ -3096,7 +3096,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79587": {
       "id": 79587,
@@ -3164,7 +3164,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79603": {
       "id": 79603,
@@ -3345,7 +3345,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77143": {
       "id": 77143,
@@ -3393,7 +3393,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78391": {
       "id": 78391,
@@ -3682,7 +3682,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79396": {
       "id": 79396,
@@ -3749,7 +3749,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79431": {
       "id": 79431,
@@ -3932,7 +3932,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79506": {
       "id": 79506,
@@ -4031,7 +4031,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79516": {
       "id": 79516,
@@ -4080,7 +4080,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79520": {
       "id": 79520,
@@ -4175,7 +4175,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79536": {
       "id": 79536,
@@ -4286,7 +4286,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78243": {
       "id": 78243,
@@ -4555,7 +4555,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78822": {
       "id": 78822,
@@ -4622,7 +4622,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78893": {
       "id": 78893,
@@ -4718,7 +4718,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79192": {
       "id": 79192,
@@ -4862,7 +4862,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79268": {
       "id": 79268,
@@ -5237,7 +5237,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79370": {
       "id": 79370,
@@ -5337,7 +5337,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79407": {
       "id": 79407,
@@ -5385,7 +5385,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-01T04:45:05.468452+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79412": {
       "id": 79412,
@@ -5496,7 +5496,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79464": {
       "id": 79464,
@@ -5529,7 +5529,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79465": {
       "id": 79465,
@@ -5687,7 +5687,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79161": {
       "id": 79161,
@@ -5850,7 +5850,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79238": {
       "id": 79238,
@@ -6008,7 +6008,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79247": {
       "id": 79247,
@@ -6066,7 +6066,7 @@
       "introduced": "2026-08-13T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-21T13:22:04.73",
+      "last_modified": "2026-12-21T21:58:21.747",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -6077,7 +6077,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 26,
-          "sponsor_record_modified_utc": "2026-12-21T13:21:01.677",
+          "sponsor_record_modified_utc": "2026-12-21T21:57:27.367",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
           "first_seen_is_baseline": false
@@ -6092,7 +6092,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 22,
-          "sponsor_record_modified_utc": "2026-12-21T13:21:01.687",
+          "sponsor_record_modified_utc": "2026-12-21T21:57:27.377",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -6107,7 +6107,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 16,
-          "sponsor_record_modified_utc": "2026-12-21T13:21:01.7",
+          "sponsor_record_modified_utc": "2026-12-21T21:57:27.39",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-25T23:08:09.868506+00:00",
           "first_seen_is_baseline": false
@@ -6121,7 +6121,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 4,
-          "sponsor_record_modified_utc": "2026-12-21T13:21:01.723",
+          "sponsor_record_modified_utc": "2026-12-21T21:57:27.413",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -6167,7 +6167,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79259": {
       "id": 79259,
@@ -6244,7 +6244,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79260": {
       "id": 79260,
@@ -6254,7 +6254,7 @@
       "introduced": "2026-08-13T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-09-30T15:53:59.357",
+      "last_modified": "2026-12-21T22:05:51.233",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -6265,7 +6265,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 12,
-          "sponsor_record_modified_utc": "2026-08-12T15:45:27.12",
+          "sponsor_record_modified_utc": "2026-12-21T22:03:03.73",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -6280,7 +6280,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 7,
-          "sponsor_record_modified_utc": "2026-08-12T15:45:27.133",
+          "sponsor_record_modified_utc": "2026-12-21T22:03:03.763",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -6295,7 +6295,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-08-12T15:45:27.133",
+          "sponsor_record_modified_utc": "2026-12-21T22:03:03.77",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -6309,7 +6309,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-08-12T15:45:27.143",
+          "sponsor_record_modified_utc": "2026-12-21T22:03:03.783",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -6421,7 +6421,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79290": {
       "id": 79290,
@@ -6455,7 +6455,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79300": {
       "id": 79300,
@@ -6601,7 +6601,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79308": {
       "id": 79308,
@@ -6664,7 +6664,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79313": {
       "id": 79313,
@@ -7919,7 +7919,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "76880": {
       "id": 76880,
@@ -8248,7 +8248,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78770": {
       "id": 78770,
@@ -8545,7 +8545,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78961": {
       "id": 78961,
@@ -8689,7 +8689,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78976": {
       "id": 78976,
@@ -9194,7 +9194,7 @@
       "introduced": "2026-06-11T00:00:00",
       "passed": "2026-12-17T00:00:00",
       "enacted": null,
-      "last_modified": "2026-12-19T10:59:44.99",
+      "last_modified": "2026-12-21T20:29:27.65",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -9218,7 +9218,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79041": {
       "id": 79041,
@@ -9416,7 +9416,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79050": {
       "id": 79050,
@@ -9513,7 +9513,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "79072": {
       "id": 79072,
@@ -9992,7 +9992,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78898": {
       "id": 78898,
@@ -10247,7 +10247,7 @@
       },
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78631": {
       "id": 78631,
@@ -10622,7 +10622,7 @@
       },
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78804": {
       "id": 78804,
@@ -10797,7 +10797,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78825": {
       "id": 78825,
@@ -10831,7 +10831,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78826": {
       "id": 78826,
@@ -10865,7 +10865,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78838": {
       "id": 78838,
@@ -11014,7 +11014,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78473": {
       "id": 78473,
@@ -11062,7 +11062,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78563": {
       "id": 78563,
@@ -11340,7 +11340,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78696": {
       "id": 78696,
@@ -12501,7 +12501,7 @@
       "introduced": "2026-04-16T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-18T11:36:58.817",
+      "last_modified": "2026-12-21T21:07:11.82",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -12513,7 +12513,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 31,
-          "sponsor_record_modified_utc": "2026-12-18T11:35:58.89",
+          "sponsor_record_modified_utc": "2026-12-21T20:45:24.36",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
           "first_seen_is_baseline": false
@@ -12527,7 +12527,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 27,
-          "sponsor_record_modified_utc": "2026-12-18T11:35:58.9",
+          "sponsor_record_modified_utc": "2026-12-21T20:45:24.367",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
           "first_seen_is_baseline": false
@@ -12542,7 +12542,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 26,
-          "sponsor_record_modified_utc": "2026-12-18T11:35:58.9",
+          "sponsor_record_modified_utc": "2026-12-21T20:45:24.37",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
           "first_seen_is_baseline": false
@@ -12556,7 +12556,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-12-18T11:35:58.943",
+          "sponsor_record_modified_utc": "2026-12-21T20:45:24.497",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -12568,7 +12568,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78590": {
       "id": 78590,
@@ -13103,7 +13103,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78661": {
       "id": 78661,
@@ -13538,7 +13538,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "76251": {
       "id": 76251,
@@ -13730,7 +13730,7 @@
       "introduced": "2026-03-26T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-11-10T18:46:11.93",
+      "last_modified": "2026-12-21T16:31:30.343",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -13741,7 +13741,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 6,
-          "sponsor_record_modified_utc": "2026-11-10T18:45:16.537",
+          "sponsor_record_modified_utc": "2026-12-21T16:28:10.213",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -13756,7 +13756,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 3,
-          "sponsor_record_modified_utc": "2026-11-10T18:45:16.543",
+          "sponsor_record_modified_utc": "2026-12-21T16:28:10.217",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -14738,7 +14738,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78543": {
       "id": 78543,
@@ -14999,7 +14999,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78337": {
       "id": 78337,
@@ -16088,7 +16088,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78215": {
       "id": 78215,
@@ -17076,7 +17076,7 @@
       "introduced": "2026-02-12T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-18T17:33:30.11",
+      "last_modified": "2026-12-21T16:47:41.633",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -17100,7 +17100,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77469": {
       "id": 77469,
@@ -17134,7 +17134,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77471": {
       "id": 77471,
@@ -17196,7 +17196,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77590": {
       "id": 77590,
@@ -18149,7 +18149,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "78026": {
       "id": 78026,
@@ -21095,7 +21095,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77122": {
       "id": 77122,
@@ -21239,7 +21239,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77128": {
       "id": 77128,
@@ -21871,7 +21871,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-17T17:55:13.26",
+      "last_modified": "2026-12-21T20:41:05.777",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -21883,7 +21883,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 32,
-          "sponsor_record_modified_utc": "2026-12-17T17:53:57.817",
+          "sponsor_record_modified_utc": "2026-12-21T20:38:41.4",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
           "first_seen_is_baseline": false
@@ -21898,7 +21898,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 30,
-          "sponsor_record_modified_utc": "2026-12-17T17:53:57.82",
+          "sponsor_record_modified_utc": "2026-12-21T20:38:41.403",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
           "first_seen_is_baseline": false
@@ -21912,7 +21912,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 29,
-          "sponsor_record_modified_utc": "2026-12-17T17:53:57.82",
+          "sponsor_record_modified_utc": "2026-12-21T20:38:41.403",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
           "first_seen_is_baseline": false
@@ -21926,7 +21926,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 5,
-          "sponsor_record_modified_utc": "2026-12-17T17:53:57.87",
+          "sponsor_record_modified_utc": "2026-12-21T20:38:41.447",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -21938,7 +21938,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77217": {
       "id": 77217,
@@ -23457,7 +23457,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77352": {
       "id": 77352,
@@ -24800,7 +24800,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77437": {
       "id": 77437,
@@ -24834,7 +24834,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77454": {
       "id": 77454,
@@ -25152,7 +25152,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77520": {
       "id": 77520,
@@ -25921,7 +25921,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77575": {
       "id": 77575,
@@ -26897,7 +26897,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-18T14:46:56.247",
+      "last_modified": "2026-12-21T20:44:56.887",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -26909,7 +26909,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 32,
-          "sponsor_record_modified_utc": "2026-12-18T14:45:10.73",
+          "sponsor_record_modified_utc": "2026-12-21T20:41:28.347",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
           "first_seen_is_baseline": false
@@ -26924,7 +26924,7 @@
           "api_name": "James F. Gennaro",
           "sponsor_id": 5273,
           "sequence": 29,
-          "sponsor_record_modified_utc": "2026-12-18T14:45:10.747",
+          "sponsor_record_modified_utc": "2026-12-21T20:41:28.35",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
           "first_seen_is_baseline": false
@@ -26938,7 +26938,7 @@
           "api_name": "Phil Wong ",
           "sponsor_id": 7900,
           "sequence": 28,
-          "sponsor_record_modified_utc": "2026-12-18T14:45:10.75",
+          "sponsor_record_modified_utc": "2026-12-21T20:41:28.353",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
           "first_seen_is_baseline": false
@@ -26952,7 +26952,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 17,
-          "sponsor_record_modified_utc": "2026-12-18T14:45:10.77",
+          "sponsor_record_modified_utc": "2026-12-21T20:41:28.37",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
           "first_seen_is_baseline": true
@@ -26964,7 +26964,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77639": {
       "id": 77639,
@@ -27472,7 +27472,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77676": {
       "id": 77676,
@@ -28427,7 +28427,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77742": {
       "id": 77742,
@@ -28476,7 +28476,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77747": {
       "id": 77747,
@@ -29718,7 +29718,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-18T17:33:15.023",
+      "last_modified": "2026-12-21T16:47:33.41",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -29742,7 +29742,7 @@
       "next_action": null,
       "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
       "first_seen_is_baseline": false,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     "77855": {
       "id": 77855,
