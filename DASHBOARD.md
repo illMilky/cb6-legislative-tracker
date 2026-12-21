@@ -2,128 +2,233 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Dec 05, 2026 at 10:59 PM EST
+**Last verified:** Dec 21, 2026 at 11:17 AM EST
 
-**NO CHANGES since previous scan**
+**CHANGED — 103 change(s) since previous scan**
+
+Newly tracked: 31, Status changes: 39, Sponsorship changes: 31, Agenda items added: 2
 
 
-**Active:** 577 · **New this week:** 28 · **Scheduled bills:** 14 · **Agenda actions:** 22
+**Active:** 589 · **New this week:** 62 · **Scheduled bills:** 2 · **Agenda actions:** 2
 
 > Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
 
+## Changes since previous scan
+
+- **NEW CHANGE** — [Res 0775-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=74050): Newly matched bill or resolution · Official introduction: Dec 17, 2026
+  - James F. Gennaro (District 24, Co-sponsor)
+- **NEW CHANGE** — [Res 0055-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77437): Newly matched bill or resolution · Official introduction: Jan 29, 2026
+  - James F. Gennaro (District 24, Co-sponsor)
+- **NEW CHANGE** — [Int 0528-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77468): Newly matched bill or resolution · Official introduction: Feb 12, 2026
+  - Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Res 0164-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77674): Newly matched bill or resolution · Official introduction: Jan 29, 2026
+  - James F. Gennaro (District 24, Co-sponsor)
+- **NEW CHANGE** — [Int 0334-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77848): Newly matched bill or resolution · Official introduction: Jan 29, 2026
+  - Lynn C. Schulman (District 29, Co-sponsor)
+- **NEW CHANGE** — [Res 0772-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78445): Newly matched bill or resolution · Official introduction: Dec 17, 2026
+  - James F. Gennaro (District 24, Co-sponsor)
+- **NEW CHANGE** — [Res 0464-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78819): Newly matched bill or resolution · Official introduction: May 14, 2026
+  - Phil Wong (District 30, Co-sponsor)
+- **NEW CHANGE** — [Res 0470-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78825): Newly matched bill or resolution · Official introduction: May 14, 2026
+  - James F. Gennaro (District 24, Co-sponsor)
+- **NEW CHANGE** — [Int 1054-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78886): Newly matched bill or resolution · Official introduction: Sep 10, 2026
+  - Shanel Thomas-Henry (District 21, Co-sponsor)
+- **NEW CHANGE** — [Int 1070-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79244): Newly matched bill or resolution · Official introduction: Sep 24, 2026
+  - Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); James F. Gennaro (District 24, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
+- **NEW CHANGE** — [Int 1006-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79290): Newly matched bill or resolution · Official introduction: Aug 13, 2026
+  - James F. Gennaro (District 24, Co-sponsor)
+- **NEW CHANGE** — [Int 1061-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79404): Newly matched bill or resolution · Official introduction: Sep 10, 2026
+  - Shanel Thomas-Henry (District 21, Co-sponsor)
+- **NEW CHANGE** — [Int 1072-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79411): Newly matched bill or resolution · Official introduction: Sep 24, 2026
+  - James F. Gennaro (District 24, Co-sponsor)
+- **NEW CHANGE** — [Int 1030-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79464): Newly matched bill or resolution · Official introduction: Sep 10, 2026
+  - Phil Wong (District 30, Co-sponsor)
+- **NEW CHANGE** — [Int 1088-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79499): Newly matched bill or resolution · Official introduction: Sep 24, 2026
+  - James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor)
+- **NEW CHANGE** — [Res 0721-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79715): Newly matched bill or resolution · Official introduction: Nov 12, 2026
+  - James F. Gennaro (District 24, Co-sponsor)
+- **NEW CHANGE** — [Int 1185-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79788): Newly matched bill or resolution · Official introduction: Nov 19, 2026
+  - Shanel Thomas-Henry (District 21, Co-sponsor)
+- **NEW CHANGE** — [Res 0769-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79790): Newly matched bill or resolution · Official introduction: Dec 17, 2026
+  - James F. Gennaro (District 24, Prime sponsor)
+- **NEW CHANGE** — [Int 1248-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79891): Newly matched bill or resolution · Official introduction: Dec 17, 2026
+  - Shanel Thomas-Henry (District 21, Co-sponsor)
+- **NEW CHANGE** — [Int 1251-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79914): Newly matched bill or resolution · Official introduction: Dec 17, 2026
+  - Shanel Thomas-Henry (District 21, Co-sponsor)
+_Showing 20 of 103 changes._
 
 ## Upcoming agenda actions
 
-### Dec 09, 2026
+### Feb 10, 2027
 
-- **[Int 0916-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78897) — Waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors.**
-  - Introduced: May 20, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor)
-  - Meeting: [Committee on Veterans](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22899&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-  - Meeting: [Committee on Small Business](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22900&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Res 0444-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77992) — Requiring State University of New York and City University of New York institutions which offer a master of social work degree program to offer a maternal mental health elective course to students. (S.10462/A.11315)**
-  - Introduced: Apr 30, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Meeting: [Committee on Mental Health and Substance Use](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22893&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-### Dec 10, 2026
-
-- **[Int 0524-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77469) — Records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities.**
-  - Introduced: Feb 12, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Int 0729-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78297) — Requiring pharmacies and food retail stores to staff self-service checkout areas and impose a 15-item maximum for self-service checkout purchases to help combat retail theft.**
-  - Introduced: Mar 10, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Int 1009-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79252) — Licensing of businesses that engage individuals to sell tickets in public spaces.**
-  - Introduced: Aug 13, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Int 1098-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79528) — Price disclosures by veterinary care facilities and publication of veterinary care facility price information.**
-  - Introduced: Sep 24, 2026 · Status: Committee
-  - Council member(s): Phil Wong (District 30, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Int 1121-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79315) — A program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration.**
-  - Introduced: Oct 08, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Meeting: [Committee on Children and Youth](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22865&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-  - Meeting: [Committee on Civil Service and Labor](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22866&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-  - Meeting: [Committee on Workforce Development](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22867&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Int 1186-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79749) — Human staffing at health clubs and certain non-food retail stores.**
-  - Introduced: Nov 19, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22827&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-### Dec 11, 2026
-
-- **[Int 0524-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77469) — Records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities.**
-  - Introduced: Feb 12, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22926&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Int 0729-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78297) — Requiring pharmacies and food retail stores to staff self-service checkout areas and impose a 15-item maximum for self-service checkout purchases to help combat retail theft.**
-  - Introduced: Mar 10, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22926&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Int 1009-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79252) — Licensing of businesses that engage individuals to sell tickets in public spaces.**
-  - Introduced: Aug 13, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22926&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Int 1098-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79528) — Price disclosures by veterinary care facilities and publication of veterinary care facility price information.**
-  - Introduced: Sep 24, 2026 · Status: Committee
-  - Council member(s): Phil Wong (District 30, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22926&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Int 1186-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79749) — Human staffing at health clubs and certain non-food retail stores.**
-  - Introduced: Nov 19, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22926&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Int 1187-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79723) — Requiring large private businesses to enable their customers to connect to a human customer service agent.**
-  - Introduced: Nov 19, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Meeting: [Committee on Consumer and Worker Protection](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22926&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-### Dec 15, 2026
-
-- **[Int 0852-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78660) — Requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action.**
-  - Introduced: Apr 16, 2026 · Status: Committee
-  - Council member(s): Phil Wong (District 30, Co-sponsor)
-  - Meeting: [Committee on Technology](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22921&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-### Dec 16, 2026
-
-- **[Int 0900-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78361) — Requiring payment of undisputed invoice amounts under city contracts.**
-  - Introduced: May 14, 2026 · Status: Committee
+- **[Int 0900-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78361) — Requiring payment of undisputed invoice amounts under city contracts.** — NEW CHANGE
+  - Introduced: May 14, 2026 · Status: Laid Over in Committee
   - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); James F. Gennaro (District 24, Co-sponsor)
-  - Meeting: [Committee on Contracts](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
+  - Meeting: [Committee on Contracts](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22870&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
 
-- **[Int 0901-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78788) — Payment of invoices during pending contract modifications on human services contracts.**
-  - Introduced: May 14, 2026 · Status: Committee
+- **[Int 0901-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78788) — Payment of invoices during pending contract modifications on human services contracts.** — NEW CHANGE
+  - Introduced: May 14, 2026 · Status: Laid Over in Committee
   - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); James F. Gennaro (District 24, Co-sponsor)
-  - Meeting: [Committee on Contracts](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Int 1045-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78959) — Requiring alternative invoicing methods during invoicing disruptions.**
-  - Introduced: Sep 10, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
-  - Meeting: [Committee on Contracts](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
-
-- **[Int 1047-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79249) — Establishing budget-readiness and invoiceability standards for human services contracts.**
-  - Introduced: Sep 10, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
-  - Meeting: [Committee on Contracts](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22896&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
+  - Meeting: [Committee on Contracts](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22870&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
 
 
 ## New or newly sponsored this week
+
+- **[Res 0775-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=74050) — Amend the public authorities law, in relation to including stormwater in the definition of sewage for purposes of certain water, sewer, and water and sewer authorities (S. 4071-B/A.7467-B).** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Laid Over in Committee
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Res 0772-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78445) — Criminal liability of corporations whose improper acts cause the death or physical injury of a person on an unmarked worksite (A.3992).** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Committee
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Res 0769-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79790) — The United States Environmental Protection Agency to preserve the 2024 National Primary Drinking Water Regulations for PFHxS, PFNA, GenX and the Hazard Index mixtures.** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Committee
+  - Council member(s): James F. Gennaro (District 24, Prime sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1248-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79891) — Distribution of voter registration materials to summer youth employment program participants.** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Committee
+  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1251-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79914) — Civil penalties for violations of independent expenditure requirements.** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Laid Over in Committee
+  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Res 0779-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79928) — Establish multidisciplinary personnel teams to ensure prompt, coordinated, and confidential sharing of information among professionals for effective identification, assessment, and delivery of housing and supportive services (S.10682/A.11700).** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Committee
+  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1241-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79929) — A public awareness and education campaign on prediction market trading addiction, and to repeal such local law upon the expiration thereof.** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Laid Over in Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1249-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79930) — Requiring the department of health and mental hygiene to study the disparate impacts of prediction market trading.** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Laid Over in Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Prime sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1250-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79934) — Preventing deceptive statements made by prediction markets to promote the buying, selling, and trading of certain types of event contracts and providing an enforcement mechanism against such practices.** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Laid Over in Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Res 0777-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79935) — Centers for Medicare & Medicaid Services to approve New York State's request for a five-year extension of its Medicaid Section 1115 Demonstration Waiver, including continued support for the Social Care Network program.** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Laid Over in Committee
+  - Council member(s): Lynn C. Schulman (District 29, Prime sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1240-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79948) — Requiring the department of sanitation to conduct a study regarding the feasibility of accommodations for religious practices that conflict with set-out times for solid waste and recyclable materials.** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Committee
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1227-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79949) — The naming of 87 thoroughfares and public places.** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Enacted (Mayor's Desk for Signature)
+  - Council member(s): Phil Wong (District 30, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); James F. Gennaro (District 24, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Res 0776-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79951) — FUTURES Act (S.10748).** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Committee
+  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Res 0778-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79952) — Patients Before Algorithms Act (H.R. 11193).** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Laid Over in Committee
+  - Council member(s): Lynn C. Schulman (District 29, Prime sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1247-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79961) — An independent study examining the use of plastic piping in plumbing systems.** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Committee
+  - Council member(s): Lynn C. Schulman (District 29, Prime sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Res 0780-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79971) — Establishing a central business district toll exemption for certain emergency medical technicians and fire protection inspectors; and employees of the fire department of the city of New York, respectively (, S.4897/A.5845 and S.2630/A.3586).** — NEW CHANGE
+  - Introduced: Dec 17, 2026 · Status: Committee
+  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1185-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79788) — Prohibiting the use of city resources to enforce restrictions on reproductive care.** — NEW CHANGE
+  - Introduced: Nov 19, 2026 · Status: Laid Over in Committee
+  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Res 0721-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79715) — Honoring the life, legacy, and enduring contributions of Becky Ogle.** — NEW CHANGE
+  - Introduced: Nov 12, 2026 · Status: Adopted
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor)
+  - Official passage: Dec 17, 2026
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1153-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79662) — Establishing a demonstration program for the installation and maintenance of intelligent speed assistance devices.** — NEW CHANGE
+  - Introduced: Oct 22, 2026 · Status: Laid Over in Committee
+  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); Phil Wong (District 30, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1105-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79544) — Providing an enforcement mechanism against unfair methods of competition, and unfair, deceptive, abusive, or unlawful acts or practices in business, trade, or commerce, and to deter the continuing use of such practices.** — NEW CHANGE
+  - Introduced: Oct 08, 2026 · Status: Committee
+  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1077-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77142) — Limiting the circumstances in which a person may be detained by the police department on a civil immigration detainer.** — NEW CHANGE
+  - Introduced: Sep 24, 2026 · Status: Laid Over in Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1078-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77143) — Limiting communication between the department of correction and federal immigration authorities.** — NEW CHANGE
+  - Introduced: Sep 24, 2026 · Status: Laid Over in Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1070-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79244) — Establishing a low-traffic neighborhood pilot program.** — NEW CHANGE
+  - Introduced: Sep 24, 2026 · Status: Laid Over in Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); James F. Gennaro (District 24, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1072-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79411) — The dissemination of information on the rent freeze program and training for participating agencies.** — NEW CHANGE
+  - Introduced: Sep 24, 2026 · Status: Enacted (Mayor's Desk for Signature)
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1088-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79499) — Informational toolkit on available programs, benefits, and services for older adults.** — NEW CHANGE
+  - Introduced: Sep 24, 2026 · Status: Enacted (Mayor's Desk for Signature)
+  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1094-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79516) — Establishing a pilot program for reporting Legionella test results to the department of health and mental hygiene, and to repeal such amendments upon the expiration thereof.** — NEW CHANGE
+  - Introduced: Sep 24, 2026 · Status: Enacted (Mayor's Desk for Signature)
+  - Council member(s): Lynn C. Schulman (District 29, Prime sponsor); James F. Gennaro (District 24, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Res 0622-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=75786) — Requiring covered municipalities in New York State to adopt a residential automated solar permitting platform (S.5781/A.6270).** — NEW CHANGE
+  - Introduced: Sep 10, 2026 · Status: Committee
+  - Council member(s): Phil Wong (District 30, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor); James F. Gennaro (District 24, Prime sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1054-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78886) — Requiring that officers fasten the safety belts of individuals in their custody during transportation.** — NEW CHANGE
+  - Introduced: Sep 10, 2026 · Status: Committee
+  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Res 0621-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79365) — Instruction in arts and music education to be incorporated into curriculums for all public-school students (S.6318A/A.6490B).** — NEW CHANGE
+  - Introduced: Sep 10, 2026 · Status: Committee
+  - Council member(s): Phil Wong (District 30, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1061-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79404) — Allowing customers to select a plaza as the location of a 311 complaint.** — NEW CHANGE
+  - Introduced: Sep 10, 2026 · Status: Committee
+  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+
+_Only 30 of 62 recent items are shown here._
+
+## Other active bills — most recently introduced
 
 - **[Int 1218-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=76049) — Installation of traffic calming devices during roadway resurfacing.**
   - Introduced: Dec 03, 2026 · Status: Committee
@@ -215,60 +320,17 @@
   - Council member(s): Phil Wong (District 30, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
+- **[Int 1202-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79674) — Department of consumer and worker protection and fire department authority to seal the premises of retailers of powered bicycles, powered mobility devices, or storage batteries.**
+  - Introduced: Nov 19, 2026 · Status: Laid Over in Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
+  - Next confirmed agenda item: Not scheduled
+
 - **[Int 1188-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79722) — Prohibiting the live boiling of crustaceans in food service establishments.**
   - Introduced: Nov 19, 2026 · Status: Committee
   - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
-- **[Int 1079-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79536) — Reporting on a hotline for survivors of gender-based violence.**
-  - Introduced: Sep 24, 2026 · Status: Enacted (Mayor's Desk for Signature)
-  - Council member(s): James F. Gennaro (District 24, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1029-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79407) — Establishing low-cost veterinary clinics.**
-  - Introduced: Sep 10, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Res 0593-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79241) — Expand authorizing language for the Commercial Property Assessed Clean Energy (“C-PACE”) Program (S.1335-B/A.5404-B).**
-  - Introduced: Aug 13, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); James F. Gennaro (District 24, Prime sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1012-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79250) — Establishing a 9/11 week of service.**
-  - Introduced: Aug 13, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); James F. Gennaro (District 24, Co-sponsor); Phil Wong (District 30, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 0985-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79301) — Establishment of a trade-in program concerning powered bicycles.**
-  - Introduced: Aug 13, 2026 · Status: Enacted (Mayor's Desk for Signature)
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); James F. Gennaro (District 24, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 0884-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78712) — Reporting on efforts to combat sexual harassment and equal employment opportunity violations at city agencies, and to repeal local law number 101 for the year 2018.**
-  - Introduced: Apr 30, 2026 · Status: Enacted (Mayor's Desk for Signature)
-  - Council member(s): James F. Gennaro (District 24, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 0124-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77393) — Establishment of a task force to study options for legislation and policy relating to making street design and infrastructure safer in consideration of the increased use of, and number of collisions involving, electric bicycles and electric scooters.**
-  - Introduced: Jan 29, 2026 · Status: Enacted (Mayor's Desk for Signature)
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor); James F. Gennaro (District 24, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 0140-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77431) — Requiring bird friendly materials in certain existing buildings and the development of a bird friendly materials workforce.**
-  - Introduced: Jan 29, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 0460-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77771) — Abolishing the criminal group database and prohibiting the establishment of a successor database.**
-  - Introduced: Jan 29, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-
-## Other active bills — most recently introduced
-
-- **[Int 1202-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79674) — Department of consumer and worker protection and fire department authority to seal the premises of retailers of powered bicycles, powered mobility devices, or storage batteries.**
+- **[Int 1187-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79723) — Requiring large private businesses to enable their customers to connect to a human customer service agent.** — NEW CHANGE
   - Introduced: Nov 19, 2026 · Status: Laid Over in Committee
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
@@ -276,6 +338,11 @@
 - **[Int 1198-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79732) — Notifying local elected officials of certain stop work orders.**
   - Introduced: Nov 19, 2026 · Status: Committee
   - Council member(s): James F. Gennaro (District 24, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor); Shanel Thomas-Henry (District 21, Prime sponsor)
+  - Next confirmed agenda item: Not scheduled
+
+- **[Int 1186-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79749) — Human staffing at health clubs and certain non-food retail stores.** — NEW CHANGE
+  - Introduced: Nov 19, 2026 · Status: Laid Over in Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
 - **[Int 1183-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79757) — Verification of compliant delivery devices operated by contracted delivery workers, and to repeal section 20-1526 of such code, relating to powered mobility devices of contracted delivery workers.**
@@ -313,147 +380,42 @@
   - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor); Phil Wong (District 30, Co-sponsor)
   - Next confirmed agenda item: Not scheduled
 
-- **[Int 1169-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79251) — Establishing a pilot program to support teen and young adult content creators.**
-  - Introduced: Nov 12, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1178-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79443) — Enabling respondents to submit proof of cured violations.**
-  - Introduced: Nov 12, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Prime sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1174-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79527) — Creation of an FDNY fire emergency dashboard.**
-  - Introduced: Nov 12, 2026 · Status: Laid Over in Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1158-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79678) — Charging tenants for keeping pets.**
-  - Introduced: Nov 12, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor); Lynn C. Schulman (District 29, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1166-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79690) — The denial of building permits where certain taxes and charges are owed to the city.**
-  - Introduced: Nov 12, 2026 · Status: Committee
-  - Council member(s): Phil Wong (District 30, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1173-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79693) — Requiring the department of corrections to conduct outreach to formerly incarcerated individuals regarding unclaimed commissary funds.**
-  - Introduced: Nov 12, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Res 0731-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79698) — Making full gun trace data and trends available upon request to municipal governments and academic institutions for policy research (A.B. 1743).**
-  - Introduced: Nov 12, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Res 0718-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79710) — Endorsing the boycott of Starbucks called for by Workers United-SEIU and encouraging City residents and agencies to refrain from purchasing Starbucks products until Starbucks finalizes a fair union contract.**
-  - Introduced: Nov 12, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1182-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79713) — Establishment of a department of emergency medical services.**
-  - Introduced: Nov 12, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1177-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79743) — Requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities.**
-  - Introduced: Nov 12, 2026 · Status: Laid Over in Committee
-  - Council member(s): Lynn C. Schulman (District 29, Prime sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1175-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79751) — A study and report on electrical capacity in certain residential buildings.**
-  - Introduced: Nov 12, 2026 · Status: Laid Over in Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1141-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=76885) — Rodent abatement during certain construction work.**
-  - Introduced: Oct 22, 2026 · Status: Committee
-  - Council member(s): Phil Wong (District 30, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Res 0700-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79002) — Who You Gonna Call? Act. (A.11075)**
-  - Introduced: Oct 22, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Prime sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Res 0687-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79248) — Drag Racing and Speeding Enforcement Act. (S.1768/A.2585)**
-  - Introduced: Oct 22, 2026 · Status: Committee
-  - Council member(s): James F. Gennaro (District 24, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Res 0697-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79395) — Declaring July 28 as World Hepatitis Day.**
-  - Introduced: Oct 22, 2026 · Status: Committee
-  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1136-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79410) — Adding a 311 complaint category for unattended powered mobility devices in common areas of class A multiple dwellings.**
-  - Introduced: Oct 22, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Res 0694-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79442) — MTA to include “good jobs” standards in its Request for Proposal for new subway cars and encourage rolling stock manufacturers receiving high-dollar value MTA contracts to enter into Community Benefits Agreements with impacted communities.**
-  - Introduced: Oct 22, 2026 · Status: Committee
-  - Council member(s): James F. Gennaro (District 24, Co-sponsor); Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Res 0688-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79542) — Regulating cryptocurrency kiosks and establishing statewide consumer protections against fraud and financial loss (S.9891-B/A.10899-C).**
-  - Introduced: Oct 22, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1134-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79568) — Requiring the department of health and mental hygiene to study gambling behaviors and the impact of casino openings.**
-  - Introduced: Oct 22, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1157-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79617) — Restricting the use of police department personnel and resources for precinct community council administration.**
-  - Introduced: Oct 22, 2026 · Status: Committee
-  - Council member(s): Phil Wong (District 30, Prime sponsor)
-  - Next confirmed agenda item: Not scheduled
-
-- **[Int 1137-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79646) — Workforce development for persons with disabilities and establishing a business incubator pilot program for such persons.**
-  - Introduced: Oct 22, 2026 · Status: Committee
-  - Council member(s): Shanel Thomas-Henry (District 21, Co-sponsor)
-  - Next confirmed agenda item: Not scheduled
-
 
 ## Recent change history (last 30 days of comparisons)
 
-- Int 1209-2026: Added: Shanel Thomas-Henry (Co-sponsor) · Official change date unavailable
-- Int 1012-2026: Added: Shanel Thomas-Henry (Co-sponsor) · Official change date unavailable
-- Res 0593-2026: Added: Shanel Thomas-Henry (Co-sponsor) · Official change date unavailable
-- Int 0460-2026: Newly matched bill or resolution · Official introduction: Jan 29, 2026
-- Int 1223-2026: Status: Introduced → Committee · Official change date unavailable
-- Int 1208-2026: Added: Lynn C. Schulman (Co-sponsor) · Official change date unavailable
-- Int 1208-2026: Status: Introduced → Committee · Official change date unavailable
-- Int 1209-2026: Added: Lynn C. Schulman (Co-sponsor) · Official change date unavailable
-- Int 1209-2026: Status: Introduced → Committee · Official change date unavailable
-- Res 0758-2026: Status: Introduced → Committee · Official change date unavailable
-- Res 0759-2026: Status: Introduced → Committee · Official change date unavailable
-- Int 1212-2026: Added: Lynn C. Schulman (Co-sponsor) · Official change date unavailable
-- Int 1212-2026: Status: Introduced → Committee · Official change date unavailable
-- Int 1075-2026: Status: Committee → Introduced · Official change date unavailable
-- Int 1080-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
-- Int 1099-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
-- Int 1214-2026: Status: Introduced → Committee · Official change date unavailable
-- Int 1062-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
-- Res 0760-2026: Added: Lynn C. Schulman (Co-sponsor) · Official change date unavailable
-- Res 0760-2026: Status: Introduced → Committee · Official change date unavailable
-- Int 1110-2026: Status: Reported from Committee → Enacted (Mayor's Desk for Signature) · Official change date unavailable
-- Int 1016-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
-- Int 0985-2026: Added: James F. Gennaro (Co-sponsor) · Official change date unavailable
-- Int 0985-2026: Status: Reported from Committee → Enacted (Mayor's Desk for Signature) · Official change date unavailable
-- Int 0988-2026: Status: Reported from Committee → Enacted (Mayor's Desk for Signature) · Official change date unavailable
-- Int 0960-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
-- Int 0959-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
-- Int 0953-2026: Status: Reported from Committee → Enacted (Mayor's Desk for Signature) · Official change date unavailable
-- Int 1076-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
-- Int 0389-2026: Status: Reported from Committee → Enacted (Mayor's Desk for Signature) · Official change date unavailable
+- Int 1186-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
+- Int 1187-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
+- Int 1153-2026: Added: Phil Wong (Co-sponsor); Added: Shanel Thomas-Henry (Co-sponsor) · Official change date unavailable
+- Res 0665-2026: Status: Laid Over in Committee → Adopted · Official change date unavailable
+- Int 1105-2026: Removed: James F. Gennaro (Co-sponsor) · Official change date unavailable
+- Int 1098-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
+- Int 1094-2026: Added: James F. Gennaro (Co-sponsor) · Official change date unavailable
+- Int 1094-2026: Status: Laid Over in Committee → Enacted (Mayor's Desk for Signature) · Official change date unavailable
+- Int 1075-2026: Status: Introduced → Laid Over in Committee · Official change date unavailable
+- Int 1051-2026: Status: Enacted (Mayor's Desk for Signature) → Enacted · Official change date unavailable
+- Int 1029-2026: Added: Phil Wong (Co-sponsor) · Official change date unavailable
+- Res 0621-2026: Added: Phil Wong (Co-sponsor) · Official change date unavailable
+- Int 1121-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
+- Int 1010-2026: Added: James F. Gennaro (Co-sponsor) · Official change date unavailable
+- Int 1010-2026: Status: Laid Over in Committee → Enacted (Mayor's Desk for Signature) · Official change date unavailable
+- Int 1017-2026: Added: James F. Gennaro (Co-sponsor) · Official change date unavailable
+- Int 1017-2026: Status: Laid Over in Committee → Enacted (Mayor's Desk for Signature) · Official change date unavailable
+- Res 0610-2026: Status: Laid Over in Committee → Adopted · Official change date unavailable
+- Res 0602-2026: Added: Lynn C. Schulman (Co-sponsor); Added: Phil Wong (Co-sponsor) · Official change date unavailable
+- Int 1009-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
+- Int 1047-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
+- Res 0593-2026: Added: Lynn C. Schulman (Co-sponsor); Added: Phil Wong (Co-sponsor) · Official change date unavailable
+- Res 0597-2026: Added: Phil Wong (Co-sponsor) · Official change date unavailable
+- Int 1128-2026: Status: Enacted (Mayor's Desk for Signature) → Enacted · Official change date unavailable
+- Int 0934-2026: Added: James F. Gennaro (Co-sponsor) · Official change date unavailable
+- Int 0934-2026: Status: Laid Over in Committee → Enacted (Mayor's Desk for Signature) · Official change date unavailable
+- Int 0942-2026: Added: Shanel Thomas-Henry (Co-sponsor) · Official change date unavailable
+- Res 0512-2026: Status: Laid Over in Committee → Adopted · Official change date unavailable
+- Int 0928-2026: Status: Enacted (Mayor's Desk for Signature) → Enacted · Official change date unavailable
+- Int 1045-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
 _More entries in the full JSON report._
 
-_Showing 14 scheduled bills and 30 other active bills; 577 active total._
+_Showing 2 scheduled bills and 30 other active bills; 589 active total._
 
 **[View full machine-readable report](output/daily_report.json)**
 
