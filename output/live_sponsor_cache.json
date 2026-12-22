@@ -1,43 +1,43 @@
 {
-  "generated_at_utc": "2026-12-22T14:01:48.609153+00:00",
+  "generated_at_utc": "2026-12-22T20:26:52.222508+00:00",
   "records": {
     "76096": {
-      "last_modified": "2026-11-20T16:07:32.533",
+      "last_modified": "2026-12-22T16:23:13.533",
       "sponsors": [],
       "date_schema": 1
     },
     "79535": {
-      "last_modified": "2026-12-18T17:45:58",
+      "last_modified": "2026-12-22T16:23:05.787",
       "sponsors": [],
       "date_schema": 1
     },
     "79594": {
-      "last_modified": "2026-11-30T04:24:07.513",
+      "last_modified": "2026-12-22T16:26:29.25",
       "sponsors": [],
       "date_schema": 1
     },
     "79595": {
-      "last_modified": "2026-11-26T05:40:45.15",
+      "last_modified": "2026-12-22T16:26:30.137",
       "sponsors": [],
       "date_schema": 1
     },
     "79596": {
-      "last_modified": "2026-12-01T15:16:23.593",
+      "last_modified": "2026-12-22T16:26:30.927",
       "sponsors": [],
       "date_schema": 1
     },
     "79597": {
-      "last_modified": "2026-12-14T15:54:38.16",
+      "last_modified": "2026-12-22T16:26:31.91",
       "sponsors": [],
       "date_schema": 1
     },
     "79645": {
-      "last_modified": "2026-12-18T17:41:09.34",
+      "last_modified": "2026-12-22T16:23:06.47",
       "sponsors": [],
       "date_schema": 1
     },
     "79657": {
-      "last_modified": "2026-12-10T20:51:38.587",
+      "last_modified": "2026-12-22T16:23:07.67",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -57,12 +57,12 @@
       "date_schema": 1
     },
     "79673": {
-      "last_modified": "2026-11-26T11:44:20.277",
+      "last_modified": "2026-12-22T16:23:09.133",
       "sponsors": [],
       "date_schema": 1
     },
     "79674": {
-      "last_modified": "2026-12-14T12:59:25.71",
+      "last_modified": "2026-12-22T16:23:14.177",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -97,12 +97,12 @@
       "date_schema": 1
     },
     "79717": {
-      "last_modified": "2026-12-16T18:41:19.397",
+      "last_modified": "2026-12-22T16:26:17.063",
       "sponsors": [],
       "date_schema": 1
     },
     "79722": {
-      "last_modified": "2026-12-02T14:27:42.37",
+      "last_modified": "2026-12-22T16:23:03.077",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -122,7 +122,7 @@
       "date_schema": 1
     },
     "79723": {
-      "last_modified": "2026-12-18T17:22:02.08",
+      "last_modified": "2026-12-22T16:23:01.83",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -157,7 +157,7 @@
       "date_schema": 1
     },
     "79732": {
-      "last_modified": "2026-12-08T13:55:11.983",
+      "last_modified": "2026-12-22T16:23:11.45",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -221,12 +221,12 @@
       "date_schema": 1
     },
     "79736": {
-      "last_modified": "2026-12-16T17:17:05.453",
+      "last_modified": "2026-12-22T16:23:12.89",
       "sponsors": [],
       "date_schema": 1
     },
     "79749": {
-      "last_modified": "2026-12-18T17:24:45.047",
+      "last_modified": "2026-12-22T16:23:00.953",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -247,12 +247,12 @@
       "date_schema": 1
     },
     "79750": {
-      "last_modified": "2026-11-23T21:28:06.197",
+      "last_modified": "2026-12-22T16:23:08.517",
       "sponsors": [],
       "date_schema": 1
     },
     "79757": {
-      "last_modified": "2026-11-25T21:27:23.38",
+      "last_modified": "2026-12-22T16:22:58.623",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -273,7 +273,7 @@
       "date_schema": 1
     },
     "79759": {
-      "last_modified": "2026-11-23T19:22:13.093",
+      "last_modified": "2026-12-22T16:23:02.493",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -294,7 +294,7 @@
       "date_schema": 1
     },
     "79773": {
-      "last_modified": "2026-11-20T16:07:28.237",
+      "last_modified": "2026-12-22T16:23:04.327",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -315,27 +315,27 @@
       "date_schema": 1
     },
     "79775": {
-      "last_modified": "2026-11-20T16:09:47.46",
+      "last_modified": "2026-12-22T16:26:18.16",
       "sponsors": [],
       "date_schema": 1
     },
     "79777": {
-      "last_modified": "2026-11-30T19:41:42.25",
+      "last_modified": "2026-12-22T16:26:19.887",
       "sponsors": [],
       "date_schema": 1
     },
     "79781": {
-      "last_modified": "2026-11-26T11:47:28.727",
+      "last_modified": "2026-12-22T16:23:12.187",
       "sponsors": [],
       "date_schema": 1
     },
     "79783": {
-      "last_modified": "2026-12-10T19:42:53.79",
+      "last_modified": "2026-12-22T16:22:59.35",
       "sponsors": [],
       "date_schema": 1
     },
     "79785": {
-      "last_modified": "2026-12-10T19:43:11.59",
+      "last_modified": "2026-12-22T16:23:03.603",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -356,7 +356,7 @@
       "date_schema": 1
     },
     "79788": {
-      "last_modified": "2026-12-21T16:39:22.077",
+      "last_modified": "2026-12-22T16:22:59.97",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -376,12 +376,12 @@
       "date_schema": 1
     },
     "79789": {
-      "last_modified": "2026-12-02T21:10:15.363",
+      "last_modified": "2026-12-22T16:23:05.207",
       "sponsors": [],
       "date_schema": 1
     },
     "79791": {
-      "last_modified": "2026-12-18T17:38:38.163",
+      "last_modified": "2026-12-22T16:23:10.58",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -402,42 +402,42 @@
       "date_schema": 1
     },
     "79792": {
-      "last_modified": "2026-12-21T16:31:10.153",
+      "last_modified": "2026-12-22T16:23:09.87",
       "sponsors": [],
       "date_schema": 1
     },
     "79801": {
-      "last_modified": "2026-12-08T19:43:20.527",
+      "last_modified": "2026-12-22T16:23:07.033",
       "sponsors": [],
       "date_schema": 1
     },
     "79809": {
-      "last_modified": "2026-11-20T16:09:47.68",
+      "last_modified": "2026-12-22T16:26:18.693",
       "sponsors": [],
       "date_schema": 1
     },
     "79813": {
-      "last_modified": "2026-11-24T18:59:57.237",
+      "last_modified": "2026-12-22T16:26:24.25",
       "sponsors": [],
       "date_schema": 1
     },
     "79814": {
-      "last_modified": "2026-12-14T20:59:38.903",
+      "last_modified": "2026-12-22T16:26:25.333",
       "sponsors": [],
       "date_schema": 1
     },
     "79816": {
-      "last_modified": "2026-11-24T20:01:35.86",
+      "last_modified": "2026-12-22T16:26:26.313",
       "sponsors": [],
       "date_schema": 1
     },
     "79817": {
-      "last_modified": "2026-11-24T19:59:50.507",
+      "last_modified": "2026-12-22T16:26:27.32",
       "sponsors": [],
       "date_schema": 1
     },
     "79818": {
-      "last_modified": "2026-11-20T16:09:52.367",
+      "last_modified": "2026-12-22T16:26:28.37",
       "sponsors": [],
       "date_schema": 1
     },
@@ -1270,7 +1270,7 @@
       "date_schema": 1
     },
     "79627": {
-      "last_modified": "2026-12-21T14:24:47.307",
+      "last_modified": "2026-12-22T19:42:46.387",
       "sponsors": [],
       "date_schema": 1
     },
@@ -1469,7 +1469,7 @@
       "date_schema": 1
     },
     "78228": {
-      "last_modified": "2026-12-21T06:24:25.887",
+      "last_modified": "2026-12-22T19:39:09.023",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1489,7 +1489,7 @@
       "date_schema": 1
     },
     "78280": {
-      "last_modified": "2026-12-21T06:24:37.067",
+      "last_modified": "2026-12-22T19:38:22.253",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -1549,7 +1549,7 @@
       "date_schema": 1
     },
     "79190": {
-      "last_modified": "2026-12-21T06:24:21.25",
+      "last_modified": "2026-12-22T19:38:46.433",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -2693,7 +2693,7 @@
       "date_schema": 1
     },
     "79528": {
-      "last_modified": "2026-12-15T20:21:09.267",
+      "last_modified": "2026-12-22T14:51:12.6",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -3012,7 +3012,7 @@
       "date_schema": 1
     },
     "78731": {
-      "last_modified": "2026-12-21T06:24:49.75",
+      "last_modified": "2026-12-22T19:37:58.553",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -3529,7 +3529,7 @@
       "date_schema": 1
     },
     "79354": {
-      "last_modified": "2026-12-09T14:05:57.837",
+      "last_modified": "2026-12-22T16:26:36.95",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -3791,7 +3791,7 @@
       "date_schema": 1
     },
     "79408": {
-      "last_modified": "2026-12-03T06:31:24.543",
+      "last_modified": "2026-12-22T16:26:37.837",
       "sponsors": [],
       "date_schema": 1
     },
@@ -4479,7 +4479,7 @@
       "date_schema": 1
     },
     "79252": {
-      "last_modified": "2026-12-15T22:47:02.28",
+      "last_modified": "2026-12-22T14:50:59.733",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -4927,7 +4927,7 @@
       "date_schema": 1
     },
     "79312": {
-      "last_modified": "2026-12-15T00:38:48.1",
+      "last_modified": "2026-12-22T14:50:47.55",
       "sponsors": [],
       "date_schema": 1
     },
@@ -6489,7 +6489,7 @@
       "date_schema": 1
     },
     "78901": {
-      "last_modified": "2026-12-03T06:19:04.863",
+      "last_modified": "2026-12-22T16:26:36.5",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -6745,7 +6745,7 @@
       "date_schema": 1
     },
     "78976": {
-      "last_modified": "2026-12-21T14:26:50.73",
+      "last_modified": "2026-12-22T19:22:23.39",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -8651,7 +8651,7 @@
       "date_schema": 1
     },
     "78461": {
-      "last_modified": "2026-12-08T15:20:48.357",
+      "last_modified": "2026-12-22T16:26:36.077",
       "sponsors": [],
       "date_schema": 1
     },
@@ -9213,7 +9213,7 @@
       "date_schema": 1
     },
     "78735": {
-      "last_modified": "2026-11-24T18:07:13.547",
+      "last_modified": "2026-12-22T16:26:35.55",
       "sponsors": [],
       "date_schema": 1
     },
@@ -11889,7 +11889,7 @@
       "date_schema": 1
     },
     "78297": {
-      "last_modified": "2026-12-15T19:04:06.677",
+      "last_modified": "2026-12-22T14:50:34.357",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -13033,7 +13033,7 @@
       "date_schema": 1
     },
     "78213": {
-      "last_modified": "2026-12-21T06:25:03.52",
+      "last_modified": "2026-12-22T19:37:34.003",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -13423,7 +13423,7 @@
       "date_schema": 1
     },
     "75141": {
-      "last_modified": "2026-12-02T18:31:49.937",
+      "last_modified": "2026-12-22T16:26:35.043",
       "sponsors": [],
       "date_schema": 1
     },
@@ -13974,7 +13974,7 @@
       "date_schema": 1
     },
     "77469": {
-      "last_modified": "2026-12-15T00:37:44.99",
+      "last_modified": "2026-12-22T14:50:16.823",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -16237,7 +16237,7 @@
       "date_schema": 1
     },
     "78092": {
-      "last_modified": "2026-12-11T18:45:27.16",
+      "last_modified": "2026-12-22T15:04:32.157",
       "sponsors": [],
       "date_schema": 1
     },
@@ -17530,7 +17530,7 @@
       "date_schema": 1
     },
     "77120": {
-      "last_modified": "2026-12-21T06:25:25.133",
+      "last_modified": "2026-12-22T19:36:43.17",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -19358,7 +19358,7 @@
       "date_schema": 1
     },
     "77322": {
-      "last_modified": "2026-11-28T00:48:49.993",
+      "last_modified": "2026-12-22T16:26:33.15",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -21355,7 +21355,7 @@
       "date_schema": 1
     },
     "77519": {
-      "last_modified": "2026-12-21T06:25:15.053",
+      "last_modified": "2026-12-22T19:37:09.47",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -22166,7 +22166,7 @@
       "date_schema": 1
     },
     "77579": {
-      "last_modified": "2026-12-08T15:20:21.947",
+      "last_modified": "2026-12-22T16:26:34.443",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -24208,7 +24208,7 @@
       "date_schema": 1
     },
     "77742": {
-      "last_modified": "2026-12-21T06:22:38.46",
+      "last_modified": "2026-12-22T19:36:17.473",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -24295,7 +24295,7 @@
       "date_schema": 1
     },
     "77751": {
-      "last_modified": "2026-12-08T15:20:00.733",
+      "last_modified": "2026-12-22T16:26:33.77",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -25469,7 +25469,7 @@
       "date_schema": 1
     },
     "77862": {
-      "last_modified": "2026-12-11T18:45:00.027",
+      "last_modified": "2026-12-22T15:04:19.14",
       "sponsors": [],
       "date_schema": 1
     },
@@ -26187,7 +26187,7 @@
       "date_schema": 1
     },
     "78293": {
-      "last_modified": "2026-12-21T21:08:09.23",
+      "last_modified": "2026-12-22T19:43:56.267",
       "sponsors": [],
       "date_schema": 1
     },
@@ -26294,17 +26294,17 @@
       "date_schema": 1
     },
     "79836": {
-      "last_modified": "2026-12-19T10:59:40.653",
+      "last_modified": "2026-12-22T19:58:41.66",
       "sponsors": [],
       "date_schema": 1
     },
     "79837": {
-      "last_modified": "2026-12-19T10:59:41.43",
+      "last_modified": "2026-12-22T16:47:13.203",
       "sponsors": [],
       "date_schema": 1
     },
     "79838": {
-      "last_modified": "2026-12-19T10:59:42.13",
+      "last_modified": "2026-12-22T19:55:27.583",
       "sponsors": [],
       "date_schema": 1
     },
@@ -26354,17 +26354,17 @@
       "date_schema": 1
     },
     "79898": {
-      "last_modified": "2026-12-19T10:57:07.133",
+      "last_modified": "2026-12-22T15:04:45.83",
       "sponsors": [],
       "date_schema": 1
     },
     "79900": {
-      "last_modified": "2026-12-19T10:57:08.14",
+      "last_modified": "2026-12-22T15:04:57.5",
       "sponsors": [],
       "date_schema": 1
     },
     "79914": {
-      "last_modified": "2026-12-19T10:57:31.11",
+      "last_modified": "2026-12-22T15:05:10.52",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -26404,7 +26404,7 @@
       "date_schema": 1
     },
     "79929": {
-      "last_modified": "2026-12-21T21:25:50.617",
+      "last_modified": "2026-12-22T16:23:18.207",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -26425,7 +26425,7 @@
       "date_schema": 1
     },
     "79930": {
-      "last_modified": "2026-12-21T21:26:04.977",
+      "last_modified": "2026-12-22T16:23:31.38",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -26460,7 +26460,7 @@
       "date_schema": 1
     },
     "79934": {
-      "last_modified": "2026-12-21T21:26:18.08",
+      "last_modified": "2026-12-22T16:23:44.117",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -26481,7 +26481,7 @@
       "date_schema": 1
     },
     "79935": {
-      "last_modified": "2026-12-19T10:57:22.183",
+      "last_modified": "2026-12-22T15:47:16.34",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -26612,7 +26612,7 @@
       "date_schema": 1
     },
     "79952": {
-      "last_modified": "2026-12-19T10:57:22.51",
+      "last_modified": "2026-12-22T15:47:33.577",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -26699,7 +26699,7 @@
       "date_schema": 1
     },
     "79971": {
-      "last_modified": "2026-12-19T10:57:35.1",
+      "last_modified": "2026-12-22T18:53:48.993",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -26710,7 +26710,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 3,
-          "sponsor_record_modified_utc": "2026-12-18T18:04:54.85",
+          "sponsor_record_modified_utc": "2026-12-22T18:52:36.39",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
           "first_seen_is_baseline": false
@@ -26719,12 +26719,12 @@
       "date_schema": 1
     },
     "79984": {
-      "last_modified": "2026-12-19T10:59:42.823",
+      "last_modified": "2026-12-22T19:59:14.393",
       "sponsors": [],
       "date_schema": 1
     },
     "79985": {
-      "last_modified": "2026-12-19T10:59:43.493",
+      "last_modified": "2026-12-22T16:48:05.053",
       "sponsors": [],
       "date_schema": 1
     },
