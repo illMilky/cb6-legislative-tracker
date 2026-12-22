@@ -60,6 +60,12 @@
   ],
   "historical_rosters": {
     "2024-2025": "Not yet configured. Do not apply the current roster retroactively to this session.",
-    "2026-2027": "Current roster above."
+    "2026-2029": "Current roster above; verify membership changes before updating."
+  },
+  "legislative_session": {
+    "label": "2026–2029",
+    "start": "2026-01-01",
+    "end_exclusive": "2030-01-01",
+    "source_url": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/charter-meetings/charter-meeting-2026-01-07.pdf"
   }
 }
