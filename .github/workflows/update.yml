@@ -2,6 +2,9 @@ name: Legislative Tracker
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/update.yml']
   schedule:
     - cron: '15 9,18 * * *' # Twice daily: 9:15 AM and 6:15 PM Eastern
       timezone: 'America/New_York'
@@ -30,6 +33,8 @@ jobs:
         run: python -m py_compile update.py render_dashboard.py render_weekly_calendar.py
       - name: Install UTS validator
         run: pip install jsonschema==4.23.0
+      - name: Regression tests
+        run: python -m unittest discover -s tests -v
       - name: Refresh Forest Hills / Rego Park NYC Council monitor
         id: refresh
         env:
@@ -39,14 +44,16 @@ jobs:
         run: |
           python scripts/export_uts.py
           python scripts/validate.py integration/latest.json
+          python scripts/validate.py integration/dashboard.json
       - name: Publish failed refresh health
         if: failure() && steps.refresh.outcome == 'failure'
         run: |
           python scripts/export_uts.py --failed
           python scripts/validate.py integration/latest.json
+          python scripts/validate.py integration/dashboard.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add integration/latest.json
+          git add integration/latest.json integration/dashboard.json
           if ! git diff --cached --quiet; then git commit -m 'Record failed legislative refresh'; git push; fi
       - name: Generate GitHub Mobile dashboard
         run: python render_dashboard.py
@@ -57,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add integration/latest.json DASHBOARD.md WEEKLY_CALENDAR.md output/daily_report.json output/live_previous_snapshot.json output/live_sponsor_cache.json
+          git add integration/latest.json integration/dashboard.json DASHBOARD.md WEEKLY_CALENDAR.md output/daily_report.json output/live_previous_snapshot.json output/live_sponsor_cache.json output/change_history.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh local NYC Council legislative monitor"
             git push

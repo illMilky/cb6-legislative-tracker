@@ -147,7 +147,7 @@ def render(report):
         "",
         f"**Active:** {report['active_count']} · **New this week:** {report['new_this_week_count']} · **Scheduled bills:** {len(scheduled_numbers)} · **Agenda actions:** {report.get('upcoming_actions_count', 0)}",
         "",
-        "> Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.",
+        "> Counts are based on the current-session Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.",
         "",
     ]
     if state == "changed":

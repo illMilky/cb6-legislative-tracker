@@ -4,6 +4,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 ROOT="https://webapi.legistar.com/v1/nyc"; OUT=Path("output"); OUT.mkdir(exist_ok=True)
 CACHE=OUT/"live_sponsor_cache.json"; SNAP=OUT/"live_previous_snapshot.json"; REPORT=OUT/"daily_report.json"
+ARCHIVE=OUT/"change_history.json"
 ROSTER=json.loads(Path("config/cb6_council_roster.json").read_text())
 HEADERS={"User-Agent":"GovMeetingsLegistarAPI","Accept":"application/json"}
 TERMINAL=("enacted","adopted","filed (end of session)","withdrawn","vetoed","failed","rejected","law")
@@ -91,14 +92,47 @@ def change_summary(current, previous, today, prior_stamp, stamp):
             "total": total, "counts": counts, "details": details,
             "details_truncated": 0}
 
+def session_windows(today, roster):
+    """Query one introduction year at a time within the explicitly verified session."""
+    session=roster["legislative_session"]
+    start=dt.date.fromisoformat(session["start"])
+    end=dt.date.fromisoformat(session["end_exclusive"])
+    if not start <= today < end:
+        raise RuntimeError("No verified legislative session configured for today; preserving prior report")
+    return [(max(start,dt.date(year,1,1)).isoformat(),
+             min(end,dt.date(year+1,1,1)).isoformat())
+            for year in range(start.year,today.year+1)]
+
+def collect_matters(today, token):
+    rows={}
+    for start,end in session_windows(today,ROSTER):
+        for m in paged("Matters",token,{"$filter":f"MatterIntroDate ge datetime'{start}' and MatterIntroDate lt datetime'{end}'","$orderby":"MatterIntroDate desc"}):
+            if m.get("MatterId") is not None and str(m.get("MatterFile") or "").startswith(("Int ","Res ")):
+                rows[str(m["MatterId"])]=m
+    return list(rows.values())
+
+def merge_history(*groups):
+    """Stable, idempotent append-only history; never prune the persistent archive."""
+    entries={}
+    for group in groups:
+        for entry in group:
+            key=json.dumps(entry,sort_keys=True,ensure_ascii=False)
+            entries[key]=entry
+    return sorted(entries.values(),key=lambda x:str(x.get("detected_at_utc") or ""))
+
+def atomic_json(path, value):
+    temp=path.with_suffix(".tmp")
+    temp.write_text(json.dumps(value,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    temp.replace(path)
+
 def main():
     token=os.environ.get("NYC_LEGISTAR_TOKEN","").strip()
     if not token: raise RuntimeError("NYC_LEGISTAR_TOKEN secret is missing")
-    now=dt.datetime.now(dt.timezone.utc); today=now.astimezone(ZoneInfo('America/New_York')).date(); start=f"{today.year}-01-01"; end=f"{today.year+1}-01-01"
+    now=dt.datetime.now(dt.timezone.utc); today=now.astimezone(ZoneInfo('America/New_York')).date()
+    session=ROSTER["legislative_session"]
     aliases={norm(a):m for m in ROSTER["members"] for a in m["aliases"]}
-    matters=paged("Matters",token,{"$filter":f"MatterIntroDate ge datetime'{start}' and MatterIntroDate lt datetime'{end}'","$orderby":"MatterIntroDate desc"})
-    matters=[m for m in matters if m.get("MatterId") is not None and str(m.get("MatterFile") or "").startswith(("Int ","Res "))]
-    if not matters: raise RuntimeError("No current-year Int/Res returned; preserving prior report")
+    matters=collect_matters(today,token)
+    if not matters: raise RuntimeError("No current-session Int/Res returned; preserving prior report")
     cache=json.loads(CACHE.read_text()).get("records",{}) if CACHE.exists() else {}
     refresh=[m for m in matters if cache.get(str(m["MatterId"]),{}).get("date_schema") != 1 or cache[str(m["MatterId"])].get("last_modified")!=m.get("MatterLastModifiedUtc")]
     def sponsors(m):
@@ -136,8 +170,10 @@ def main():
     for mid,r in current.items():
         r["upcoming_actions"]=sorted(linked.get(mid,[]),key=lambda x:x.get("date") or "")
         r["next_action"]=r["upcoming_actions"][0] if r["upcoming_actions"] else None
-    previous=json.loads(SNAP.read_text()).get("records",{}) if SNAP.exists() else {}
-    prior_stamp=json.loads(SNAP.read_text()).get("generated_at_utc") if SNAP.exists() else None
+    # This one normalized snapshot is the canonical set of matched legislative records.
+    previous_snapshot=json.loads(SNAP.read_text()) if SNAP.exists() else {}
+    previous=previous_snapshot.get("records",{})
+    prior_stamp=previous_snapshot.get("generated_at_utc")
     stamp=now.isoformat()
     for mid, record in current.items():
         older=previous.get(mid,{})
@@ -150,7 +186,9 @@ def main():
             s["first_seen_is_baseline"]=old.get("first_seen_is_baseline",True) if old else not bool(prior_stamp)
     changes=change_summary(current,previous,today,prior_stamp,stamp)
     previous_report=json.loads(REPORT.read_text()) if REPORT.exists() else {}
-    history=(previous_report.get("change_history") or []) + changes.get("details",[])
+    archived=json.loads(ARCHIVE.read_text()).get("entries",[]) if ARCHIVE.exists() else []
+    archive=merge_history(archived,previous_report.get("change_history") or [],changes.get("details",[]))
+    history=archive
     history=[x for x in history if str(x.get("detected_at_utc") or "")[:10] >= (today-dt.timedelta(days=30)).isoformat()]
     changed_numbers={x.get("number") for x in changes.get("details",[])}
     for record in current.values():
@@ -163,8 +201,11 @@ def main():
     new.sort(key=lambda r:r.get("introduced") or "",reverse=True)
     upcoming=sorted([{"bill":r["number"],"title":r["title"],"bill_url":r["url"],"sponsors":r["sponsors"],"introduced":r["introduced"],"changed_this_scan":r["changed_this_scan"],**a} for r in current.values() for a in r["upcoming_actions"]],key=lambda x:x.get("date") or "")
     stamp=now.isoformat()
-    report={"change_history":history,"change_summary":changes,"generated_at_utc":stamp,"source":"NYC Council Legistar API","scope":f"Current-year {today.year} Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.","roster_as_of":ROSTER.get("as_of"),"source_links":{"api":"https://council.nyc.gov/legislation/api/","legislation":"https://legistar.council.nyc.gov/"},"data_health":{"matters_scanned":len(matters),"sponsor_records_refreshed":len(refresh),"local_sponsored_matters":len(current),"events_scanned":len(events),"upcoming_actions_linked":len(upcoming),"historical_roster_verified":False},"active_count":len(active_rows),"new_this_week_count":len(new),"upcoming_actions_count":len(upcoming),"active":active_rows,"new_this_week":new,"upcoming_actions":upcoming[:100]}
-    REPORT.write_text(json.dumps(report,indent=2)+"\n"); SNAP.write_text(json.dumps({"generated_at_utc":stamp,"records":current},indent=2)+"\n"); CACHE.write_text(json.dumps({"generated_at_utc":stamp,"records":cache},indent=2)+"\n")
+    report={"change_history":history,"change_summary":changes,"generated_at_utc":stamp,"source":"NYC Council Legistar API","scope":f"Current-session {session['label']} Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.","roster_as_of":ROSTER.get("as_of"),"source_links":{"api":"https://council.nyc.gov/legislation/api/","legislation":"https://legistar.council.nyc.gov/"},"data_health":{"matters_scanned":len(matters),"sponsor_records_refreshed":len(refresh),"local_sponsored_matters":len(current),"events_scanned":len(events),"upcoming_actions_linked":len(upcoming),"historical_roster_verified":False},"active_count":len(active_rows),"new_this_week_count":len(new),"upcoming_actions_count":len(upcoming),"active":active_rows,"new_this_week":new,"upcoming_actions":upcoming}
+    atomic_json(REPORT,report)
+    atomic_json(SNAP,{"generated_at_utc":stamp,"records":current})
+    atomic_json(CACHE,{"generated_at_utc":stamp,"records":cache})
+    atomic_json(ARCHIVE,{"schema_version":1,"entries":archive})
     print("FOREST HILLS / REGO PARK // NYC COUNCIL MONITOR")
     print(f"Matters scanned: {len(matters)} | Sponsor records refreshed: {len(refresh)}")
     print(f"Local matters: {len(current)} | Active: {len(active_rows)} | New this week: {len(new)} | Upcoming actions: {len(upcoming)}")

@@ -23,7 +23,7 @@ No AI summaries, subject taxonomy, elaborate statistics, or per-bill alerts in t
 ## Current scope
 
 - NYC Council only.
-- Current-year Int and Res matters, with the configured current representative roster.
+- Current-session (2026–2029) Int and Res matters, with the configured current representative roster.
 - The current roster is maintained in `config/cb6_council_roster.json`.
 - The roster is a neighborhood-level discovery list, not an exact address-to-district geocoder.
 - Historical 2024–2025 results are not included in current-term totals until historical representatives are verified.
@@ -38,13 +38,21 @@ The daily GitHub Action runs `update.py` against the official NYC Council Legist
 
 The API token must be stored as the GitHub Actions repository secret `NYC_LEGISTAR_TOKEN`. Never commit the token.
 
+## Data architecture
+
+1. Collection: `update.py` fetches authoritative Legistar data by introduction year within the verified legislative session; it stops safely if the session configuration expires.
+2. Storage: `output/live_previous_snapshot.json` is the canonical normalized inventory and comparison baseline. The sponsor cache is an API performance aid. `output/daily_report.json` is a generated report. `output/change_history.json` is an append-only, de-duplicated change archive seeded from the available prior report; the daily report displays a rolling 30-day window.
+3. Presentation: `integration/latest.json` retains its existing complete UTS 1.0.0 contract. The additive `integration/dashboard.json` projection retains UTS health, metrics, events, and changes, plus complete new-bill and upcoming-action arrays; it omits the full active inventory and rolling history. This projection is version 1; older clients can continue using the complete feed. Both are validated before publication. The full report and calendar remain accessible unchanged.
+
+The personal dashboard may use the compact feed and fall back to the complete UTS feed. The 2026–2029 session is verified in the January 7, 2026 Charter Meeting City Record (linked from the roster). Future sessions and changes to the representative roster require verification before configuration changes.
+
 ## Important interpretation rules
 
 - The role of prime sponsor is determined from the first sponsor sequence across **all** sponsors on the matter; tracked local sponsors are not automatically treated as prime sponsors.
 - A matter appears once, even if multiple tracked representatives sponsor it.
 - A matter is active unless its official status indicates a terminal outcome (e.g. enacted, adopted, withdrawn, vetoed, or filed at end of session).
 - The next action is shown only when an upcoming official Council event agenda item links to the matter. Otherwise show “No date scheduled.”
-- “New this week” includes current-year introductions in the last seven days and newly detected local sponsorship changes.
+- “New this week” includes current-session introductions in the last seven days and newly detected local sponsorship changes.
 - A refresh failure preserves the previous report rather than publishing an empty or partial result.
 - Historical scans remain separate and are not the source of current-term local totals.
 
