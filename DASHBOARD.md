@@ -2,14 +2,14 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Dec 21, 2026 at 10:57 PM EST
+**Last verified:** Dec 22, 2026 at 09:01 AM EST
 
 **NO CHANGES since previous scan**
 
 
 **Active:** 589 · **New this week:** 61 · **Scheduled bills:** 2 · **Agenda actions:** 2
 
-> Counts are based on the current-year Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
+> Counts are based on the current-session Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
 
 
 ## Upcoming agenda actions
