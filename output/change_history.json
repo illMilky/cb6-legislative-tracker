@@ -8035,6 +8035,33 @@
         }
       ],
       "record_modified_utc": "2026-12-18T17:24:45.047"
+    },
+    {
+      "type": "agenda_added",
+      "number": "Int 0922-2026",
+      "title": "Requiring the department of health and mental hygiene to conduct a study on healthcare facilities and older adults.",
+      "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78911",
+      "description": "Agenda added: 2027-01-19 · Committee on Health",
+      "detected_at_utc": "2026-12-23T19:59:01.599278+00:00",
+      "introduced": "2026-05-20T00:00:00",
+      "sponsors": [
+        {
+          "member": "Lynn C. Schulman",
+          "district": 29,
+          "neighborhoods": [
+            "Forest Hills",
+            "Rego Park"
+          ],
+          "api_name": "Lynn C. Schulman",
+          "sponsor_id": 7818,
+          "sequence": 6,
+          "sponsor_record_modified_utc": "2026-11-30T14:33:56.197",
+          "role": "Co-sponsor",
+          "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+          "first_seen_is_baseline": true
+        }
+      ],
+      "record_modified_utc": "2026-12-23T15:51:53.04"
     }
   ]
 }

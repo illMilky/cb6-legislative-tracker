@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "tracker_id": "cb6-legislative",
   "tracker_name": "Forest Hills / Rego Park Legislative Tracker",
-  "last_checked_at": "2026-12-23T03:21:54.321078Z",
-  "last_successful_update": "2026-12-23T03:21:46.205536Z",
+  "last_checked_at": "2026-12-23T19:59:05.839967Z",
+  "last_successful_update": "2026-12-23T19:59:01.599278Z",
   "status": "healthy",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "unit": "count",
       "previous_value": 589,
       "delta": 0,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "source_id": "nyc_council",
       "status": "current"
     },
@@ -31,24 +31,42 @@
       "unit": "count",
       "previous_value": 61,
       "delta": 0,
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "source_id": "nyc_council",
       "status": "current"
     },
     {
       "id": "upcoming_actions_count",
       "label": "Upcoming agenda actions",
-      "value": 2,
+      "value": 3,
       "unit": "count",
       "previous_value": 2,
-      "delta": 0,
-      "observation_date": "2026-12-22",
+      "delta": 1,
+      "observation_date": "2026-12-23",
       "source_id": "nyc_council",
       "status": "current"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "ce9198e48fcfb86d38d89f723a250bf2e39ab66e0193b9dd433fc582519a37fb",
+      "title": "Int 0922-2026: Agenda added: 2027-01-19 · Committee on Health",
+      "kind": "modified",
+      "detected_at": "2026-12-23T19:59:01.599278Z",
+      "source_id": "nyc_council",
+      "record_id": "Int 0922-2026"
+    }
+  ],
   "events": [
+    {
+      "id": "becdf180b3d2560022f42f3dbcdd3dd98dcb195dedc358eb73d8f91d174ee353",
+      "title": "Int 0922-2026 — Committee on Health",
+      "start": "2027-01-19",
+      "end": null,
+      "category": "legislative_agenda",
+      "source_id": "nyc_council",
+      "url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22960&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
+    },
     {
       "id": "69e833b75802dc8d147493b94ccf5cd6b03ec5c13ad69168298e02ec77fab5a6",
       "title": "Int 0900-2026 — Committee on Contracts",
@@ -70,7 +88,7 @@
   ],
   "data": {
     "projection_version": 1,
-    "generated_at_utc": "2026-12-23T03:21:46.205536+00:00",
+    "generated_at_utc": "2026-12-23T19:59:01.599278+00:00",
     "scope": "Current-session 2026–2029 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
     "new_this_week": [
       {
@@ -1110,7 +1128,7 @@
         "introduced": "2026-09-10T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-18T11:47:01.847",
+        "last_modified": "2026-12-23T14:33:13.827",
         "sponsors": [
           {
             "member": "Phil Wong",
@@ -1121,7 +1139,7 @@
             "api_name": "Phil Wong ",
             "sponsor_id": 7900,
             "sequence": 30,
-            "sponsor_record_modified_utc": "2026-12-18T11:45:50.987",
+            "sponsor_record_modified_utc": "2026-12-23T14:32:35.667",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
             "first_seen_is_baseline": false
@@ -1136,7 +1154,7 @@
             "api_name": "Lynn C. Schulman",
             "sponsor_id": 7818,
             "sequence": 25,
-            "sponsor_record_modified_utc": "2026-12-18T11:45:50.997",
+            "sponsor_record_modified_utc": "2026-12-23T14:32:35.677",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
             "first_seen_is_baseline": false
@@ -1150,7 +1168,7 @@
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
             "sequence": 6,
-            "sponsor_record_modified_utc": "2026-12-18T11:45:51.033",
+            "sponsor_record_modified_utc": "2026-12-23T14:32:35.717",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -1165,7 +1183,7 @@
             "api_name": "James F. Gennaro",
             "sponsor_id": 5273,
             "sequence": 0,
-            "sponsor_record_modified_utc": "2026-12-18T11:45:51.043",
+            "sponsor_record_modified_utc": "2026-12-23T14:32:35.727",
             "role": "Prime sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -1505,7 +1523,7 @@
         "introduced": "2026-08-13T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-21T14:25:16.07",
+        "last_modified": "2026-12-23T14:30:04.12",
         "sponsors": [
           {
             "member": "Phil Wong",
@@ -1516,7 +1534,7 @@
             "api_name": "Phil Wong ",
             "sponsor_id": 7900,
             "sequence": 31,
-            "sponsor_record_modified_utc": "2026-12-18T11:44:04.087",
+            "sponsor_record_modified_utc": "2026-12-23T14:29:10.807",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
             "first_seen_is_baseline": false
@@ -1531,7 +1549,7 @@
             "api_name": "Lynn C. Schulman",
             "sponsor_id": 7818,
             "sequence": 26,
-            "sponsor_record_modified_utc": "2026-12-18T11:44:04.097",
+            "sponsor_record_modified_utc": "2026-12-23T14:29:10.817",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
             "first_seen_is_baseline": false
@@ -1545,7 +1563,7 @@
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
             "sequence": 20,
-            "sponsor_record_modified_utc": "2026-12-18T11:44:04.11",
+            "sponsor_record_modified_utc": "2026-12-23T14:29:10.83",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-12-04T22:01:55.729552+00:00",
             "first_seen_is_baseline": false
@@ -1560,7 +1578,7 @@
             "api_name": "James F. Gennaro",
             "sponsor_id": 5273,
             "sequence": 0,
-            "sponsor_record_modified_utc": "2026-12-18T11:44:04.15",
+            "sponsor_record_modified_utc": "2026-12-23T14:29:10.867",
             "role": "Prime sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -1582,7 +1600,7 @@
         "introduced": "2026-08-13T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-17T01:24:32.253",
+        "last_modified": "2026-12-23T14:31:46.51",
         "sponsors": [
           {
             "member": "Phil Wong",
@@ -1593,7 +1611,7 @@
             "api_name": "Phil Wong ",
             "sponsor_id": 7900,
             "sequence": 35,
-            "sponsor_record_modified_utc": "2026-12-17T01:23:55.49",
+            "sponsor_record_modified_utc": "2026-12-23T14:31:03.807",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
             "first_seen_is_baseline": false
@@ -1608,7 +1626,7 @@
             "api_name": "Lynn C. Schulman",
             "sponsor_id": 7818,
             "sequence": 32,
-            "sponsor_record_modified_utc": "2026-12-17T01:23:55.497",
+            "sponsor_record_modified_utc": "2026-12-23T14:31:03.817",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
             "first_seen_is_baseline": false
@@ -1623,7 +1641,7 @@
             "api_name": "James F. Gennaro",
             "sponsor_id": 5273,
             "sequence": 23,
-            "sponsor_record_modified_utc": "2026-12-17T01:23:55.513",
+            "sponsor_record_modified_utc": "2026-12-23T14:31:03.847",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -1637,7 +1655,7 @@
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
             "sequence": 22,
-            "sponsor_record_modified_utc": "2026-12-17T01:23:55.513",
+            "sponsor_record_modified_utc": "2026-12-23T14:31:03.85",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -2139,7 +2157,7 @@
         "introduced": "2026-04-30T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-18T15:18:26.773",
+        "last_modified": "2026-12-23T14:35:11.953",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -2151,7 +2169,7 @@
             "api_name": "James F. Gennaro",
             "sponsor_id": 5273,
             "sequence": 29,
-            "sponsor_record_modified_utc": "2026-12-18T14:47:21.513",
+            "sponsor_record_modified_utc": "2026-12-23T14:34:31.793",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
             "first_seen_is_baseline": false
@@ -2165,7 +2183,7 @@
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
             "sequence": 13,
-            "sponsor_record_modified_utc": "2026-12-18T14:47:21.55",
+            "sponsor_record_modified_utc": "2026-12-23T14:34:31.83",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -2486,7 +2504,7 @@
         "introduced": "2026-02-12T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-18T11:39:46.64",
+        "last_modified": "2026-12-23T13:06:16.33",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -2498,7 +2516,7 @@
             "api_name": "James F. Gennaro",
             "sponsor_id": 5273,
             "sequence": 24,
-            "sponsor_record_modified_utc": "2026-12-18T11:38:24.65",
+            "sponsor_record_modified_utc": "2026-12-23T13:05:22.917",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
             "first_seen_is_baseline": false
@@ -2512,7 +2530,7 @@
             "api_name": "Phil Wong ",
             "sponsor_id": 7900,
             "sequence": 23,
-            "sponsor_record_modified_utc": "2026-12-18T11:38:24.653",
+            "sponsor_record_modified_utc": "2026-12-23T13:05:22.92",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-12-21T16:17:36.756294+00:00",
             "first_seen_is_baseline": false
@@ -2526,7 +2544,7 @@
             "api_name": "Shanel Thomas-Henry ",
             "sponsor_id": 7898,
             "sequence": 10,
-            "sponsor_record_modified_utc": "2026-12-18T11:38:24.68",
+            "sponsor_record_modified_utc": "2026-12-23T13:05:22.957",
             "role": "Co-sponsor",
             "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
             "first_seen_is_baseline": true
@@ -2992,6 +3010,35 @@
     ],
     "upcoming_actions": [
       {
+        "bill": "Int 0922-2026",
+        "title": "Requiring the department of health and mental hygiene to conduct a study on healthcare facilities and older adults.",
+        "bill_url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78911",
+        "sponsors": [
+          {
+            "member": "Lynn C. Schulman",
+            "district": 29,
+            "neighborhoods": [
+              "Forest Hills",
+              "Rego Park"
+            ],
+            "api_name": "Lynn C. Schulman",
+            "sponsor_id": 7818,
+            "sequence": 6,
+            "sponsor_record_modified_utc": "2026-11-30T14:33:56.197",
+            "role": "Co-sponsor",
+            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
+            "first_seen_is_baseline": true
+          }
+        ],
+        "introduced": "2026-05-20T00:00:00",
+        "changed_this_scan": true,
+        "date": "2027-01-19T00:00:00",
+        "event": "Committee on Health",
+        "event_name": null,
+        "item_action": "A Local Law in relation to requiring the department of health and mental hygiene to conduct a study on healthcare facilities and older adults",
+        "event_url": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22960&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3"
+      },
+      {
         "bill": "Int 0900-2026",
         "title": "Requiring payment of undisputed invoice amounts under city contracts.",
         "bill_url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78361",
@@ -3138,7 +3185,7 @@
     ],
     "active_count": 589,
     "new_this_week_count": 61,
-    "upcoming_actions_count": 2
+    "upcoming_actions_count": 3
   },
   "errors": []
 }

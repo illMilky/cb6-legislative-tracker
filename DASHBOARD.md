@@ -2,17 +2,30 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Dec 22, 2026 at 10:21 PM EST
+**Last verified:** Dec 23, 2026 at 02:59 PM EST
 
-**NO CHANGES since previous scan**
+**CHANGED — 1 change(s) since previous scan**
+
+Agenda items added: 1
 
 
-**Active:** 589 · **New this week:** 61 · **Scheduled bills:** 2 · **Agenda actions:** 2
+**Active:** 589 · **New this week:** 61 · **Scheduled bills:** 3 · **Agenda actions:** 3
 
 > Counts are based on the current-session Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
 
+## Changes since previous scan
+
+- **NEW CHANGE** — [Int 0922-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78911): Agenda added: 2027-01-19 · Committee on Health · Official change date unavailable
+  - Lynn C. Schulman (District 29, Co-sponsor)
 
 ## Upcoming agenda actions
+
+### Jan 19, 2027
+
+- **[Int 0922-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78911) — Requiring the department of health and mental hygiene to conduct a study on healthcare facilities and older adults.** — NEW CHANGE
+  - Introduced: May 20, 2026 · Status: Committee
+  - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
+  - Meeting: [Committee on Health](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22960&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)
 
 ### Feb 10, 2027
 
@@ -338,6 +351,7 @@ _Only 30 of 61 recent items are shown here._
 
 ## Recent change history (last 30 days of comparisons)
 
+- Int 0922-2026: Agenda added: 2027-01-19 · Committee on Health · Official change date unavailable
 - Int 1186-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
 - Int 1187-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
 - Int 1153-2026: Added: Phil Wong (Co-sponsor); Added: Shanel Thomas-Henry (Co-sponsor) · Official change date unavailable
@@ -367,10 +381,9 @@ _Only 30 of 61 recent items are shown here._
 - Int 0942-2026: Added: Shanel Thomas-Henry (Co-sponsor) · Official change date unavailable
 - Res 0512-2026: Status: Laid Over in Committee → Adopted · Official change date unavailable
 - Int 0928-2026: Status: Enacted (Mayor's Desk for Signature) → Enacted · Official change date unavailable
-- Int 1045-2026: Status: Committee → Laid Over in Committee · Official change date unavailable
 _More entries in the full JSON report._
 
-_Showing 2 scheduled bills and 30 other active bills; 589 active total._
+_Showing 3 scheduled bills and 30 other active bills; 589 active total._
 
 **[View full machine-readable report](output/daily_report.json)**
 
