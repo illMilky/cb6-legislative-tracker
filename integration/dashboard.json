@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "tracker_id": "cb6-legislative",
   "tracker_name": "Forest Hills / Rego Park Legislative Tracker",
-  "last_checked_at": "2026-12-22T20:27:02.926915Z",
-  "last_successful_update": "2026-12-22T20:26:52.222508Z",
+  "last_checked_at": "2026-12-23T03:21:54.321078Z",
+  "last_successful_update": "2026-12-23T03:21:46.205536Z",
   "status": "healthy",
   "sources": [
     {
@@ -70,7 +70,7 @@
   ],
   "data": {
     "projection_version": 1,
-    "generated_at_utc": "2026-12-22T20:26:52.222508+00:00",
+    "generated_at_utc": "2026-12-23T03:21:46.205536+00:00",
     "scope": "Current-session 2026–2029 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
     "new_this_week": [
       {
@@ -979,7 +979,7 @@
         "introduced": "2026-09-24T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-19T10:59:22.887",
+        "last_modified": "2026-12-22T20:54:47.99",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -1013,7 +1013,7 @@
         "introduced": "2026-09-24T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-19T10:59:16.06",
+        "last_modified": "2026-12-22T20:42:46.383",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -1061,7 +1061,7 @@
         "introduced": "2026-09-24T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-19T10:59:29.927",
+        "last_modified": "2026-12-22T20:58:43.757",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -1381,7 +1381,7 @@
         "introduced": "2026-08-13T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-20T04:42:48.107",
+        "last_modified": "2026-12-22T20:41:41.263",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -1659,7 +1659,7 @@
         "introduced": "2026-08-13T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-19T10:59:27.067",
+        "last_modified": "2026-12-22T20:56:24.153",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -1693,7 +1693,7 @@
         "introduced": "2026-08-13T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-19T10:59:27.44",
+        "last_modified": "2026-12-22T20:57:43.463",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -1741,7 +1741,7 @@
         "introduced": "2026-08-13T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-19T10:59:18.313",
+        "last_modified": "2026-12-22T20:52:53.383",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -2009,7 +2009,7 @@
         "introduced": "2026-06-11T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-19T10:59:17.877",
+        "last_modified": "2026-12-22T20:51:54.683",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -2105,7 +2105,7 @@
         "introduced": "2026-05-14T00:00:00",
         "passed": "2026-12-17T00:00:00",
         "enacted": null,
-        "last_modified": "2026-12-19T10:59:44.653",
+        "last_modified": "2026-12-22T21:01:02.94",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -2389,7 +2389,7 @@
         "introduced": "2026-03-26T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-21T14:23:09.39",
+        "last_modified": "2026-12-22T20:47:54.82",
         "sponsors": [
           {
             "member": "Shanel Thomas-Henry",
@@ -2548,7 +2548,7 @@
         "introduced": "2026-02-12T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-19T10:59:17.063",
+        "last_modified": "2026-12-22T20:49:09.497",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -2769,7 +2769,7 @@
         "introduced": "2026-01-29T00:00:00",
         "passed": "2026-12-17T00:00:00",
         "enacted": null,
-        "last_modified": "2026-12-19T10:59:43.877",
+        "last_modified": "2026-12-22T20:59:56.03",
         "sponsors": [
           {
             "member": "James F. Gennaro",
@@ -2803,7 +2803,7 @@
         "introduced": "2026-01-29T00:00:00",
         "passed": null,
         "enacted": null,
-        "last_modified": "2026-12-19T10:59:17.47",
+        "last_modified": "2026-12-22T20:50:33.323",
         "sponsors": [
           {
             "member": "Lynn C. Schulman",
@@ -2929,7 +2929,7 @@
         "introduced": "2026-01-29T00:00:00",
         "passed": "2026-12-17T00:00:00",
         "enacted": null,
-        "last_modified": "2026-12-19T10:59:44.263",
+        "last_modified": "2026-12-22T21:00:31.1",
         "sponsors": [
           {
             "member": "James F. Gennaro",
