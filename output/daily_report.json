@@ -8064,49 +8064,21 @@
     }
   ],
   "change_summary": {
-    "state": "changed",
-    "previous_scan": "2026-12-23T03:21:46.205536+00:00",
-    "total": 1,
+    "state": "no_changes",
+    "previous_scan": "2026-12-23T19:59:01.599278+00:00",
+    "total": 0,
     "counts": {
       "newly_tracked": 0,
       "no_longer_tracked": 0,
       "status_changed": 0,
       "sponsorship_changed": 0,
-      "agenda_added": 1,
+      "agenda_added": 0,
       "agenda_removed": 0
     },
-    "details": [
-      {
-        "type": "agenda_added",
-        "number": "Int 0922-2026",
-        "title": "Requiring the department of health and mental hygiene to conduct a study on healthcare facilities and older adults.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78911",
-        "description": "Agenda added: 2027-01-19 · Committee on Health",
-        "detected_at_utc": "2026-12-23T19:59:01.599278+00:00",
-        "introduced": "2026-05-20T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 6,
-            "sponsor_record_modified_utc": "2026-11-30T14:33:56.197",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-12-23T15:51:53.04"
-      }
-    ],
+    "details": [],
     "details_truncated": 0
   },
-  "generated_at_utc": "2026-12-23T19:59:01.599278+00:00",
+  "generated_at_utc": "2026-12-24T03:21:20.556204+00:00",
   "source": "NYC Council Legistar API",
   "scope": "Current-session 2026–2029 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
   "roster_as_of": "2026-11-21",
@@ -8116,9 +8088,9 @@
   },
   "data_health": {
     "matters_scanned": 2042,
-    "sponsor_records_refreshed": 36,
+    "sponsor_records_refreshed": 1,
     "local_sponsored_matters": 737,
-    "events_scanned": 29,
+    "events_scanned": 31,
     "upcoming_actions_linked": 3,
     "historical_roster_verified": false
   },
@@ -8172,7 +8144,7 @@
       },
       "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
       "first_seen_is_baseline": true,
-      "changed_this_scan": true
+      "changed_this_scan": false
     },
     {
       "id": 78361,
@@ -30170,7 +30142,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-23T13:16:48.947",
+      "last_modified": "2026-12-23T21:24:28.72",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -30182,7 +30154,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-23T13:15:48.327",
+          "sponsor_record_modified_utc": "2026-12-23T21:23:31.03",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -30196,7 +30168,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-12-23T13:15:48.327",
+          "sponsor_record_modified_utc": "2026-12-23T21:23:31.03",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -34183,7 +34155,7 @@
         }
       ],
       "introduced": "2026-05-20T00:00:00",
-      "changed_this_scan": true,
+      "changed_this_scan": false,
       "date": "2027-01-19T00:00:00",
       "event": "Committee on Health",
       "event_name": null,

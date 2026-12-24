@@ -2,27 +2,21 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Dec 23, 2026 at 02:59 PM EST
+**Last verified:** Dec 23, 2026 at 10:21 PM EST
 
-**CHANGED — 1 change(s) since previous scan**
-
-Agenda items added: 1
+**NO CHANGES since previous scan**
 
 
 **Active:** 589 · **New this week:** 61 · **Scheduled bills:** 3 · **Agenda actions:** 3
 
 > Counts are based on the current-session Council data and the configured neighborhood representative roster. An agenda date is not necessarily a hearing or vote; open the official record to confirm details.
 
-## Changes since previous scan
-
-- **NEW CHANGE** — [Int 0922-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78911): Agenda added: 2027-01-19 · Committee on Health · Official change date unavailable
-  - Lynn C. Schulman (District 29, Co-sponsor)
 
 ## Upcoming agenda actions
 
 ### Jan 19, 2027
 
-- **[Int 0922-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78911) — Requiring the department of health and mental hygiene to conduct a study on healthcare facilities and older adults.** — NEW CHANGE
+- **[Int 0922-2026](https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78911) — Requiring the department of health and mental hygiene to conduct a study on healthcare facilities and older adults.**
   - Introduced: May 20, 2026 · Status: Committee
   - Council member(s): Lynn C. Schulman (District 29, Co-sponsor)
   - Meeting: [Committee on Health](https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22960&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3)

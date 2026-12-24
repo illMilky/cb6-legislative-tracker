@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "tracker_id": "cb6-legislative",
   "tracker_name": "Forest Hills / Rego Park Legislative Tracker",
-  "last_checked_at": "2026-12-23T19:59:05.839967Z",
-  "last_successful_update": "2026-12-23T19:59:01.599278Z",
+  "last_checked_at": "2026-12-24T03:21:27.113774Z",
+  "last_successful_update": "2026-12-24T03:21:20.556204Z",
   "status": "healthy",
   "sources": [
     {
@@ -40,23 +40,14 @@
       "label": "Upcoming agenda actions",
       "value": 3,
       "unit": "count",
-      "previous_value": 2,
-      "delta": 1,
+      "previous_value": 3,
+      "delta": 0,
       "observation_date": "2026-12-23",
       "source_id": "nyc_council",
       "status": "current"
     }
   ],
-  "changes": [
-    {
-      "id": "ce9198e48fcfb86d38d89f723a250bf2e39ab66e0193b9dd433fc582519a37fb",
-      "title": "Int 0922-2026: Agenda added: 2027-01-19 · Committee on Health",
-      "kind": "modified",
-      "detected_at": "2026-12-23T19:59:01.599278Z",
-      "source_id": "nyc_council",
-      "record_id": "Int 0922-2026"
-    }
-  ],
+  "changes": [],
   "events": [
     {
       "id": "becdf180b3d2560022f42f3dbcdd3dd98dcb195dedc358eb73d8f91d174ee353",
@@ -88,7 +79,7 @@
   ],
   "data": {
     "projection_version": 1,
-    "generated_at_utc": "2026-12-23T19:59:01.599278+00:00",
+    "generated_at_utc": "2026-12-24T03:21:20.556204+00:00",
     "scope": "Current-session 2026–2029 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
     "new_this_week": [
       {
@@ -3031,7 +3022,7 @@
           }
         ],
         "introduced": "2026-05-20T00:00:00",
-        "changed_this_scan": true,
+        "changed_this_scan": false,
         "date": "2027-01-19T00:00:00",
         "event": "Committee on Health",
         "event_name": null,
