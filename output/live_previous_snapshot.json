@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T03:21:20.556204+00:00",
+  "generated_at_utc": "2026-12-24T20:00:08.019410+00:00",
   "records": {
     "74050": {
       "id": 74050,
@@ -707,7 +707,7 @@
       "introduced": "2026-12-03T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-23T21:24:28.72",
+      "last_modified": "2026-12-24T16:35:35.107",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -719,7 +719,7 @@
           "api_name": "Lynn C. Schulman",
           "sponsor_id": 7818,
           "sequence": 1,
-          "sponsor_record_modified_utc": "2026-12-23T21:23:31.03",
+          "sponsor_record_modified_utc": "2026-12-24T16:34:37.507",
           "role": "Co-sponsor",
           "first_seen_at_utc": "2026-12-04T11:33:50.474366+00:00",
           "first_seen_is_baseline": false
@@ -733,7 +733,7 @@
           "api_name": "Shanel Thomas-Henry ",
           "sponsor_id": 7898,
           "sequence": 0,
-          "sponsor_record_modified_utc": "2026-12-23T21:23:31.03",
+          "sponsor_record_modified_utc": "2026-12-24T16:34:37.51",
           "role": "Prime sponsor",
           "first_seen_at_utc": "2026-12-03T16:38:39.147669+00:00",
           "first_seen_is_baseline": false
@@ -4680,7 +4680,7 @@
       "introduced": "2026-09-10T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-23T14:45:13.09",
+      "last_modified": "2026-12-24T14:52:51.693",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -4824,7 +4824,7 @@
       "introduced": "2026-09-10T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-23T14:46:54.987",
+      "last_modified": "2026-12-24T14:53:02.193",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -10180,7 +10180,7 @@
       "introduced": "2026-05-14T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-17T15:58:05.59",
+      "last_modified": "2026-12-24T14:52:27.907",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -10555,7 +10555,7 @@
       "introduced": "2026-05-14T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-17T15:58:18.077",
+      "last_modified": "2026-12-24T14:52:39.703",
       "sponsors": [
         {
           "member": "Shanel Thomas-Henry",
@@ -12660,7 +12660,7 @@
       "introduced": "2026-04-16T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-10T18:29:23.363",
+      "last_modified": "2026-12-24T13:10:27.053",
       "sponsors": [
         {
           "member": "Phil Wong",
@@ -13094,7 +13094,7 @@
       "introduced": "2026-04-16T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-15T16:27:44.02",
+      "last_modified": "2026-12-24T13:20:33.95",
       "sponsors": [
         {
           "member": "Phil Wong",

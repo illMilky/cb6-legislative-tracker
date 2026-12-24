@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "tracker_id": "cb6-legislative",
   "tracker_name": "Forest Hills / Rego Park Legislative Tracker",
-  "last_checked_at": "2026-12-24T03:21:27.113774Z",
-  "last_successful_update": "2026-12-24T03:21:20.556204Z",
+  "last_checked_at": "2026-12-24T20:00:12.555350Z",
+  "last_successful_update": "2026-12-24T20:00:08.019410Z",
   "status": "healthy",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "unit": "count",
       "previous_value": 589,
       "delta": 0,
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-24",
       "source_id": "nyc_council",
       "status": "current"
     },
@@ -31,7 +31,7 @@
       "unit": "count",
       "previous_value": 61,
       "delta": 0,
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-24",
       "source_id": "nyc_council",
       "status": "current"
     },
@@ -42,7 +42,7 @@
       "unit": "count",
       "previous_value": 3,
       "delta": 0,
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-24",
       "source_id": "nyc_council",
       "status": "current"
     }
@@ -79,7 +79,7 @@
   ],
   "data": {
     "projection_version": 1,
-    "generated_at_utc": "2026-12-24T03:21:20.556204+00:00",
+    "generated_at_utc": "2026-12-24T20:00:08.019410+00:00",
     "scope": "Current-session 2026–2029 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
     "new_this_week": [
       {
