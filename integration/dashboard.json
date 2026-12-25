@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "tracker_id": "cb6-legislative",
   "tracker_name": "Forest Hills / Rego Park Legislative Tracker",
-  "last_checked_at": "2026-12-25T19:54:11.126466Z",
-  "last_successful_update": "2026-12-25T19:54:07.809515Z",
+  "last_checked_at": "2026-12-25T21:47:59.727863Z",
+  "last_successful_update": "2026-12-25T21:47:56.289866Z",
   "status": "healthy",
   "sources": [
     {
@@ -79,7 +79,7 @@
   ],
   "data": {
     "projection_version": 1,
-    "generated_at_utc": "2026-12-25T19:54:07.809515+00:00",
+    "generated_at_utc": "2026-12-25T21:47:56.289866+00:00",
     "scope": "Current-session 2026–2029 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
     "new_this_week": [
       {
