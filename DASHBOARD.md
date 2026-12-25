@@ -2,7 +2,7 @@
 
 **NYC Council · Internal daily snapshot**
 
-**Last verified:** Dec 24, 2026 at 10:10 PM EST
+**Last verified:** Dec 25, 2026 at 02:54 PM EST
 
 **NO CHANGES since previous scan**
 

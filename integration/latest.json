@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "tracker_id": "cb6-legislative",
   "tracker_name": "Forest Hills / Rego Park Legislative Tracker",
-  "last_checked_at": "2026-12-25T03:10:57.743148Z",
-  "last_successful_update": "2026-12-25T03:10:50.473571Z",
+  "last_checked_at": "2026-12-25T19:54:11.126466Z",
+  "last_successful_update": "2026-12-25T19:54:07.809515Z",
   "status": "healthy",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "unit": "count",
       "previous_value": 589,
       "delta": 0,
-      "observation_date": "2026-12-24",
+      "observation_date": "2026-12-25",
       "source_id": "nyc_council",
       "status": "current"
     },
@@ -31,7 +31,7 @@
       "unit": "count",
       "previous_value": 61,
       "delta": 0,
-      "observation_date": "2026-12-24",
+      "observation_date": "2026-12-25",
       "source_id": "nyc_council",
       "status": "current"
     },
@@ -42,7 +42,7 @@
       "unit": "count",
       "previous_value": 3,
       "delta": 0,
-      "observation_date": "2026-12-24",
+      "observation_date": "2026-12-25",
       "source_id": "nyc_council",
       "status": "current"
     }
@@ -79,266 +79,6 @@
   ],
   "data": {
     "change_history": [
-      {
-        "type": "status_changed",
-        "number": "Res 0028-2026",
-        "title": "Establish a date certain for ending the Financial Oversight and Management Board for Puerto Rico.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77322",
-        "description": "Status: Reported from Committee → Adopted",
-        "detected_at_utc": "2026-11-24T23:29:43.907071+00:00",
-        "introduced": "2026-01-29T00:00:00",
-        "sponsors": [
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 29,
-            "sponsor_record_modified_utc": "2026-11-19T00:58:11.093",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 12,
-            "sponsor_record_modified_utc": "2026-11-19T00:58:11.157",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-11-24T18:07:25.79"
-      },
-      {
-        "type": "status_changed",
-        "number": "Res 0108-2026",
-        "title": "Creating a refundable tax credit for up to three cycles of in vitro fertilization not covered by insurance. (S.5262/A.3051)",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77579",
-        "description": "Status: Reported from Committee → Adopted",
-        "detected_at_utc": "2026-11-24T23:29:43.907071+00:00",
-        "introduced": "2026-01-29T00:00:00",
-        "sponsors": [
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 12,
-            "sponsor_record_modified_utc": "2026-11-19T16:39:10.383",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-11-24T18:07:43.153"
-      },
-      {
-        "type": "status_changed",
-        "number": "Res 0089-2026",
-        "title": "Require each institution within the State University of New York and the City University of New York to have at least one vending machine making emergency contraception available for purchase. (S.2058/A.9175)",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=77751",
-        "description": "Status: Reported from Committee → Adopted",
-        "detected_at_utc": "2026-11-24T23:29:43.907071+00:00",
-        "introduced": "2026-01-29T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 4,
-            "sponsor_record_modified_utc": "2026-11-19T16:37:18.693",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-11-24T18:07:34.34"
-      },
-      {
-        "type": "status_changed",
-        "number": "Res 0494-2026",
-        "title": "Stop the construction of Project Esencia, a luxury development in Cabo Rojo.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=78901",
-        "description": "Status: Reported from Committee → Adopted",
-        "detected_at_utc": "2026-11-24T23:29:43.907071+00:00",
-        "introduced": "2026-06-11T00:00:00",
-        "sponsors": [
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 30,
-            "sponsor_record_modified_utc": "2026-11-19T15:45:38.937",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 14,
-            "sponsor_record_modified_utc": "2026-11-19T15:45:38.97",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-11-24T18:08:04.13"
-      },
-      {
-        "type": "status_changed",
-        "number": "Res 0626-2026",
-        "title": "Require the Secretary of Homeland Security to designate Haiti for Temporary Protected Status ( S.4814).",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79354",
-        "description": "Status: Reported from Committee → Adopted",
-        "detected_at_utc": "2026-11-24T23:29:43.907071+00:00",
-        "introduced": "2026-09-10T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 18,
-            "sponsor_record_modified_utc": "2026-11-16T19:52:31.693",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-11-24T18:08:11.74"
-      },
-      {
-        "type": "sponsorship_changed",
-        "number": "Int 1198-2026",
-        "title": "Notifying local elected officials of certain stop work orders.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79732",
-        "description": "Added: James F. Gennaro (Co-sponsor)",
-        "detected_at_utc": "2026-11-24T23:29:43.907071+00:00",
-        "introduced": "2026-11-19T00:00:00",
-        "sponsors": [
-          {
-            "member": "James F. Gennaro",
-            "district": 24,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "James F. Gennaro",
-            "sponsor_id": 5273,
-            "sequence": 22,
-            "sponsor_record_modified_utc": "2026-11-24T21:45:03.743",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T23:29:43.907071+00:00",
-            "first_seen_is_baseline": false
-          },
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 10,
-            "sponsor_record_modified_utc": "2026-11-24T21:45:03.847",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Phil Wong",
-            "district": 30,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Phil Wong ",
-            "sponsor_id": 7900,
-            "sequence": 1,
-            "sponsor_record_modified_utc": "2026-11-24T21:45:03.927",
-            "role": "Co-sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          },
-          {
-            "member": "Shanel Thomas-Henry",
-            "district": 21,
-            "neighborhoods": [
-              "Rego Park"
-            ],
-            "api_name": "Shanel Thomas-Henry ",
-            "sponsor_id": 7898,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-11-24T21:45:03.933",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-11-24T21:51:06.34"
-      },
-      {
-        "type": "status_changed",
-        "number": "Int 1177-2026",
-        "title": "Requiring the department of parks and recreation to charge senior citizens, young adults, active members of the military, veterans and their minor children and persons with disabilities reduced admission fees to recreational facilities.",
-        "url": "https://legistar.council.nyc.gov/gateway.aspx?M=L&ID=79743",
-        "description": "Status: Committee → Laid Over in Committee",
-        "detected_at_utc": "2026-11-24T23:29:43.907071+00:00",
-        "introduced": "2026-11-12T00:00:00",
-        "sponsors": [
-          {
-            "member": "Lynn C. Schulman",
-            "district": 29,
-            "neighborhoods": [
-              "Forest Hills",
-              "Rego Park"
-            ],
-            "api_name": "Lynn C. Schulman",
-            "sponsor_id": 7818,
-            "sequence": 0,
-            "sponsor_record_modified_utc": "2026-11-13T20:14:31.673",
-            "role": "Prime sponsor",
-            "first_seen_at_utc": "2026-11-24T15:02:40.017018+00:00",
-            "first_seen_is_baseline": true
-          }
-        ],
-        "record_modified_utc": "2026-11-24T20:57:06.557"
-      },
       {
         "type": "status_changed",
         "number": "Int 1078-2026",
@@ -8144,7 +7884,7 @@
     ],
     "change_summary": {
       "state": "no_changes",
-      "previous_scan": "2026-12-24T20:00:08.019410+00:00",
+      "previous_scan": "2026-12-25T03:10:50.473571+00:00",
       "total": 0,
       "counts": {
         "newly_tracked": 0,
@@ -8157,7 +7897,7 @@
       "details": [],
       "details_truncated": 0
     },
-    "generated_at_utc": "2026-12-25T03:10:50.473571+00:00",
+    "generated_at_utc": "2026-12-25T19:54:07.809515+00:00",
     "source": "NYC Council Legistar API",
     "scope": "Current-session 2026–2029 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
     "roster_as_of": "2026-11-21",
