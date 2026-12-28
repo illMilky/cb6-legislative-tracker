@@ -7600,7 +7600,7 @@
   ],
   "change_summary": {
     "state": "no_changes",
-    "previous_scan": "2026-12-27T18:54:01.562976+00:00",
+    "previous_scan": "2026-12-28T02:52:42.265263+00:00",
     "total": 0,
     "counts": {
       "newly_tracked": 0,
@@ -7613,7 +7613,7 @@
     "details": [],
     "details_truncated": 0
   },
-  "generated_at_utc": "2026-12-28T02:52:42.265263+00:00",
+  "generated_at_utc": "2026-12-28T23:51:03.290793+00:00",
   "source": "NYC Council Legistar API",
   "scope": "Current-session 2026–2029 Int/Res sponsored or co-sponsored by configured Forest Hills / Rego Park Council roster; historical roster coverage is separate.",
   "roster_as_of": "2026-11-21",
@@ -7623,9 +7623,9 @@
   },
   "data_health": {
     "matters_scanned": 2042,
-    "sponsor_records_refreshed": 0,
+    "sponsor_records_refreshed": 2,
     "local_sponsored_matters": 737,
-    "events_scanned": 33,
+    "events_scanned": 34,
     "upcoming_actions_linked": 3,
     "historical_roster_verified": false
   },
@@ -33225,7 +33225,7 @@
       "introduced": "2026-02-12T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-22T20:49:09.497",
+      "last_modified": "2026-12-28T21:18:32.657",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T02:52:42.265263+00:00",
+  "generated_at_utc": "2026-12-28T23:51:03.290793+00:00",
   "records": {
     "74050": {
       "id": 74050,
@@ -11492,7 +11492,7 @@
       "introduced": "2026-04-30T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-13T07:08:27.407",
+      "last_modified": "2026-12-28T20:42:49.787",
       "sponsors": [
         {
           "member": "James F. Gennaro",
@@ -18125,7 +18125,7 @@
       "introduced": "2026-02-12T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-22T20:49:09.497",
+      "last_modified": "2026-12-28T21:18:32.657",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
