@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T20:56:42.335921+00:00",
+  "generated_at_utc": "2027-01-01T03:49:52.867807+00:00",
   "records": {
     "74050": {
       "id": 74050,
@@ -9460,7 +9460,7 @@
       "introduced": "2026-06-11T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-31T20:35:46.133",
+      "last_modified": "2026-12-31T22:11:26.093",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
@@ -25896,7 +25896,7 @@
       "introduced": "2026-01-29T00:00:00",
       "passed": null,
       "enacted": null,
-      "last_modified": "2026-12-31T20:34:40.607",
+      "last_modified": "2026-12-31T22:06:53.983",
       "sponsors": [
         {
           "member": "Lynn C. Schulman",
