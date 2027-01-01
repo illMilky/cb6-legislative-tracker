@@ -2,9 +2,9 @@
 
 **Forest Hills / Rego Park · NYC Council**
 
-**Coverage:** Dec 28, 2026 – Jan 08, 2027 (Monday–Friday only, Eastern Time)
+**Coverage:** Jan 04, 2027 – Jan 15, 2027 (Monday–Friday only, Eastern Time)
 
-**Last scan:** Dec 25, 2026 at 04:47 PM ET
+**Last scan:** Jan 01, 2027 at 05:31 PM ET
 
 **Latest scan comparison:** NO CHANGES since the previous scan
 
